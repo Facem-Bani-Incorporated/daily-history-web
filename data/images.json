@@ -3630,6 +3630,24 @@
     "height": 825,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Slaveshipposter.jpg/3840px-Slaveshipposter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Slaveshipposter.jpg/3840px-Slaveshipposter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 757,
+        "src": "/assets/img/2026-11-29/4265-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1301,
+        "src": "/assets/img/2026-11-29/4265-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1301,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bosnia-Herzegovina_and_Sanjak_of_Novibazar.JPG/3840px-Bosnia-Herzegovina_and_Sanjak_of_Novibazar.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bosnia-Herzegovina_and_Sanjak_of_Novibazar.JPG/3840px-Bosnia-Herzegovina_and_Sanjak_of_Novibazar.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -3682,6 +3700,24 @@
     ],
     "width": 960,
     "height": 1200,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/SJ_skyline_at_night_horizontal.jpg/3840px-SJ_skyline_at_night_horizontal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/SJ_skyline_at_night_horizontal.jpg/3840px-SJ_skyline_at_night_horizontal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 201,
+        "src": "/assets/img/2026-11-29/4267-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 345,
+        "src": "/assets/img/2026-11-29/4267-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 345,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Casa_Vlad_Dracul_din_Sighisoara4.JPG/3840px-Casa_Vlad_Dracul_din_Sighisoara4.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -9333,6 +9369,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASuleiman_the_Magnificent_by_Dell'Altissimo.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/24/Walter_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Walter_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 806,
+        "src": "/assets/img/2026-11-29/4266-0-640.webp"
+      },
+      {
+        "width": 810,
+        "height": 1020,
+        "src": "/assets/img/2026-11-29/4266-0-810.webp"
+      }
+    ],
+    "width": 810,
+    "height": 1020,
+    "credit": {
+      "artist": "Josep Thomas i Bigas (1852-1910)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWalter_Wild.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/25/%E5%94%90%E5%90%8E%E8%A1%8C%E5%BE%9E%E5%9C%96_%28%E5%B1%80%E9%83%A8%29_-_%E6%AD%A6%E5%89%87%E5%A4%A9.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/25/%E5%94%90%E5%90%8E%E8%A1%8C%E5%BE%9E%E5%9C%96_%28%E5%B1%80%E9%83%A8%29_-_%E6%AD%A6%E5%89%87%E5%A4%A9.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -9372,6 +9431,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADeclaration_of_Sentiments_table.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/25/Futbol_club_barcelona_-_notas_de_sport.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/25/Futbol_club_barcelona_-_notas_de_sport.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 544,
+        "height": 296,
+        "src": "/assets/img/2026-11-29/4266-1-544.webp"
+      }
+    ],
+    "width": 544,
+    "height": 296,
+    "credit": {
+      "artist": "Hans Gamper",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFutbol_club_barcelona_-_notas_de_sport.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/25/Gustave_dore_crusades_the_discovery_of_the_true_cross.jpg": {
@@ -9490,6 +9567,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMongolArcher.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/26/Slave-ship.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Slave-ship.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 481,
+        "src": "/assets/img/2026-11-29/4265-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 826,
+        "src": "/assets/img/2026-11-29/4265-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 826,
+    "credit": {
+      "artist": "J. M. W. Turner",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASlave-ship.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/27/Albert_and_Elizabeth.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -16611,6 +16711,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AVisigoths_sack_Rome.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 945,
+        "src": "/assets/img/2026-11-29/4265-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1625,
+        "src": "/assets/img/2026-11-29/4265-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1625,
+    "credit": {
+      "artist": "John Singleton Copley",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWilliam_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/61/Wjatscheslaw_Grigorjewitsch_Schwarz_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/Wjatscheslaw_Grigorjewitsch_Schwarz_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -17528,6 +17651,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATheodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped)_(2).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/69/USA-San_Jose-Bank_of_Italy-5_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/USA-San_Jose-Bank_of_Italy-5_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 857,
+        "src": "/assets/img/2026-11-29/4267-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1473,
+        "src": "/assets/img/2026-11-29/4267-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1473,
+    "credit": {
+      "artist": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AUSA-San_Jose-Bank_of_Italy-5_(cropped).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/6a/1945-08-01JapWW2BattlefrontAtlas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -21333,6 +21479,29 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APlain_of_Marathon_with_Pine_Forest_and_Wetlands%2C_May_2015_-_panoramio.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/87/Vitrina-1.v1311695239.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/Vitrina-1.v1311695239.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 427,
+        "src": "/assets/img/2026-11-29/4266-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 733,
+        "src": "/assets/img/2026-11-29/4266-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 733,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AVitrina-1.v1311695239.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/88/Denier_sous_Carloman_Ier.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -34970,6 +35139,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATranscontinental_railroad_route.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f6/USA-San_Jose-De_Anza_Hotel-3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f6/USA-San_Jose-De_Anza_Hotel-3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-11-29/4267-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-11-29/4267-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
+    "credit": {
+      "artist": "EugeneZelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AUSA-San_Jose-De_Anza_Hotel-3.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f6/William_Rowan_Hamilton_portrait_oval_combined.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
