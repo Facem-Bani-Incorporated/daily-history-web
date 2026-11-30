@@ -2897,6 +2897,24 @@
     "height": 758,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/3840px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/3840px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 795,
+        "src": "/assets/img/2026-11-30/4277-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1368,
+        "src": "/assets/img/2026-11-30/4277-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1368,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2014-09-15_16-14-55_lion-belfort.jpg/3840px-2014-09-15_16-14-55_lion-belfort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2014-09-15_16-14-55_lion-belfort.jpg/3840px-2014-09-15_16-14-55_lion-belfort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -3394,6 +3412,24 @@
     ],
     "width": 1100,
     "height": 741,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Winston_Churchill_1874_-_1965_ZZZ5426F.jpg/3840px-Winston_Churchill_1874_-_1965_ZZZ5426F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Winston_Churchill_1874_-_1965_ZZZ5426F.jpg/3840px-Winston_Churchill_1874_-_1965_ZZZ5426F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 889,
+        "src": "/assets/img/2026-11-30/4277-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1527,
+        "src": "/assets/img/2026-11-30/4277-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1527,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/B_reactor_exterior_2018.jpeg/3840px-B_reactor_exterior_2018.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -5491,6 +5527,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHarriet_Tubman_c1868-69_(cropped).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/0/09/Karl_XII_1697.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/Karl_XII_1697.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 1009,
+        "src": "/assets/img/2026-11-30/4274-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1734,
+        "src": "/assets/img/2026-11-30/4274-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1734,
+    "credit": {
+      "artist": "Workshop of David Klöcker Ehrenstrahl",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKarl_XII_1697.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5516.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5516.jpg",
     "sources": [
@@ -5778,6 +5837,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEurope_in_1328.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0c/Karl_XIIs_staty.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Karl_XIIs_staty.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 964,
+        "src": "/assets/img/2026-11-30/4274-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1656,
+        "src": "/assets/img/2026-11-30/4274-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1656,
+    "credit": {
+      "artist": "I99pema",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKarl_XIIs_staty.JPG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0c/Large_explosion_aboard_USS_Lexington_%28CV-2%29%2C_8_May_1942_%2880-G-16651%29.jpg": {
@@ -8957,6 +9039,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALisbon_1755_tsunami_travel_times.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/21/Punch_-_Oscar_Wilde.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Punch_-_Oscar_Wilde.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 435,
+        "height": 733,
+        "src": "/assets/img/2026-11-30/4276-2-640.webp"
+      },
+      {
+        "width": 902,
+        "height": 1520,
+        "src": "/assets/img/2026-11-30/4276-2-1100.webp"
+      }
+    ],
+    "width": 902,
+    "height": 1520,
+    "credit": {
+      "artist": "Linley Sambourne",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APunch_-_Oscar_Wilde.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/21/Treasury_department_official_1907.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Treasury_department_official_1907.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -9513,6 +9618,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARevocation_of_the_Edict_of_Nantes.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/25/Treaty_of_Paris_%281783%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/25/Treaty_of_Paris_%281783%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 500,
+        "height": 746,
+        "src": "/assets/img/2026-11-30/4275-0-500.webp"
+      }
+    ],
+    "width": 500,
+    "height": 746,
+    "credit": {
+      "artist": "iDK",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATreaty_of_Paris_(1783).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/26/Battle_of_Triangle_Hill_Chinese_Infantrymen.jpg": {
@@ -11568,6 +11691,29 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAshingdon_Hilltop.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/37/Copy_Charles_XII_-_Nationalmuseum_-_17886.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/37/Copy_Charles_XII_-_Nationalmuseum_-_17886.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 804,
+        "src": "/assets/img/2026-11-30/4274-0-640.webp"
+      },
+      {
+        "width": 677,
+        "height": 850,
+        "src": "/assets/img/2026-11-30/4274-0-677.webp"
+      }
+    ],
+    "width": 677,
+    "height": 850,
+    "credit": {
+      "artist": "Workshop of Hyacinthe Rigaud",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACopy_Charles_XII_-_Nationalmuseum_-_17886.png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/37/Germania_Enobarbo_e_Tiberio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -14144,6 +14290,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APanama_Embera0605.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ang_Espedisyong_Balmis_NHI_historical_marker.webp?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ang_Espedisyong_Balmis_NHI_historical_marker.webp?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 843,
+        "src": "/assets/img/2026-11-30/4273-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1448,
+        "src": "/assets/img/2026-11-30/4273-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1448,
+    "credit": {
+      "artist": "Eugene Alvin Villar (seav)",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAng_Espedisyong_Balmis_NHI_historical_marker.webp"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4b/Everest_kalapatthar_crop.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Everest_kalapatthar_crop.jpg",
     "sources": [
@@ -14781,6 +14950,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALieve_Verschuier_-_Staartster_(komeet)_boven_Rotterdam_-_11028-A-B_-_Museum_Rotterdam.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/51/Monumento_homenaxe_expedici%C3%B3n_Balmis_Coru%C3%B1a.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/Monumento_homenaxe_expedici%C3%B3n_Balmis_Coru%C3%B1a.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-11-30/4273-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-11-30/4273-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
+    "credit": {
+      "artist": "The original uploader was Caronium at Galician Wikipedia. (Original text: Caronium)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMonumento_homenaxe_expedici%C3%B3n_Balmis_Coru%C3%B1a.JPG"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/52/Battle_of_Tsushima%2C_1905_by_T%C5%8Dj%C5%8D_Sh%C5%8Dtar%C5%8D.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/5/52/Battle_of_Tsushima%2C_1905_by_T%C5%8Dj%C5%8D_Sh%C5%8Dtar%C5%8D.jpg",
     "sources": [
@@ -14953,6 +15145,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AYoung_Thomas_Edison.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/53/Balc%C3%B3n_homenaxe_%C3%A1_expedici%C3%B3n_Balmis%2C_domus_A_Coru%C3%B1a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/53/Balc%C3%B3n_homenaxe_%C3%A1_expedici%C3%B3n_Balmis%2C_domus_A_Coru%C3%B1a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 428,
+        "src": "/assets/img/2026-11-30/4273-0-640.webp"
+      },
+      {
+        "width": 1024,
+        "height": 685,
+        "src": "/assets/img/2026-11-30/4273-0-1024.webp"
+      }
+    ],
+    "width": 1024,
+    "height": 685,
+    "credit": {
+      "artist": "Nemigo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABalc%C3%B3n_homenaxe_%C3%A1_expedici%C3%B3n_Balmis%2C_domus_A_Coru%C3%B1a.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/53/EinzugdesGesandten_AdriaenPauw.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -16540,6 +16755,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGeorge_Eastman_7.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/60/Wilde_Family_home_on_Merrion_Square.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/Wilde_Family_home_on_Merrion_Square.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-11-30/4276-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2026-11-30/4276-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": {
+      "artist": "Pi3.124",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWilde_Family_home_on_Merrion_Square.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/61/1876_Racket.jpg": {
@@ -22519,6 +22757,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOtto_Albert_Koch_Varusschlacht_1909.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/90/Plaque_Trait%C3%A9_de_Paris%2C_56_rue_Jacob%2C_Paris_6.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/Plaque_Trait%C3%A9_de_Paris%2C_56_rue_Jacob%2C_Paris_6.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 737,
+        "src": "/assets/img/2026-11-30/4275-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1268,
+        "src": "/assets/img/2026-11-30/4275-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1268,
+    "credit": {
+      "artist": "Wikimedia Commons / Mu",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APlaque_Trait%C3%A9_de_Paris%2C_56_rue_Jacob%2C_Paris_6.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/90/Three_Mamelukes_with_lances_on_horseback.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/90/Three_Mamelukes_with_lances_on_horseback.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -24397,6 +24658,29 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AErich_Ludendorff_1918.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a2/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 948,
+        "src": "/assets/img/2026-11-30/4276-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1629,
+        "src": "/assets/img/2026-11-30/4276-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1629,
+    "credit": {
+      "artist": "Napoleon Sarony / Adam Cuerden",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_(cropped).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/a2/Sri_Guru_Granth_Sahib_Nishan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -31271,6 +31555,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJennie_Churchill_with_her_sons.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/db/Jennie_Churchill_with_her_sons.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/db/Jennie_Churchill_with_her_sons.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 488,
+        "src": "/assets/img/2026-11-30/4277-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 838,
+        "src": "/assets/img/2026-11-30/4277-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 838,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJennie_Churchill_with_her_sons.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/db/JFK_speech_Ich_bin_ein_berliner_1.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/d/db/JFK_speech_Ich_bin_ein_berliner_1.jpg",
     "sources": [
@@ -36073,6 +36380,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASaddam_Hussein_at_trial%2C_July_2004.JPEG"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Treaty_of_Paris_by_Benjamin_West_1783.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 497,
+        "src": "/assets/img/2026-11-30/4275-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 854,
+        "src": "/assets/img/2026-11-30/4275-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 854,
+    "credit": {
+      "artist": "Benjamin West",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATreaty_of_Paris_by_Benjamin_West_1783.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/ff/Biruni-russian.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
