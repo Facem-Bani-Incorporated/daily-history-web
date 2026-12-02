@@ -3540,6 +3540,24 @@
     "height": 825,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Santa_Maria_in_Domnica_-_esterno.jpg/3840px-Santa_Maria_in_Domnica_-_esterno.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Santa_Maria_in_Domnica_-_esterno.jpg/3840px-Santa_Maria_in_Domnica_-_esterno.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 593,
+        "src": "/assets/img/2026-12-01/4282-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1020,
+        "src": "/assets/img/2026-12-01/4282-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1020,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eisenhower_House_1.jpg/3840px-Eisenhower_House_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eisenhower_House_1.jpg/3840px-Eisenhower_House_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4116,6 +4134,24 @@
     "height": 771,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gregmalolosjf.JPG/1920px-Gregmalolosjf.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gregmalolosjf.JPG/1920px-Gregmalolosjf.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-12-02/4292-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-12-02/4292-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/John_Paul_Jones2.jpg/3840px-John_Paul_Jones2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/John_Paul_Jones2.jpg/3840px-John_Paul_Jones2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4186,6 +4222,24 @@
     ],
     "width": 902,
     "height": 654,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/IberianUnionandCouncils.png/3840px-IberianUnionandCouncils.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/IberianUnionandCouncils.png/3840px-IberianUnionandCouncils.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 323,
+        "src": "/assets/img/2026-12-01/4280-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 554,
+        "src": "/assets/img/2026-12-01/4280-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 554,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Nathan_Hale_bronze_by_MacMonnies_IMG_3817.JPG/3840px-Nathan_Hale_bronze_by_MacMonnies_IMG_3817.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -4796,6 +4850,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANihon_Kenpo01.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/03/Percier_et_Fontaine_003.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/03/Percier_et_Fontaine_003.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 494,
+        "src": "/assets/img/2026-12-02/4288-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 849,
+        "src": "/assets/img/2026-12-02/4288-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 849,
+    "credit": {
+      "artist": "Charles Percier (1764–1838), Pierre François Léonard Fontaine (1762–1853)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APercier_et_Fontaine_003.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/03/Rathaus_Bremen_15111918.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -5676,6 +5753,29 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANine_Years_War_January1600.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0a/St_Paul%27s_old._From_Francis_Bond%2C_Early_Christian_Architecture._Last_book_1913..jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/St_Paul%27s_old._From_Francis_Bond%2C_Early_Christian_Architecture._Last_book_1913..jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 372,
+        "src": "/assets/img/2026-12-02/4290-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 639,
+        "src": "/assets/img/2026-12-02/4290-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 639,
+    "credit": {
+      "artist": "Francis Bond (1852-1918) Anton van den Wyngaerde (1525-1571 W.H. Prior, Typographic Etching Co",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASt_Paul's_old._From_Francis_Bond%2C_Early_Christian_Architecture._Last_book_1913..jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Battle_of_the_Nile.jpg": {
@@ -7998,6 +8098,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADirham_abd_al_rahman_iii_20386.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1a/DpedroI-brasil-full_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/1a/DpedroI-brasil-full_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 829,
+        "src": "/assets/img/2026-12-01/4281-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1424,
+        "src": "/assets/img/2026-12-01/4281-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1424,
+    "credit": {
+      "artist": "Simplício Rodrigues de Sá",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADpedroI-brasil-full_(cropped).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/1a/Houghton_Hall_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Houghton_Hall_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -10281,6 +10404,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADirham_of_Harun_al-Rashid%2C_Madinat_al-Salam%2C_170AH.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gen_Peyton_C_March.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gen_Peyton_C_March.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 815,
+        "src": "/assets/img/2026-12-02/4292-1-640.webp"
+      },
+      {
+        "width": 800,
+        "height": 1019,
+        "src": "/assets/img/2026-12-02/4292-1-800.webp"
+      }
+    ],
+    "width": 800,
+    "height": 1019,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGen_Peyton_C_March.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gold_dinar_of_Harun_al-Rashid%2C_AH_170-193.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -13031,6 +13177,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AParis_Peace_Conference.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/40/Paris_Peace_Conference.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Paris_Peace_Conference.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 400,
+        "height": 269,
+        "src": "/assets/img/2026-12-01/4283-1-400.webp"
+      }
+    ],
+    "width": 400,
+    "height": 269,
+    "credit": {
+      "artist": "Noël Dorville",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AParis_Peace_Conference.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/40/Scottish_22_shillings_coin_1553.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Scottish_22_shillings_coin_1553.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -13216,6 +13380,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Saracen_Army_outside_Paris%2C_730-32_AD.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/42/Bundesarchiv_Bild_183-R03618%2C_Locarno%2C_Gustav_Stresemann%2C_Chamberlain%2C_Briand.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/42/Bundesarchiv_Bild_183-R03618%2C_Locarno%2C_Gustav_Stresemann%2C_Chamberlain%2C_Briand.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 459,
+        "src": "/assets/img/2026-12-01/4283-0-640.webp"
+      },
+      {
+        "width": 800,
+        "height": 574,
+        "src": "/assets/img/2026-12-01/4283-0-800.webp"
+      }
+    ],
+    "width": 800,
+    "height": 574,
+    "credit": {
+      "artist": "UnknownUnknown",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-R03618%2C_Locarno%2C_Gustav_Stresemann%2C_Chamberlain%2C_Briand.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Lakota_Wars_%281854-1890%29._The_battlefields_and_the_Lakota_treaty_territory_of_1851_%28circa.%29.png": {
@@ -14541,6 +14728,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AQubilai_Setsen_Khaan.JPG"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4d/St_Erkenwald_in_a_Stained_Glass_Window.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/St_Erkenwald_in_a_Stained_Glass_Window.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 435,
+        "height": 950,
+        "src": "/assets/img/2026-12-02/4290-2-640.webp"
+      },
+      {
+        "width": 879,
+        "height": 1920,
+        "src": "/assets/img/2026-12-02/4290-2-879.webp"
+      }
+    ],
+    "width": 879,
+    "height": 1920,
+    "credit": {
+      "artist": "Navewham",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASt_Erkenwald_in_a_Stained_Glass_Window.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4e/Bundesarchiv_Bild_141-0864%2C_Kreta%2C_Landung_von_Fallschirmj%C3%A4gern.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Bundesarchiv_Bild_141-0864%2C_Kreta%2C_Landung_von_Fallschirmj%C3%A4gern.jpg",
     "sources": [
@@ -15431,6 +15641,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AElizabeth_Cady_Stanton_and_Susan_B_Anthony.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/55/Puyi%2C_Manchukuo_period_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/55/Puyi%2C_Manchukuo_period_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 800,
+        "src": "/assets/img/2026-12-02/4289-0-640.webp"
+      },
+      {
+        "width": 800,
+        "height": 1000,
+        "src": "/assets/img/2026-12-02/4289-0-800.webp"
+      }
+    ],
+    "width": 800,
+    "height": 1000,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APuyi%2C_Manchukuo_period_(cropped).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/55/Scott_Joplin_House.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/5/55/Scott_Joplin_House.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -15833,6 +16066,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AStephenson-No.1-engine.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/59/Dom_Pedro_I_1800.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/59/Dom_Pedro_I_1800.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 763,
+        "src": "/assets/img/2026-12-01/4281-2-640.webp"
+      },
+      {
+        "width": 672,
+        "height": 801,
+        "src": "/assets/img/2026-12-01/4281-2-672.webp"
+      }
+    ],
+    "width": 672,
+    "height": 801,
+    "credit": {
+      "artist": "Agustín Esteve",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADom_Pedro_I_1800.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E6%9D%8E%E9%9A%86%E5%9F%BA%E5%83%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -16837,6 +17093,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACharlesLindbergh_PostOfficeOath.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/61/Chinese_child%2C_Emperor_PU-YI_LCCN2014686335_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/Chinese_child%2C_Emperor_PU-YI_LCCN2014686335_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 1165,
+        "src": "/assets/img/2026-12-02/4289-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 2002,
+        "src": "/assets/img/2026-12-02/4289-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 2002,
+    "credit": {
+      "artist": "Bain News Service, publisher",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AChinese_child%2C_Emperor_PU-YI_LCCN2014686335_(cropped).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/61/ChryslerHQ-highres-colored.jpg": {
@@ -20062,6 +20341,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACandidate_Higgs_Events_in_ATLAS_and_CMS.png"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/7/79/General_Gregorio_del_Pilar_and_troops_in_Pampanga_c1898.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/79/General_Gregorio_del_Pilar_and_troops_in_Pampanga_c1898.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 363,
+        "src": "/assets/img/2026-12-02/4292-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 624,
+        "src": "/assets/img/2026-12-02/4292-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 624,
+    "credit": {
+      "artist": "Unknown photographer",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGeneral_Gregorio_del_Pilar_and_troops_in_Pampanga_c1898.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/79/Graph_of_largest_earthquakes_1906-2005.png": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/7/79/Graph_of_largest_earthquakes_1906-2005.png",
     "sources": [
@@ -20372,6 +20674,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACollier's_1921_World_War_-_Marines_in_Belleau_Wood_by_Georges_Scott.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7b/M%C3%A9daille_c%C3%A9l%C3%A9brant_le_sacre_de_Napol%C3%A9on_Ier_par_Pie_VII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/M%C3%A9daille_c%C3%A9l%C3%A9brant_le_sacre_de_Napol%C3%A9on_Ier_par_Pie_VII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 315,
+        "src": "/assets/img/2026-12-02/4288-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 541,
+        "src": "/assets/img/2026-12-02/4288-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 541,
+    "credit": {
+      "artist": "cgb",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AM%C3%A9daille_c%C3%A9l%C3%A9brant_le_sacre_de_Napol%C3%A9on_Ier_par_Pie_VII.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/7/7b/Manchuria_1945-A.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -20840,6 +21165,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACharles_Landseer_-_The_Eve_of_the_Battle_of_Edge_Hill%2C_1642_-_Google_Art_Project.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7f/Innocent_IV_-_Council_of_Lyon_-_002r_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Innocent_IV_-_Council_of_Lyon_-_002r_detail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 489,
+        "height": 820,
+        "src": "/assets/img/2026-12-02/4291-1-596.webp"
+      },
+      {
+        "width": 596,
+        "height": 999,
+        "src": "/assets/img/2026-12-02/4291-1-596.webp"
+      }
+    ],
+    "width": 596,
+    "height": 999,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AInnocent_IV_-_Council_of_Lyon_-_002r_detail.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/7/7f/JavaUniverse.png": {
@@ -22982,6 +23330,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AC-54_landing_at_Tempelhof.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/92/Early_flight_02561u_%286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/Early_flight_02561u_%286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 435,
+        "height": 636,
+        "src": "/assets/img/2026-12-02/4288-2-640.webp"
+      },
+      {
+        "width": 797,
+        "height": 1166,
+        "src": "/assets/img/2026-12-02/4288-2-972.webp"
+      }
+    ],
+    "width": 797,
+    "height": 1166,
+    "credit": {
+      "artist": "Created/published: Paris : Romanet &amp; Cie., imp. edit.,",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEarly_flight_02561u_(6).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/92/George_B_Selden_driving_automobile_in_1905.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/George_B_Selden_driving_automobile_in_1905.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -23662,6 +24033,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACoronation_of_Emperor_Michael_III.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/98/Henry_I_of_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Henry_I_of_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 502,
+        "height": 504,
+        "src": "/assets/img/2026-12-01/4284-1-502.webp"
+      }
+    ],
+    "width": 502,
+    "height": 504,
+    "credit": {
+      "artist": "AnonymousUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHenry_I_of_England.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/98/Perso-Islamic_world_998_AD.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Perso-Islamic_world_998_AD.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -24149,6 +24538,47 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKenya_bombing_2.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9c/Odo_bayeux_tapestry.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Odo_bayeux_tapestry.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 464,
+        "src": "/assets/img/2026-12-01/4284-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 798,
+        "src": "/assets/img/2026-12-01/4284-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 798,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOdo_bayeux_tapestry.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9c/Worcester_chronicle_-_Henry_I_in_a_hulk.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Worcester_chronicle_-_Henry_I_in_a_hulk.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 628,
+        "height": 643,
+        "src": "/assets/img/2026-12-01/4284-0-628.webp"
+      }
+    ],
+    "width": 628,
+    "height": 643,
+    "credit": {
+      "artist": "John of Worcester",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWorcester_chronicle_-_Henry_I_in_a_hulk.png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/9d/%22Daredevil_Lindbergh%22.jpg": {
@@ -25453,6 +25883,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKorean_War_bombing_Wonsan_(cropped).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/aa/Locarno_F1_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Locarno_F1_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 422,
+        "src": "/assets/img/2026-12-01/4283-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 726,
+        "src": "/assets/img/2026-12-01/4283-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 726,
+    "credit": {
+      "artist": "HJPrieß not ascertainable, no stamp, name et alia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALocarno_F1_(2).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sir_Walter_Raleigh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Sir_Walter_Raleigh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -25965,6 +26418,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANew_Caledonia_in_Darien.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/ad/Philip_II%27s_realms_in_1598.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Philip_II%27s_realms_in_1598.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 326,
+        "src": "/assets/img/2026-12-01/4280-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 560,
+        "src": "/assets/img/2026-12-01/4280-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 560,
+    "credit": {
+      "artist": "Trasamundo.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APhilip_II's_realms_in_1598.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/ae/Bundesarchiv_Bild_183-J0908-0600-002%2C_Novemberrevolution%2C_Matrosenaufstand.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Bundesarchiv_Bild_183-J0908-0600-002%2C_Novemberrevolution%2C_Matrosenaufstand.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -26305,6 +26781,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASiege_of_Sevastopol_by_George_Baxter.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b0/Giovanni_Medici_-_Pope_Leo_X.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Giovanni_Medici_-_Pope_Leo_X.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 360,
+        "height": 381,
+        "src": "/assets/img/2026-12-01/4282-2-360.webp"
+      }
+    ],
+    "width": 360,
+    "height": 381,
+    "credit": {
+      "artist": "Domenico Ghirlandaio",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGiovanni_Medici_-_Pope_Leo_X.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/b0/James-Clerk-Maxwell-1831-1879.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/James-Clerk-Maxwell-1831-1879.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -26477,6 +26971,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AN%C2%B0_9_de_la_place_dans_le_centre_ville_de_Langres.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b2/Raffaello%2C_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de%27_rossi_e_giulio_de%27_medici%2C_1518%2C_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Raffaello%2C_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de%27_rossi_e_giulio_de%27_medici%2C_1518%2C_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 862,
+        "src": "/assets/img/2026-12-01/4282-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1481,
+        "src": "/assets/img/2026-12-01/4282-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1481,
+    "credit": {
+      "artist": "Francesco Bini",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARaffaello%2C_ritratto_di_papa_leone_X_tra_i_cardinali_luigi_de'_rossi_e_giulio_de'_medici%2C_1518%2C_03.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/b2/The_Battle_of_Quiberon_Bay.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -28577,6 +29094,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANew_Hampshire_state_coat_of_arms_(illustrated%2C_1876).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c1/Signature_of_Emperor_Pedro_I_of_Brazil.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Signature_of_Emperor_Pedro_I_of_Brazil.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 273,
+        "src": "/assets/img/2026-12-01/4281-1-640.webp"
+      },
+      {
+        "width": 1012,
+        "height": 431,
+        "src": "/assets/img/2026-12-01/4281-1-1012.webp"
+      }
+    ],
+    "width": 1012,
+    "height": 431,
+    "credit": {
+      "artist": "Signature_of_Emperor_Pedro_I_of_Brazil.jpg: Emperor Dom Pedro I of Brazil (1798-1834) derivative work: PawełMM",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASignature_of_Emperor_Pedro_I_of_Brazil.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c1/Soldat_Franc%C3%A8s_al_Saar.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Soldat_Franc%C3%A8s_al_Saar.jpg",
     "sources": [
@@ -29721,6 +30261,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASaint_Gregorius_Cefalu.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/cb/St_Pauls_aerial_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/cb/St_Pauls_aerial_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 440,
+        "src": "/assets/img/2026-12-02/4290-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 756,
+        "src": "/assets/img/2026-12-02/4290-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 756,
+    "credit": {
+      "artist": "Mark Fosh",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASt_Pauls_aerial_(cropped).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/c/cc/Druso_in_Germania_per_Wikipedia.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -34993,6 +35556,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAWMB02113_HandleyPage_Aircraft.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f4/Estandarte_real_de_Felipe_II.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Estandarte_real_de_Felipe_II.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 845,
+        "src": "/assets/img/2026-12-01/4280-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1452,
+        "src": "/assets/img/2026-12-01/4280-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1452,
+    "credit": {
+      "artist": "Ignacio Gavira",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEstandarte_real_de_Felipe_II.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/f4/Henri_F%C3%A9lix_Emmanuel_Philippoteaux_-_Portrait_of_Napoleon_Bonaparte.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Henri_F%C3%A9lix_Emmanuel_Philippoteaux_-_Portrait_of_Napoleon_Bonaparte.jpg",
     "sources": [
@@ -35487,6 +36073,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWilliam_Rowan_Hamilton_portrait_oval_combined.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E6%BA%A5%E4%BB%AA%E5%86%99%E7%BB%99%E6%96%AF%E5%A4%A7%E6%9E%97%E7%9A%84%E4%BF%A1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E6%BA%A5%E4%BB%AA%E5%86%99%E7%BB%99%E6%96%AF%E5%A4%A7%E6%9E%97%E7%9A%84%E4%BF%A1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 398,
+        "src": "/assets/img/2026-12-02/4289-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 684,
+        "src": "/assets/img/2026-12-02/4289-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 684,
+    "credit": {
+      "artist": "Amarespeco",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A%E6%BA%A5%E4%BB%AA%E5%86%99%E7%BB%99%E6%96%AF%E5%A4%A7%E6%9E%97%E7%9A%84%E4%BF%A1.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f7/Greekfire-madridskylitzes1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
