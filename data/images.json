@@ -4296,6 +4296,24 @@
     "height": 320,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Franciscus_de_Xabier.jpg/3840px-Franciscus_de_Xabier.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Franciscus_de_Xabier.jpg/3840px-Franciscus_de_Xabier.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 816,
+        "src": "/assets/img/2026-12-03/4298-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1403,
+        "src": "/assets/img/2026-12-03/4298-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1403,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Messier51_sRGB.jpg/3840px-Messier51_sRGB.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Messier51_sRGB.jpg/3840px-Messier51_sRGB.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -8663,6 +8681,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AYouth_of_Eltsin.JPG"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1e/Castillo_javier.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Castillo_javier.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 379,
+        "src": "/assets/img/2026-12-03/4298-2-640.webp"
+      },
+      {
+        "width": 801,
+        "height": 474,
+        "src": "/assets/img/2026-12-03/4298-2-801.webp"
+      }
+    ],
+    "width": 801,
+    "height": 474,
+    "credit": {
+      "artist": "es:Usuario:Jsanchezes",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACastillo_javier.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/1e/Wounded_Swedish_ONUC_soldier.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Wounded_Swedish_ONUC_soldier.jpg",
     "sources": [
@@ -11931,6 +11972,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACasa_di_Colombo_Genova_foto_2.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/38/CemAusschnittWienerCodex8615Fol12r.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/CemAusschnittWienerCodex8615Fol12r.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 290,
+        "height": 427,
+        "src": "/assets/img/2026-12-03/4300-1-290.webp"
+      }
+    ],
+    "width": 290,
+    "height": 427,
+    "credit": {
+      "artist": "Urheber unbekannt, Kopie nach einem unbekannten Maler des 15. Jahrhundert",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACemAusschnittWienerCodex8615Fol12r.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/38/Folio_from_the_Jalandhar_recension_of_the_Goindwal_Pothi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/Folio_from_the_Jalandhar_recension_of_the_Goindwal_Pothi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -13403,6 +13462,29 @@
       "license": "CC BY-SA 3.0 de",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-R03618%2C_Locarno%2C_Gustav_Stresemann%2C_Chamberlain%2C_Briand.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/42/Sueleymanname_Akinci-Beys.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/42/Sueleymanname_Akinci-Beys.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 983,
+        "src": "/assets/img/2026-12-03/4300-2-640.webp"
+      },
+      {
+        "width": 907,
+        "height": 1393,
+        "src": "/assets/img/2026-12-03/4300-2-907.webp"
+      }
+    ],
+    "width": 907,
+    "height": 1393,
+    "credit": {
+      "artist": "A painter of the Ottoman Nakkaşhane",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASueleymanname_Akinci-Beys.png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/42/The_Lakota_Wars_%281854-1890%29._The_battlefields_and_the_Lakota_treaty_territory_of_1851_%28circa.%29.png": {
@@ -15025,6 +15107,29 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A%E5%94%AF%E4%B8%80%E5%8F%AF%E9%9D%A0%E7%9A%84%E6%9C%B1%E7%86%B9%E7%94%BB%E5%83%8F.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/50/Bartolom%C3%A9_Esteban_Murillo%2C_Faith_or_The_Church_Triumphant_as%2C_165_x_251_cm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bartolom%C3%A9_Esteban_Murillo%2C_Faith_or_The_Church_Triumphant_as%2C_165_x_251_cm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 428,
+        "src": "/assets/img/2026-12-03/4298-1-640.webp"
+      },
+      {
+        "width": 956,
+        "height": 640,
+        "src": "/assets/img/2026-12-03/4298-1-956.webp"
+      }
+    ],
+    "width": 956,
+    "height": 640,
+    "credit": {
+      "artist": "Bartolomé Esteban Murillo",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABartolom%C3%A9_Esteban_Murillo%2C_Faith_or_The_Church_Triumphant_as%2C_165_x_251_cm.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg": {
@@ -18324,6 +18429,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_West_Indian_Atlas.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6a/Young_Ivan_IV_sits_on_the_grand_throne.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Young_Ivan_IV_sits_on_the_grand_throne.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 385,
+        "height": 728,
+        "src": "/assets/img/2026-12-03/4296-1-385.webp"
+      }
+    ],
+    "width": 385,
+    "height": 728,
+    "credit": {
+      "artist": "Anonymous Russian manuscript illuminators, 1560-1570s Facial Chronicle (Illustrated Chronicle of Ivan the Terrible) (in ",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AYoung_Ivan_IV_sits_on_the_grand_throne.png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/6b/General_Motors_Company_1916.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -22182,6 +22305,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAmir_Abdur_Rahman_Khan_of_Afghanistan-cropped.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/89/Bagan%2C_Burma.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/89/Bagan%2C_Burma.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 418,
+        "src": "/assets/img/2026-12-03/4299-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 719,
+        "src": "/assets/img/2026-12-03/4299-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 719,
+    "credit": {
+      "artist": "Corto Maltese 1999",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABagan%2C_Burma.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/89/Coronation_Henry4_England_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/89/Coronation_Henry4_England_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -23392,6 +23538,24 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALeibnitzrechenmaschine.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/92/Mongol_invasions_of_Burma_%281277-87%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mongol_invasions_of_Burma_%281277-87%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 474,
+        "height": 939,
+        "src": "/assets/img/2026-12-03/4299-0-474.webp"
+      }
+    ],
+    "width": 474,
+    "height": 939,
+    "credit": {
+      "artist": "Hybernator",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMongol_invasions_of_Burma_(1277-87).png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/92/Naturales_4.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -28127,6 +28291,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANeptune_Voyager2_color_calibrated.png"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b9/Paolo_Veronese_%28Nachfolger%29_-_Sultan_Bajozeth_II._-_2246_-_Bavarian_State_Painting_Collections.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Paolo_Veronese_%28Nachfolger%29_-_Sultan_Bajozeth_II._-_2246_-_Bavarian_State_Painting_Collections.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 822,
+        "src": "/assets/img/2026-12-03/4300-0-640.webp"
+      },
+      {
+        "width": 709,
+        "height": 911,
+        "src": "/assets/img/2026-12-03/4300-0-709.webp"
+      }
+    ],
+    "width": 709,
+    "height": 911,
+    "credit": {
+      "artist": "Paolo Veronese",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APaolo_Veronese_(Nachfolger)_-_Sultan_Bajozeth_II._-_2246_-_Bavarian_State_Painting_Collections.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/ba/14_Princes_Gate_Photo_47.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/b/ba/14_Princes_Gate_Photo_47.jpg",
     "sources": [
@@ -28918,6 +29105,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKarol_Wojtyla-1st_comunnion.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c0/Pagan_Empire_--_Sithu_II.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Pagan_Empire_--_Sithu_II.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 264,
+        "height": 583,
+        "src": "/assets/img/2026-12-03/4299-1-264.webp"
+      }
+    ],
+    "width": 264,
+    "height": 583,
+    "credit": {
+      "artist": "Hybernator",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APagan_Empire_--_Sithu_II.PNG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/c/c0/Vlad_%C5%A2epe%C5%9F%2C_the_Impaler%2C_Prince_of_Wallachia_%281456-1462%29_%28died_1477%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -35623,6 +35828,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHenri_F%C3%A9lix_Emmanuel_Philippoteaux_-_Portrait_of_Napoleon_Bonaparte.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ivan_grozny_frame.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ivan_grozny_frame.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 562,
+        "height": 719,
+        "src": "/assets/img/2026-12-03/4296-0-562.webp"
+      }
+    ],
+    "width": 562,
+    "height": 719,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AIvan_grozny_frame.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f4/Sir_Horace_Vere_-_Horatius_Veer_%281565-1635%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
