@@ -3666,6 +3666,24 @@
     "height": 762,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Concilio_Trento_Museo_Buonconsiglio.jpg/3840px-Concilio_Trento_Museo_Buonconsiglio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Concilio_Trento_Museo_Buonconsiglio.jpg/3840px-Concilio_Trento_Museo_Buonconsiglio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 527,
+        "src": "/assets/img/2026-12-04/4307-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 906,
+        "src": "/assets/img/2026-12-04/4307-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 906,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Pavlov_House_Ryazan.JPG/3840px-Pavlov_House_Ryazan.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Pavlov_House_Ryazan.JPG/3840px-Pavlov_House_Ryazan.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4222,6 +4240,24 @@
     ],
     "width": 902,
     "height": 654,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Fraunces_Tavern%2C_south_side.jpg/3840px-Fraunces_Tavern%2C_south_side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Fraunces_Tavern%2C_south_side.jpg/3840px-Fraunces_Tavern%2C_south_side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 423,
+        "src": "/assets/img/2026-12-04/4305-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 728,
+        "src": "/assets/img/2026-12-04/4305-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 728,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/IberianUnionandCouncils.png/3840px-IberianUnionandCouncils.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -5574,6 +5610,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADupre-Mameluk.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/09/Frauncestavern.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/Frauncestavern.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 491,
+        "src": "/assets/img/2026-12-04/4305-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 844,
+        "src": "/assets/img/2026-12-04/4305-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 844,
+    "credit": {
+      "artist": "Jim.henderson",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFrauncestavern.JPG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/09/FrenchGardeNationale.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -8814,6 +8873,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJames_Abram_Garfield%2C_photo_portrait_seated.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mary_Celeste_as_Amazon_in_1861_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 427,
+        "src": "/assets/img/2026-12-04/4304-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 733,
+        "src": "/assets/img/2026-12-04/4304-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 733,
+    "credit": {
+      "artist": "Unconfirmed, possibly Honore Pellegrin (1800–c.1870). This speculative attribution is suggested in Paul Begg: Mary Celes",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMary_Celeste_as_Amazon_in_1861_(cropped).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/1f/North_Pacific_Subtropical_Convergence_Zone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/North_Pacific_Subtropical_Convergence_Zone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -8830,6 +8912,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANorth_Pacific_Subtropical_Convergence_Zone.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1f/Villageview.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Villageview.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-04/4304-1-640.webp"
+      }
+    ],
+    "width": 640,
+    "height": 480,
+    "credit": {
+      "artist": "Dan Conlin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AVillageview.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/20/Age_of_Caliphs.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -13590,6 +13690,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABorj-toghrul.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/43/James_Mitchell_Ashley_-_Brady-Handy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/James_Mitchell_Ashley_-_Brady-Handy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 1062,
+        "src": "/assets/img/2026-12-04/4303-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1825,
+        "src": "/assets/img/2026-12-04/4303-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1825,
+    "credit": {
+      "artist": "Mathew Benjamin Brady / Levin Corbin Handy",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJames_Mitchell_Ashley_-_Brady-Handy.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/43/Woman%27s_Rights_Convention.jpg": {
@@ -24517,6 +24640,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADrusus_the_Elder%2C_bronze_bust%2C_MANN.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9b/George_McCord_-_New_York_Harbor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/George_McCord_-_New_York_Harbor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 491,
+        "height": 600,
+        "src": "/assets/img/2026-12-04/4304-2-491.webp"
+      }
+    ],
+    "width": 491,
+    "height": 600,
+    "credit": {
+      "artist": "George McCord",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGeorge_McCord_-_New_York_Harbor.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pakistan_Mountain_Ranges_BMNG.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pakistan_Mountain_Ranges_BMNG.jpg",
     "sources": [
@@ -26123,6 +26264,29 @@
         "width": 1100,
         "height": 1418,
         "src": "/assets/img/2026-07-21/2457-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1418,
+    "credit": {
+      "artist": "Alexander Gardner",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAbraham_Lincoln_O-77_matte_collodion_print.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 824,
+        "src": "/assets/img/2026-12-04/4303-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1418,
+        "src": "/assets/img/2026-12-04/4303-0-1100.webp"
       }
     ],
     "width": 1100,
@@ -28376,6 +28540,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMahmud_ibn_Sebuktegin_attacks_the_fortress_of_Zarang.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/ba/Washington%27s_Farewell_by_Alonzo_Chappel_1866.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Washington%27s_Farewell_by_Alonzo_Chappel_1866.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 491,
+        "src": "/assets/img/2026-12-04/4305-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 844,
+        "src": "/assets/img/2026-12-04/4305-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 844,
+    "credit": {
+      "artist": "Alonzo Chappel",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWashington's_Farewell_by_Alonzo_Chappel_1866.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bayeux_Tapestry_scene57_Harold_death.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -32702,6 +32889,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AUSCapitol1800.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/de/AdoptionOf13thAmendment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/AdoptionOf13thAmendment.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 525,
+        "height": 584,
+        "src": "/assets/img/2026-12-04/4303-2-640.webp"
+      },
+      {
+        "width": 902,
+        "height": 1004,
+        "src": "/assets/img/2026-12-04/4303-2-1100.webp"
+      }
+    ],
+    "width": 902,
+    "height": 1004,
+    "credit": {
+      "artist": "Harper's Weekly, 18 February 1865",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAdoptionOf13thAmendment.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/de/Byzanz-_Michael_III.%2C_Theodora_und_Thecla_-_M%C3%BCnzkabinett%2C_Berlin_-_5480493.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
