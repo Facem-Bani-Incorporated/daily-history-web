@@ -4170,6 +4170,24 @@
     "height": 1467,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Europe_1748-1766_en.png/3840px-Europe_1748-1766_en.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Europe_1748-1766_en.png/3840px-Europe_1748-1766_en.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 456,
+        "src": "/assets/img/2026-12-05/4310-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 784,
+        "src": "/assets/img/2026-12-05/4310-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 784,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/John_Paul_Jones2.jpg/3840px-John_Paul_Jones2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/John_Paul_Jones2.jpg/3840px-John_Paul_Jones2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4638,6 +4656,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANasser_in_1969_(3x4_close_cropped).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/00/Porta_Saturno%2C_Quartiere_Colle%2CArpino_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/Porta_Saturno%2C_Quartiere_Colle%2CArpino_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-12-05/4314-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-12-05/4314-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
+    "credit": {
+      "artist": "gerry.scappaticci",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APorta_Saturno%2C_Quartiere_Colle%2CArpino_.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/00/Roman_Empire_Trajan_117AD.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -15209,6 +15250,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AScuttleFleetNHMDF.JPG"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4f/The_Young_Cicero_Reading.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/The_Young_Cicero_Reading.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 486,
+        "src": "/assets/img/2026-12-05/4314-2-640.webp"
+      },
+      {
+        "width": 985,
+        "height": 748,
+        "src": "/assets/img/2026-12-05/4314-2-985.webp"
+      }
+    ],
+    "width": 985,
+    "height": 748,
+    "credit": {
+      "artist": "Vincenzo Foppa",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Young_Cicero_Reading.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/50/%E5%94%AF%E4%B8%80%E5%8F%AF%E9%9D%A0%E7%9A%84%E6%9C%B1%E7%86%B9%E7%94%BB%E5%83%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E5%94%AF%E4%B8%80%E5%8F%AF%E9%9D%A0%E7%9A%84%E6%9C%B1%E7%86%B9%E7%94%BB%E5%83%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -15450,6 +15514,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABendixen_Ansgar.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/52/Fran%C3%A7ois_Clouet_-_King_Charles_IX_of_France%2C_bust-length_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/52/Fran%C3%A7ois_Clouet_-_King_Charles_IX_of_France%2C_bust-length_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 770,
+        "src": "/assets/img/2026-12-05/4312-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1322,
+        "src": "/assets/img/2026-12-05/4312-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1322,
+    "credit": {
+      "artist": "François Clouet",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFran%C3%A7ois_Clouet_-_King_Charles_IX_of_France%2C_bust-length_portrait.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/52/Nellie_Bly_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -16184,6 +16271,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASpain_Andalusia_Cordoba_BW_2015-10-27_13-54-14.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/57/Statue_of_King_Manuel_I_of_Portugal_by_Nicolau_Chanterene.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/Statue_of_King_Manuel_I_of_Portugal_by_Nicolau_Chanterene.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 945,
+        "src": "/assets/img/2026-12-05/4311-0-640.webp"
+      },
+      {
+        "width": 706,
+        "height": 1043,
+        "src": "/assets/img/2026-12-05/4311-0-706.webp"
+      }
+    ],
+    "width": 706,
+    "height": 1043,
+    "credit": {
+      "artist": "Gilles Messian from Paris, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AStatue_of_King_Manuel_I_of_Portugal_by_Nicolau_Chanterene.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/57/The_Jamaica_Insurrection.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -17136,6 +17246,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMatthiasStom-SaintJerome-Nantes.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5f/Portrait_of_King_Charles_IX_of_France_%281550%E2%80%931574%29%2C_by_After_Fran%C3%A7ois_Clouet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Portrait_of_King_Charles_IX_of_France_%281550%E2%80%931574%29%2C_by_After_Fran%C3%A7ois_Clouet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 873,
+        "src": "/assets/img/2026-12-05/4312-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1501,
+        "src": "/assets/img/2026-12-05/4312-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1501,
+    "credit": {
+      "artist": "After François Clouet",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APortrait_of_King_Charles_IX_of_France_(1550%E2%80%931574)%2C_by_After_Fran%C3%A7ois_Clouet.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5f/Vivekananda_Image_August_1894.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Vivekananda_Image_August_1894.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -18076,6 +18209,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHalve_Maen_front.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/67/HPIM1359_Leuthen_Battle_area_2004_Krzysztof_Dusza.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/67/HPIM1359_Leuthen_Battle_area_2004_Krzysztof_Dusza.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 379,
+        "src": "/assets/img/2026-12-05/4310-2-640.webp"
+      },
+      {
+        "width": 935,
+        "height": 554,
+        "src": "/assets/img/2026-12-05/4310-2-935.webp"
+      }
+    ],
+    "width": 935,
+    "height": 554,
+    "credit": {
+      "artist": "No machine-readable author provided. Trockey~commonswiki assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHPIM1359_Leuthen_Battle_area_2004_Krzysztof_Dusza.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/67/Jurchen_woodblock_print.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -20587,6 +20743,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACandidate_Higgs_Events_in_ATLAS_and_CMS.png"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/7/79/D._Manuel_I_-_Missae_partes_decantari_solitae%2C_c._1500_%28%C3%96sterreichischen_Nationalbibliothek%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/79/D._Manuel_I_-_Missae_partes_decantari_solitae%2C_c._1500_%28%C3%96sterreichischen_Nationalbibliothek%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 640,
+        "src": "/assets/img/2026-12-05/4311-1-640.webp"
+      },
+      {
+        "width": 662,
+        "height": 662,
+        "src": "/assets/img/2026-12-05/4311-1-662.webp"
+      }
+    ],
+    "width": 662,
+    "height": 662,
+    "credit": {
+      "artist": "Gent-Brügger Schule",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AD._Manuel_I_-_Missae_partes_decantari_solitae%2C_c._1500_(%C3%96sterreichischen_Nationalbibliothek).png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/79/General_Gregorio_del_Pilar_and_troops_in_Pampanga_c1898.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/7/79/General_Gregorio_del_Pilar_and_troops_in_Pampanga_c1898.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -20764,6 +20943,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABotha_gouvernment_1910.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7a/Fons_Vitae_%28c._1515-1517%29_-_Colijn_de_Coter_%28attributed%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Fons_Vitae_%28c._1515-1517%29_-_Colijn_de_Coter_%28attributed%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 835,
+        "src": "/assets/img/2026-12-05/4311-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1435,
+        "src": "/assets/img/2026-12-05/4311-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1435,
+    "credit": {
+      "artist": "Attributed to Colijn de Coter",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFons_Vitae_(c._1515-1517)_-_Colijn_de_Coter_(attributed).png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mckinley_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -22536,6 +22738,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATitian_-_Portrait_of_Charles_V_Seated_-_WGA22964.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 960,
+        "src": "/assets/img/2026-12-05/4314-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1650,
+        "src": "/assets/img/2026-12-05/4314-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1650,
+    "credit": {
+      "artist": "José Luiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/8a/Falaise_Chateau_Guillaume_Conquerant_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -27253,6 +27478,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWampanoag2.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fran%C3%A7ois_Clouet_-_Portrait_of_King_Charles_IX_of_France%2C_full_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fran%C3%A7ois_Clouet_-_Portrait_of_King_Charles_IX_of_France%2C_full_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 1242,
+        "src": "/assets/img/2026-12-05/4312-2-640.webp"
+      },
+      {
+        "width": 956,
+        "height": 1855,
+        "src": "/assets/img/2026-12-05/4312-2-956.webp"
+      }
+    ],
+    "width": 956,
+    "height": 1855,
+    "credit": {
+      "artist": "François Clouet",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFran%C3%A7ois_Clouet_-_Portrait_of_King_Charles_IX_of_France%2C_full_portrait.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mariner_4_Launch_Preparations.jpeg": {
@@ -32211,6 +32459,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGreat_hurricane_of_1780_Sint_Eustatius.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d8/Battle_of_Leuthen_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Battle_of_Leuthen_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 509,
+        "src": "/assets/img/2026-12-05/4310-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 875,
+        "src": "/assets/img/2026-12-05/4310-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 875,
+    "credit": {
+      "artist": "Carl Röchling",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Leuthen_2.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/d8/Benjamin_Franklin_Birthplace_2.JPG": {
