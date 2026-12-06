@@ -3077,6 +3077,24 @@
     "height": 825,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Defense_Of_Ryazan.jpg/3840px-Defense_Of_Ryazan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Defense_Of_Ryazan.jpg/3840px-Defense_Of_Ryazan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 355,
+        "src": "/assets/img/2026-12-06/4320-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 611,
+        "src": "/assets/img/2026-12-06/4320-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 611,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Philadelphia_skyline_20240528_%28cropped_2-1%29.jpg/3840px-Philadelphia_skyline_20240528_%28cropped_2-1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Philadelphia_skyline_20240528_%28cropped_2-1%29.jpg/3840px-Philadelphia_skyline_20240528_%28cropped_2-1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4258,6 +4276,42 @@
     ],
     "width": 902,
     "height": 654,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Plaza_Grande_-_Quito.jpg/3840px-Plaza_Grande_-_Quito.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Plaza_Grande_-_Quito.jpg/3840px-Plaza_Grande_-_Quito.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 257,
+        "src": "/assets/img/2026-12-06/4322-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 441,
+        "src": "/assets/img/2026-12-06/4322-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 441,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Quito_calle_Venezuela_Basilica.jpg/3840px-Quito_calle_Venezuela_Basilica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Quito_calle_Venezuela_Basilica.jpg/3840px-Quito_calle_Venezuela_Basilica.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 425,
+        "src": "/assets/img/2026-12-06/4322-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 732,
+        "src": "/assets/img/2026-12-06/4322-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 732,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Fraunces_Tavern%2C_south_side.jpg/3840px-Fraunces_Tavern%2C_south_side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -11696,6 +11750,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWilliam_the_Conqueror_(TFA).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/35/1236-1242_Mongol_invasions_of_Europe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/35/1236-1242_Mongol_invasions_of_Europe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 375,
+        "src": "/assets/img/2026-12-06/4320-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 645,
+        "src": "/assets/img/2026-12-06/4320-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 645,
+    "credit": {
+      "artist": "Qiushufang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A1236-1242_Mongol_invasions_of_Europe.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/35/Battle_of_New_Orleans.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/3/35/Battle_of_New_Orleans.jpg",
     "sources": [
@@ -16867,6 +16944,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AZumbidospalmares.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5d/Adam_Crosswhite.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Adam_Crosswhite.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 831,
+        "src": "/assets/img/2026-12-06/4319-2-640.webp"
+      },
+      {
+        "width": 768,
+        "height": 997,
+        "src": "/assets/img/2026-12-06/4319-2-768.webp"
+      }
+    ],
+    "width": 768,
+    "height": 997,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAdam_Crosswhite.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5d/Boris_Yeltsin_%283x4_close_cropped%29.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Boris_Yeltsin_%283x4_close_cropped%29.jpg",
     "sources": [
@@ -21753,6 +21853,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AChaney%2C_Goodman%2C_Schwerner_station_wagon%2C_1964.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/80/Folio_20_verso._The_quriltay_of_Mongol_princes_prior_to_the_Russian_campaign_of_634_%281236_CE%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Folio_20_verso._The_quriltay_of_Mongol_princes_prior_to_the_Russian_campaign_of_634_%281236_CE%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 391,
+        "src": "/assets/img/2026-12-06/4320-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 673,
+        "src": "/assets/img/2026-12-06/4320-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 673,
+    "credit": {
+      "artist": "Late 14th century artist",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFolio_20_verso._The_quriltay_of_Mongol_princes_prior_to_the_Russian_campaign_of_634_(1236_CE).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/80/Lys_Assia_%281957%29.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Lys_Assia_%281957%29.jpg",
     "sources": [
@@ -24338,6 +24461,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_guest_house_and_its_gardens_Wellcome_L0025010.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/96/Torturing_American_citizens_page_129.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Torturing_American_citizens_page_129.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 435,
+        "height": 669,
+        "src": "/assets/img/2026-12-06/4319-0-640.webp"
+      },
+      {
+        "width": 713,
+        "height": 1096,
+        "src": "/assets/img/2026-12-06/4319-0-713.webp"
+      }
+    ],
+    "width": 713,
+    "height": 1096,
+    "credit": {
+      "artist": "Template:Solomon Northup",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATorturing_American_citizens_page_129.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/96/Tribal_Council_Building%2C_Isleta_Pueblo_NM.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Tribal_Council_Building%2C_Isleta_Pueblo_NM.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -26094,6 +26240,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AConstantine_multiple_CdM_Beistegui_233.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a6/Detail_of_Wilson_Chinn_photograph_%22VBM%22.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Detail_of_Wilson_Chinn_photograph_%22VBM%22.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 235,
+        "height": 235,
+        "src": "/assets/img/2026-12-06/4319-1-235.webp"
+      }
+    ],
+    "width": 235,
+    "height": 235,
+    "credit": {
+      "artist": "Myron Holly Kimball",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADetail_of_Wilson_Chinn_photograph_%22VBM%22.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/a6/Gutthiuda.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -30596,6 +30760,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACapture_de_S%C3%A9ville_par_Ferdinand_III.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c8/General_Thomas_Fairfax_%281612-1671%29_by_Robert_Walker_and_studio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/General_Thomas_Fairfax_%281612-1671%29_by_Robert_Walker_and_studio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 703,
+        "src": "/assets/img/2026-12-06/4321-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1209,
+        "src": "/assets/img/2026-12-06/4321-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1209,
+    "credit": {
+      "artist": "Workshop of Robert Walker",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGeneral_Thomas_Fairfax_(1612-1671)_by_Robert_Walker_and_studio.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c8/IV_corpo_durante_la_campagna_di_Russia.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/IV_corpo_durante_la_campagna_di_Russia.jpg",
     "sources": [
@@ -31292,6 +31479,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Pyongyang_by_Mizuno_To.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/ce/Edward_Bower_%281597-1667%29_-_Charles_I_%281600%E2%80%931649%29%2C_at_His_Trial_-_353001_-_National_Trust.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Edward_Bower_%281597-1667%29_-_Charles_I_%281600%E2%80%931649%29%2C_at_His_Trial_-_353001_-_National_Trust.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 855,
+        "src": "/assets/img/2026-12-06/4321-1-640.webp"
+      },
+      {
+        "width": 898,
+        "height": 1200,
+        "src": "/assets/img/2026-12-06/4321-1-898.webp"
+      }
+    ],
+    "width": 898,
+    "height": 1200,
+    "credit": {
+      "artist": "Edward Bower",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEdward_Bower_(1597-1667)_-_Charles_I_(1600%E2%80%931649)%2C_at_His_Trial_-_353001_-_National_Trust.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/ce/Electric_railway_train.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Electric_railway_train.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -31740,6 +31950,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAssinatura_do_Santos_Dumont_2.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d1/Carlos_Manuel_de_Cespedes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Carlos_Manuel_de_Cespedes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 391,
+        "height": 580,
+        "src": "/assets/img/2026-12-06/4318-1-391.webp"
+      }
+    ],
+    "width": 391,
+    "height": 580,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACarlos_Manuel_de_Cespedes.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/d1/Edward_Winslow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -33584,6 +33812,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADe_aankomst_der_Geuzen_met_Boisot_op_de_Vliet_te_Leiden.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e0/DiegoVelazquezCuellar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/DiegoVelazquezCuellar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 525,
+        "height": 675,
+        "src": "/assets/img/2026-12-06/4318-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1413,
+        "src": "/assets/img/2026-12-06/4318-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1413,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADiegoVelazquezCuellar.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/e/e0/Druck_Augsburger_Reichsfrieden.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Druck_Augsburger_Reichsfrieden.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -33830,6 +34081,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMLK_and_Malcolm_X_USNWR_cropped.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_great_civil_war_of_the_times_of_Charles_I._and_Cromwell_%281857%29_%2814576034779%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_great_civil_war_of_the_times_of_Charles_I._and_Cromwell_%281857%29_%2814576034779%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 446,
+        "src": "/assets/img/2026-12-06/4321-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 766,
+        "src": "/assets/img/2026-12-06/4321-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 766,
+    "credit": {
+      "artist": "Internet Archive Book Images",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_great_civil_war_of_the_times_of_Charles_I._and_Cromwell_(1857)_(14576034779)_(cropped).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e2/News._V.E._Day_BAnQ_P48S1P12270.jpg": {
@@ -34598,6 +34872,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMoralia_in_Job_MS_dragonslayer.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e7/Quito_in_1615_by_Guam%C3%A1n_Poma.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Quito_in_1615_by_Guam%C3%A1n_Poma.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 393,
+        "height": 549,
+        "src": "/assets/img/2026-12-06/4322-2-393.webp"
+      }
+    ],
+    "width": 393,
+    "height": 549,
+    "credit": {
+      "artist": "Felipe Huaman Puma de Ayala",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AQuito_in_1615_by_Guam%C3%A1n_Poma.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e7/Steuben_-_Bataille_de_Poitiers.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -37460,6 +37752,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADer_St%C3%A4nker.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/fc/Human_remains_in_Cuba.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Human_remains_in_Cuba.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 486,
+        "src": "/assets/img/2026-12-06/4318-2-640.webp"
+      },
+      {
+        "width": 1054,
+        "height": 800,
+        "src": "/assets/img/2026-12-06/4318-2-1054.webp"
+      }
+    ],
+    "width": 1054,
+    "height": 800,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHuman_remains_in_Cuba.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/fc/Leo_Trotsky_1888_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
