@@ -3720,6 +3720,24 @@
     "height": 825,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg/3840px-Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg/3840px-Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 500,
+        "src": "/assets/img/2026-12-07/4329-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 860,
+        "src": "/assets/img/2026-12-07/4329-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 860,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Slaveshipposter.jpg/3840px-Slaveshipposter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Slaveshipposter.jpg/3840px-Slaveshipposter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -14020,6 +14038,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAnglo-Flemish_School%2C_Arthur%2C_Prince_of_Wales_(Granard_portrait)_-004_(cropped).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/45/Coin_of_Yusuf_ibn_Abi%27l-Saj%2C_minted_in_Ardabil.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/45/Coin_of_Yusuf_ibn_Abi%27l-Saj%2C_minted_in_Ardabil.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 307,
+        "src": "/assets/img/2026-12-07/4329-0-640.webp"
+      },
+      {
+        "width": 800,
+        "height": 384,
+        "src": "/assets/img/2026-12-07/4329-0-800.webp"
+      }
+    ],
+    "width": 800,
+    "height": 384,
+    "credit": {
+      "artist": "User:LouisAragon (uploader)",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACoin_of_Yusuf_ibn_Abi'l-Saj%2C_minted_in_Ardabil.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/45/LeipzigLeibniz.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/45/LeipzigLeibniz.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -14404,6 +14445,24 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AApple_IIc_with_monitor.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/48/Bas-c%C3%B4t%C3%A9_nord%2C_baie_VI_Otto_II_Rex_%28dernier_tiers_XIIe%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/48/Bas-c%C3%B4t%C3%A9_nord%2C_baie_VI_Otto_II_Rex_%28dernier_tiers_XIIe%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 419,
+        "height": 900,
+        "src": "/assets/img/2026-12-07/4328-2-419.webp"
+      }
+    ],
+    "width": 419,
+    "height": 900,
+    "credit": {
+      "artist": "http://www.crdp-strasbourg.fr/data/albums/bas_cotes/index.php?img=5&amp;parent=20",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABas-c%C3%B4t%C3%A9_nord%2C_baie_VI_Otto_II_Rex_(dernier_tiers_XIIe).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/48/Erdbeben_Basel_Jauslin.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -17326,6 +17385,29 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AM._S._Subbulakshmi_(03).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5f/39-manasses-chronicle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/39-manasses-chronicle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 352,
+        "src": "/assets/img/2026-12-07/4327-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 605,
+        "src": "/assets/img/2026-12-07/4327-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 605,
+    "credit": {
+      "artist": "Original: Constantine Manasses",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A39-manasses-chronicle.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5f/MatthiasStom-SaintJerome-Nantes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -22996,6 +23078,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANapoleon_i_Poniatowski_Lipsk.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8a/Otto_II_%28HRE%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Otto_II_%28HRE%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 889,
+        "src": "/assets/img/2026-12-07/4328-0-640.webp"
+      },
+      {
+        "width": 824,
+        "height": 1145,
+        "src": "/assets/img/2026-12-07/4328-0-824.webp"
+      }
+    ],
+    "width": 824,
+    "height": 1145,
+    "credit": {
+      "artist": "Meister des Registrum Gregorii",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOtto_II_(HRE).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/8a/Prelude_to_the_Battle_of_Vyazma_1812.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Prelude_to_the_Battle_of_Vyazma_1812.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -23311,6 +23416,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APhil2.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8c/Solidus_of_Justin_II_%28obverse%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Solidus_of_Justin_II_%28obverse%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 600,
+        "height": 597,
+        "src": "/assets/img/2026-12-07/4327-0-600.webp"
+      }
+    ],
+    "width": 600,
+    "height": 597,
+    "credit": {
+      "artist": "Artemide Aste",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASolidus_of_Justin_II_(obverse).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/8c/Tycho_Cas_SN1572.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -25349,6 +25472,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHoughton_Inc_6316.10_(A)_-_Girolamo_Savonarola%2C_1496_-_cropped.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9d/Justin_II_Solidus_Alexandria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Justin_II_Solidus_Alexandria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 328,
+        "src": "/assets/img/2026-12-07/4327-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 564,
+        "src": "/assets/img/2026-12-07/4327-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 564,
+    "credit": {
+      "artist": "Byzantium565",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJustin_II_Solidus_Alexandria.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9d/King_James_I_of_England_and_VI_of_Scotland_by_Arnold_van_Brounckhorst.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/King_James_I_of_England_and_VI_of_Scotland_by_Arnold_van_Brounckhorst.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -26959,6 +27105,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMariano_Luis_de_Urquijo_(Museo_del_Prado).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/ac/Otton_II_et_Th%C3%A9ophano.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Otton_II_et_Th%C3%A9ophano.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 1096,
+        "src": "/assets/img/2026-12-07/4328-1-640.webp"
+      },
+      {
+        "width": 1088,
+        "height": 1863,
+        "src": "/assets/img/2026-12-07/4328-1-1088.webp"
+      }
+    ],
+    "width": 1088,
+    "height": 1863,
+    "credit": {
+      "artist": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOtton_II_et_Th%C3%A9ophano.JPG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/ac/San_Marino_constitution_1600.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -29192,6 +29361,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABerlin_Wall_at_the_Reagan_Library.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/bc/Book_Al_Sufi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Book_Al_Sufi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 518,
+        "src": "/assets/img/2026-12-07/4330-1-640.webp"
+      }
+    ],
+    "width": 640,
+    "height": 518,
+    "credit": {
+      "artist": "Abd al-Rahman al-Sufi",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABook_Al_Sufi.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/bc/Jan_davids_de_heem-fleurs_avec_portrait_guillaume_III_d%27Orange.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Jan_davids_de_heem-fleurs_avec_portrait_guillaume_III_d%27Orange.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -30740,6 +30927,29 @@
       "license": "No restrictions",
       "licenseUrl": "https://www.flickr.com/commons/usage/",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMilitary_(6393759933)_(retouched).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c8/Al-Sufi_depicted_in_Albrecht_D%C3%BCrers_%27The_Northern_Celestial_Hemisphere%27_%281515%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Al-Sufi_depicted_in_Albrecht_D%C3%BCrers_%27The_Northern_Celestial_Hemisphere%27_%281515%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 704,
+        "src": "/assets/img/2026-12-07/4330-0-640.webp"
+      },
+      {
+        "width": 933,
+        "height": 1027,
+        "src": "/assets/img/2026-12-07/4330-0-933.webp"
+      }
+    ],
+    "width": 933,
+    "height": 1027,
+    "credit": {
+      "artist": "Albrecht Dürer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAl-Sufi_depicted_in_Albrecht_D%C3%BCrers_'The_Northern_Celestial_Hemisphere'_(1515).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/c/c8/Capture_de_S%C3%A9ville_par_Ferdinand_III.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
