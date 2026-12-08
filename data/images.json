@@ -7830,6 +7830,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AArticles_of_Association.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/18/Battle_of_the_Falkland_Islands%2C_1914_%28retouched%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/18/Battle_of_the_Falkland_Islands%2C_1914_%28retouched%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 386,
+        "src": "/assets/img/2026-12-08/4334-0-640.webp"
+      },
+      {
+        "width": 800,
+        "height": 482,
+        "src": "/assets/img/2026-12-08/4334-0-800.webp"
+      }
+    ],
+    "width": 800,
+    "height": 482,
+    "credit": {
+      "artist": "William Lionel Wyllie",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABattle_of_the_Falkland_Islands%2C_1914_(retouched).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/18/Elizabeth_Bourchier_Cromwell.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/1/18/Elizabeth_Bourchier_Cromwell.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -10763,6 +10786,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMichel_Sittow_004.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ostasiengeschwader_Graf_Spee_in_Chile.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ostasiengeschwader_Graf_Spee_in_Chile.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 392,
+        "src": "/assets/img/2026-12-08/4334-2-640.webp"
+      },
+      {
+        "width": 740,
+        "height": 453,
+        "src": "/assets/img/2026-12-08/4334-2-740.webp"
+      }
+    ],
+    "width": 740,
+    "height": 453,
+    "credit": {
+      "artist": "R. Sennede (as credited in Die Grosse Zeit)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOstasiengeschwader_Graf_Spee_in_Chile.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Tabula_hungariae.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -13849,6 +13895,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJames_Mitchell_Ashley_-_Brady-Handy.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/43/RIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/RIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 421,
+        "src": "/assets/img/2026-12-08/4333-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 723,
+        "src": "/assets/img/2026-12-08/4333-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 723,
+    "credit": {
+      "artist": "U. Ivanov / Ю. Иванов",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/43/Woman%27s_Rights_Convention.jpg": {
@@ -17408,6 +17477,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A39-manasses-chronicle.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5f/Inmaculada_Concepci%C3%B3n_de_Aranjuez.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Inmaculada_Concepci%C3%B3n_de_Aranjuez.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 1192,
+        "src": "/assets/img/2026-12-08/4335-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 2048,
+        "src": "/assets/img/2026-12-08/4335-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 2048,
+    "credit": {
+      "artist": "Bartolomé Esteban Murillo",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AInmaculada_Concepci%C3%B3n_de_Aranjuez.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5f/MatthiasStom-SaintJerome-Nantes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -22334,6 +22426,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APueblo01.png"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/84/Dufu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Dufu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 886,
+        "src": "/assets/img/2026-12-08/4337-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1522,
+        "src": "/assets/img/2026-12-08/4337-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1522,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADufu.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/84/Hayton_of_Corycus_before_Pope_Clement_V.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Hayton_of_Corycus_before_Pope_Clement_V.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -25134,6 +25249,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADrusus_the_Elder%2C_bronze_bust%2C_MANN.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9b/DuFuStatue2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/DuFuStatue2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-12-08/4337-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-12-08/4337-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
+    "credit": {
+      "artist": "Fanghong",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADuFuStatue2.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9b/George_McCord_-_New_York_Harbor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/George_McCord_-_New_York_Harbor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -25360,6 +25498,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOdo_bayeux_tapestry.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9c/Portrait_of_Margaret_Hughes_by_Peter_Lely%2C_1672.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Portrait_of_Margaret_Hughes_by_Peter_Lely%2C_1672.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 805,
+        "src": "/assets/img/2026-12-08/4336-0-640.webp"
+      },
+      {
+        "width": 795,
+        "height": 1000,
+        "src": "/assets/img/2026-12-08/4336-0-795.webp"
+      }
+    ],
+    "width": 795,
+    "height": 1000,
+    "credit": {
+      "artist": "Peter Lely",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Margaret_Hughes_by_Peter_Lely%2C_1672.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/9c/Worcester_chronicle_-_Henry_I_in_a_hulk.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -27811,6 +27972,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWampanoag2.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b2/Dorset_Gardens_riverfront.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Dorset_Gardens_riverfront.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 587,
+        "src": "/assets/img/2026-12-08/4336-1-640.webp"
+      },
+      {
+        "width": 700,
+        "height": 642,
+        "src": "/assets/img/2026-12-08/4336-1-700.webp"
+      }
+    ],
+    "width": 700,
+    "height": 642,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADorset_Gardens_riverfront.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fran%C3%A7ois_Clouet_-_Portrait_of_King_Charles_IX_of_France%2C_full_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -31300,6 +31484,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASaint_Gregorius_Cefalu.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/cb/Scharnhorst2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Scharnhorst2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 391,
+        "src": "/assets/img/2026-12-08/4334-1-640.webp"
+      },
+      {
+        "width": 1024,
+        "height": 625,
+        "src": "/assets/img/2026-12-08/4334-1-1024.webp"
+      }
+    ],
+    "width": 1024,
+    "height": 625,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AScharnhorst2.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/cb/St_Pauls_aerial_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/cb/St_Pauls_aerial_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -31531,6 +31738,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJoshua_Hett_Smith_House_from_The_Picturesque_Hudson_1915.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lely_-_Portrait_of_an_Unknown_Woman_-_Tate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lely_-_Portrait_of_an_Unknown_Woman_-_Tate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 795,
+        "src": "/assets/img/2026-12-08/4336-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1366,
+        "src": "/assets/img/2026-12-08/4336-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1366,
+    "credit": {
+      "artist": "Peter Lely",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALely_-_Portrait_of_an_Unknown_Woman_-_Tate.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/c/cd/Master_Noakes%2C_a_mental_calculator_Wellcome_L0034923.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -36742,6 +36972,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAWMB02113_HandleyPage_Aircraft.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f4/Dufuschina.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Dufuschina.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 471,
+        "height": 371,
+        "src": "/assets/img/2026-12-08/4337-1-471.webp"
+      }
+    ],
+    "width": 471,
+    "height": 371,
+    "credit": {
+      "artist": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADufuschina.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f4/Estandarte_real_de_Felipe_II.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
