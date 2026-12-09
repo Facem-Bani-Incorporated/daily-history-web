@@ -3311,6 +3311,24 @@
     "height": 546,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg/3840px-Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg/3840px-Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 525,
+        "height": 790,
+        "src": "/assets/img/2026-12-09/4342-1-640.webp"
+      },
+      {
+        "width": 748,
+        "height": 1125,
+        "src": "/assets/img/2026-12-09/4342-1-1100.webp"
+      }
+    ],
+    "width": 748,
+    "height": 1125,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/AMSTERDAM_HOLLAND_APRIL_2013_%288711705082%29.jpg/3840px-AMSTERDAM_HOLLAND_APRIL_2013_%288711705082%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/AMSTERDAM_HOLLAND_APRIL_2013_%288711705082%29.jpg/3840px-AMSTERDAM_HOLLAND_APRIL_2013_%288711705082%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -7193,6 +7211,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGuy_Carleton.webp"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/13/Liberte-egalite-fraternite-tympanum-church-saint-pancrace-aups-var.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/Liberte-egalite-fraternite-tympanum-church-saint-pancrace-aups-var.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 500,
+        "height": 340,
+        "src": "/assets/img/2026-12-09/4344-1-500.webp"
+      }
+    ],
+    "width": 500,
+    "height": 340,
+    "credit": {
+      "artist": "Greudin",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALiberte-egalite-fraternite-tympanum-church-saint-pancrace-aups-var.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/13/Peter_II_of_Aragon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/Peter_II_of_Aragon.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -10742,6 +10778,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AIllumination_of_Henry_IV_(cropped).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2c/Virgen_de_guadalupe1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Virgen_de_guadalupe1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 525,
+        "height": 817,
+        "src": "/assets/img/2026-12-09/4342-0-640.webp"
+      },
+      {
+        "width": 788,
+        "height": 1226,
+        "src": "/assets/img/2026-12-09/4342-0-788.webp"
+      }
+    ],
+    "width": 788,
+    "height": 1226,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AVirgen_de_guadalupe1.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/2d/During_the_battle_of_Indus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/During_the_battle_of_Indus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -11226,6 +11285,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AStephenson's_Rocket.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/30/William_Miller_by_Charles_Turner%2C_after_Sharpe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/William_Miller_by_Charles_Turner%2C_after_Sharpe.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-12-09/4345-2-640.webp"
+      },
+      {
+        "width": 1044,
+        "height": 1392,
+        "src": "/assets/img/2026-12-09/4345-2-1044.webp"
+      }
+    ],
+    "width": 1044,
+    "height": 1392,
+    "credit": {
+      "artist": "Charles Turner",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWilliam_Miller_by_Charles_Turner%2C_after_Sharpe.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/31/A_nun%2C_traditionally_identified_as_Suor_Maria_Celeste%2C_daugh_Wellcome_L0031890.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -15138,6 +15220,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALanding_of_Henry_Hudson%2C_1609%2C_at_Verplanck_Point%2C_New_York%2C_by_Robert_Walter_Weir.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4d/First_page_of_the_1905_French_law_on_the_separation_of_Church_and_State.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/First_page_of_the_1905_French_law_on_the_separation_of_Church_and_State.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 435,
+        "height": 587,
+        "src": "/assets/img/2026-12-09/4344-0-640.webp"
+      },
+      {
+        "width": 808,
+        "height": 1090,
+        "src": "/assets/img/2026-12-09/4344-0-808.webp"
+      }
+    ],
+    "width": 808,
+    "height": 1090,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFirst_page_of_the_1905_French_law_on_the_separation_of_Church_and_State.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg",
     "sources": [
@@ -17257,6 +17362,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANuclear_reactor_in_dimona_(israel).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5d/Pyrolusite_radiating.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Pyrolusite_radiating.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 397,
+        "height": 325,
+        "src": "/assets/img/2026-12-09/4346-1-397.webp"
+      }
+    ],
+    "width": 397,
+    "height": 325,
+    "credit": {
+      "artist": "Aram Dulyan (User:Aramgutang)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APyrolusite_radiating.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rock_climbing_practice_wall.jpg": {
@@ -22835,6 +22958,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APlain_of_Marathon_with_Pine_Forest_and_Wetlands%2C_May_2015_-_panoramio.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/87/Traffic_lights.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/Traffic_lights.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 631,
+        "src": "/assets/img/2026-12-09/4343-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1084,
+        "src": "/assets/img/2026-12-09/4343-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1084,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATraffic_lights.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/87/Vitrina-1.v1311695239.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/Vitrina-1.v1311695239.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -24045,6 +24191,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGarfield-at-16.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/91/Modern_British_LED_Traffic_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Modern_British_LED_Traffic_Light.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-12-09/4343-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-12-09/4343-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
+    "credit": {
+      "artist": "Unisouth",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AModern_British_LED_Traffic_Light.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/91/Newspaper_fatima_353.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -25400,6 +25569,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABenjamin_Franklin_-_Join_or_Die.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9c/Carl_Wilhelm_Scheele_by_Johann_Gottfried_Scheffner_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Carl_Wilhelm_Scheele_by_Johann_Gottfried_Scheffner_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 525,
+        "height": 700,
+        "src": "/assets/img/2026-12-09/4346-0-640.webp"
+      },
+      {
+        "width": 1050,
+        "height": 1400,
+        "src": "/assets/img/2026-12-09/4346-0-1050.webp"
+      }
+    ],
+    "width": 1050,
+    "height": 1400,
+    "credit": {
+      "artist": "Johann Gottfried Scheffner",
+      "license": "PDM-owner",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACarl_Wilhelm_Scheele_by_Johann_Gottfried_Scheffner_(cropped).png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9c/CH-53_landing_at_Defense_Attach%C3%A9_Office_compound%2C_Operation_Frequent_Wind.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/CH-53_landing_at_Defense_Attach%C3%A9_Office_compound%2C_Operation_Frequent_Wind.jpg",
     "sources": [
@@ -25521,6 +25713,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APortrait_of_Margaret_Hughes_by_Peter_Lely%2C_1672.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9c/Retrato_del_conde_de_los_Andes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Retrato_del_conde_de_los_Andes.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 918,
+        "src": "/assets/img/2026-12-09/4345-1-640.webp"
+      },
+      {
+        "width": 834,
+        "height": 1196,
+        "src": "/assets/img/2026-12-09/4345-1-834.webp"
+      }
+    ],
+    "width": 834,
+    "height": 1196,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARetrato_del_conde_de_los_Andes.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/9c/Worcester_chronicle_-_Henry_I_in_a_hulk.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -25966,6 +26181,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHerrera_Decada_VII_Cabrilho_portugues.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a0/Le_Rire_-_S%C3%A9paration_de_l%27Eglise_et_de_l%27Etat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Le_Rire_-_S%C3%A9paration_de_l%27Eglise_et_de_l%27Etat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 705,
+        "src": "/assets/img/2026-12-09/4344-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1212,
+        "src": "/assets/img/2026-12-09/4344-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1212,
+    "credit": {
+      "artist": "Charles Lucien Léandre",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALe_Rire_-_S%C3%A9paration_de_l'Eglise_et_de_l'Etat.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/a1/AduC_196_Lac%C3%A9p%C3%A8de_%28B.G%2CE._de_Laville%2C_comte_de%2C_1756-1825%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -31223,6 +31461,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AIV_corpo_durante_la_campagna_di_Russia.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c8/Japanese_signal_aokibashi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Japanese_signal_aokibashi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 427,
+        "src": "/assets/img/2026-12-09/4343-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 733,
+        "src": "/assets/img/2026-12-09/4343-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 733,
+    "credit": {
+      "artist": "わいはま",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJapanese_signal_aokibashi.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mariner_4_1304_1964novembemariner4.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mariner_4_1304_1964novembemariner4.jpg",
     "sources": [
@@ -34032,6 +34293,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AStanis%C5%82aw_Poniatowski.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/df/Batalla_de_Ayacucho_by_Mart%C3%ADn_Tovar_y_Tovar_%281827_-_1902%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Batalla_de_Ayacucho_by_Mart%C3%ADn_Tovar_y_Tovar_%281827_-_1902%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 451,
+        "src": "/assets/img/2026-12-09/4345-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 776,
+        "src": "/assets/img/2026-12-09/4345-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 776,
+    "credit": {
+      "artist": "Martín Tovar y Tovar",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABatalla_de_Ayacucho_by_Mart%C3%ADn_Tovar_y_Tovar_(1827_-_1902).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/df/Calixtus_II.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Calixtus_II.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -36166,6 +36450,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABundesarchiv_Bild_183-R96361%2C_Dachau%2C_Konzentrationslager.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/e/ee/El_Rostro_de_la_Virgen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/ee/El_Rostro_de_la_Virgen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 422,
+        "height": 467,
+        "src": "/assets/img/2026-12-09/4342-2-515.webp"
+      },
+      {
+        "width": 515,
+        "height": 570,
+        "src": "/assets/img/2026-12-09/4342-2-515.webp"
+      }
+    ],
+    "width": 515,
+    "height": 570,
+    "credit": {
+      "artist": "user:Lyricmac",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEl_Rostro_de_la_Virgen.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/e/ee/Hope_Diamond_Closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Hope_Diamond_Closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -37279,6 +37586,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAlexander_I_of_Russia_by_G.Dawe_(1826%2C_Peterhof).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chlorine-sample.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chlorine-sample.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-12-09/4346-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-12-09/4346-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
+    "credit": {
+      "artist": "Benjah-bmm27",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AChlorine-sample.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f6/Consolation-Lake-Szmurlo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
