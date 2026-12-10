@@ -3311,6 +3311,24 @@
     "height": 546,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nyk%C3%B6pingshus_nov._2020.jpg/3840px-Nyk%C3%B6pingshus_nov._2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nyk%C3%B6pingshus_nov._2020.jpg/3840px-Nyk%C3%B6pingshus_nov._2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 385,
+        "src": "/assets/img/2026-12-10/4353-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 662,
+        "src": "/assets/img/2026-12-10/4353-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 662,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg/3840px-Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg/3840px-Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -8109,6 +8127,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASkanderbeginottomancourt.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/19/Allegory_of_the_League_of_Cambrai.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/Allegory_of_the_League_of_Cambrai.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 204,
+        "height": 339,
+        "src": "/assets/img/2026-12-10/4350-1-204.webp"
+      }
+    ],
+    "width": 204,
+    "height": 339,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAllegory_of_the_League_of_Cambrai.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/19/BeershebaSerai00138v.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/BeershebaSerai00138v.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -10568,6 +10604,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Bannockburn.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cinq_ma%C3%AEtres_de_la_Renaissance_florentine_-_Uccello_%28Louvre%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cinq_ma%C3%AEtres_de_la_Renaissance_florentine_-_Uccello_%28Louvre%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 803,
+        "src": "/assets/img/2026-12-10/4351-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1379,
+        "src": "/assets/img/2026-12-10/4351-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1379,
+    "credit": {
+      "artist": "Florentine School, Unknown Master, Italian (active late 15th century) ; généralement attribuée à Paolo Uccello",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACinq_ma%C3%AEtres_de_la_Renaissance_florentine_-_Uccello_(Louvre).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/2b/John_the_Fearless_assassination.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/2b/John_the_Fearless_assassination.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -12981,6 +13040,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHarald_Hardraades_saga-Pil_i_strupen-W._Wetlesen.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3c/Paolo_Uccello_044.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Paolo_Uccello_044.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 1033,
+        "src": "/assets/img/2026-12-10/4351-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1776,
+        "src": "/assets/img/2026-12-10/4351-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1776,
+    "credit": {
+      "artist": "Paolo Uccello",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APaolo_Uccello_044.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/3d/Afonso_de_Albuquerque_%28Sloane%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Afonso_de_Albuquerque_%28Sloane%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -13767,6 +13849,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHoragolla_Walauwa%2C_Atthanagalla%2C_Sri_Lanka.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/41/Italia._Cambiamenti_territoriali_%281495-1535%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/41/Italia._Cambiamenti_territoriali_%281495-1535%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 589,
+        "src": "/assets/img/2026-12-10/4350-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1013,
+        "src": "/assets/img/2026-12-10/4350-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1013,
+    "credit": {
+      "artist": "-kayac-",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AItalia._Cambiamenti_territoriali_(1495-1535).png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/41/Saint_Remy_baptise_Clovis_d%C3%A9tail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -30246,6 +30351,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AQ._Pompeius_Rufus%2C_denarius%2C_54_BC%2C_RRC_434-1_(Sulla_only).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c0/Birger_of_Sweden_%281280%29_bust_2009_%C3%96rebro_%282%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Birger_of_Sweden_%281280%29_bust_2009_%C3%96rebro_%282%29_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 590,
+        "height": 843,
+        "src": "/assets/img/2026-12-10/4353-1-590.webp"
+      }
+    ],
+    "width": 590,
+    "height": 843,
+    "credit": {
+      "artist": "Jacob Truedson Demitz",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABirger_of_Sweden_(1280)_bust_2009_%C3%96rebro_(2)_crop.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c0/Hyman_Rickover_inspecting_USS_Nautilus.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Hyman_Rickover_inspecting_USS_Nautilus.jpg",
     "sources": [
@@ -37238,6 +37361,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJimCrowCar2.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f3/Paolo_Uccello_Heiliger_Georg_und_der_Drachen_1_470.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Paolo_Uccello_Heiliger_Georg_und_der_Drachen_1_470.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 490,
+        "src": "/assets/img/2026-12-10/4351-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 842,
+        "src": "/assets/img/2026-12-10/4351-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 842,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APaolo_Uccello_Heiliger_Georg_und_der_Drachen_1_470.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f3/Revolutionary_soldiers_prepare_to_attack_Hankow.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
