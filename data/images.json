@@ -3450,6 +3450,24 @@
     "height": 1468,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/3840px-Anonymous_-_Prise_de_la_Bastille.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/3840px-Anonymous_-_Prise_de_la_Bastille.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 505,
+        "src": "/assets/img/2026-12-11/4359-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 867,
+        "src": "/assets/img/2026-12-11/4359-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 867,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/The_Two-faced_Whirlpool_Galaxy.jpg/3840px-The_Two-faced_Whirlpool_Galaxy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/The_Two-faced_Whirlpool_Galaxy.jpg/3840px-The_Two-faced_Whirlpool_Galaxy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -6321,6 +6339,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGottfried_Wilhelm_Leibniz_c1700.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0d/Guglielmo_Marconi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Guglielmo_Marconi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 852,
+        "src": "/assets/img/2026-12-11/4358-0-640.webp"
+      },
+      {
+        "width": 987,
+        "height": 1314,
+        "src": "/assets/img/2026-12-11/4358-0-987.webp"
+      }
+    ],
+    "width": 987,
+    "height": 1314,
+    "credit": {
+      "artist": "Pach Brothers",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGuglielmo_Marconi.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lawn_Tennis_Court_1874.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lawn_Tennis_Court_1874.jpg",
     "sources": [
@@ -6365,6 +6406,29 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMoscow_State_University_Tunguska_event_2014-01_1389528710.JPG"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0d/Parliaments_and_Sovereign_Councils_of_the_Kingdom_of_France_in_1789_%28fr%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Parliaments_and_Sovereign_Councils_of_the_Kingdom_of_France_in_1789_%28fr%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 615,
+        "src": "/assets/img/2026-12-11/4359-1-640.webp"
+      },
+      {
+        "width": 767,
+        "height": 737,
+        "src": "/assets/img/2026-12-11/4359-1-767.webp"
+      }
+    ],
+    "width": 767,
+    "height": 737,
+    "credit": {
+      "artist": "Paris91",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AParliaments_and_Sovereign_Councils_of_the_Kingdom_of_France_in_1789_(fr).png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sch%C3%A4del_Hingerichteter_Hamburg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -12221,6 +12285,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKelly_Field_-_A_Successful_Practice_Flight_Over_an_Aviation_Field.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/36/Marconi%27s_first_radio_transmitter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/36/Marconi%27s_first_radio_transmitter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 950,
+        "src": "/assets/img/2026-12-11/4358-1-640.webp"
+      },
+      {
+        "width": 924,
+        "height": 1372,
+        "src": "/assets/img/2026-12-11/4358-1-924.webp"
+      }
+    ],
+    "width": 924,
+    "height": 1372,
+    "credit": {
+      "artist": "Guglielmo Marconi",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMarconi's_first_radio_transmitter.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/36/Massacre_of_the_Vaudois_of_Merindol.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/3/36/Massacre_of_the_Vaudois_of_Merindol.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -16842,6 +16929,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADom_Pedro_I_1800.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/59/Guglielmo_Marconi_keksint%C3%B6ineen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/59/Guglielmo_Marconi_keksint%C3%B6ineen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 416,
+        "src": "/assets/img/2026-12-11/4358-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 715,
+        "src": "/assets/img/2026-12-11/4358-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 715,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGuglielmo_Marconi_keksint%C3%B6ineen.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E6%9D%8E%E9%9A%86%E5%9F%BA%E5%83%8F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -23961,6 +24071,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASrebrenica_2005_burial.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8e/Troisordres.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Troisordres.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 792,
+        "src": "/assets/img/2026-12-11/4359-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1362,
+        "src": "/assets/img/2026-12-11/4359-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1362,
+    "credit": {
+      "artist": "M. P.",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATroisordres.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/8f/1998_United_States_embassy_in_Nairobi_bombings_IDF_relief_VII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
