@@ -5797,6 +5797,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATrait%C3%A9_de_Campo-Formio_12_sur_12_-_Archives_Nationales_-_AE-III-50bis.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/0/08/Wvs_1885.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Wvs_1885.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 386,
+        "height": 458,
+        "src": "/assets/img/2026-12-13/4378-0-386.webp"
+      }
+    ],
+    "width": 386,
+    "height": 458,
+    "credit": {
+      "artist": "Photograph",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWvs_1885.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/09/Dupre-Mameluk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/Dupre-Mameluk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
