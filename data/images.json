@@ -2879,6 +2879,24 @@
     "height": 731,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Washington_the_soldier.jpg/3840px-Washington_the_soldier.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Washington_the_soldier.jpg/3840px-Washington_the_soldier.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 440,
+        "src": "/assets/img/2026-12-14/4384-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 757,
+        "src": "/assets/img/2026-12-14/4384-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 757,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Carpenters%27_Hall%2C_Philadelphia%2C_U.S.%2C_May_2015.jpg/3840px-Carpenters%27_Hall%2C_Philadelphia%2C_U.S.%2C_May_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Carpenters%27_Hall%2C_Philadelphia%2C_U.S.%2C_May_2015.jpg/3840px-Carpenters%27_Hall%2C_Philadelphia%2C_U.S.%2C_May_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -7821,6 +7839,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALe_Petit_Journal_Balkan_Crisis_(1908).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/1/16/Max_Planck_Wirkungsquantums_20050815.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/16/Max_Planck_Wirkungsquantums_20050815.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 856,
+        "src": "/assets/img/2026-12-14/4385-1-640.webp"
+      },
+      {
+        "width": 730,
+        "height": 976,
+        "src": "/assets/img/2026-12-14/4385-1-730.webp"
+      }
+    ],
+    "width": 730,
+    "height": 976,
+    "credit": {
+      "artist": null,
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMax_Planck_Wirkungsquantums_20050815.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/16/Portrait_of_Discoverer_of_Livingstone_%284671166%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -20013,6 +20054,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AZhao_Kuangyin_is_proclaimed_emperor.png"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6f/Amundsen_in_fur_skins.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Amundsen_in_fur_skins.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 861,
+        "src": "/assets/img/2026-12-14/4386-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1480,
+        "src": "/assets/img/2026-12-14/4386-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1480,
+    "credit": {
+      "artist": "AnonymousUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAmundsen_in_fur_skins.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/6f/Battle_of_Varna_1444.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Battle_of_Varna_1444.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -21946,6 +22010,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACollier's_1921_World_War_-_Marines_in_Belleau_Wood_by_Georges_Scott.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-12-14/4384-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-12-14/4384-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
+    "credit": {
+      "artist": "Gilbert Stuart",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGilbert_Stuart_Williamstown_Portrait_of_George_Washington_(3x4_cropped).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/7b/M%C3%A9daille_c%C3%A9l%C3%A9brant_le_sacre_de_Napol%C3%A9on_Ier_par_Pie_VII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/M%C3%A9daille_c%C3%A9l%C3%A9brant_le_sacre_de_Napol%C3%A9on_Ier_par_Pie_VII.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -22550,6 +22637,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABataille_de_la_Rochelle.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/80/Belgica_schiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Belgica_schiff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 400,
+        "height": 282,
+        "src": "/assets/img/2026-12-14/4386-2-400.webp"
+      }
+    ],
+    "width": 400,
+    "height": 282,
+    "credit": {
+      "artist": "Frederick Cook",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABelgica_schiff.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/80/Chaney%2C_Goodman%2C_Schwerner_station_wagon%2C_1964.jpg": {
@@ -23629,6 +23734,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATitian_-_Portrait_of_Charles_V_Seated_-_WGA22964.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8a/Amundsenboy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Amundsenboy.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 974,
+        "src": "/assets/img/2026-12-14/4386-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1675,
+        "src": "/assets/img/2026-12-14/4386-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1675,
+    "credit": {
+      "artist": "National Library of Norway",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAmundsenboy.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -27338,6 +27466,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AShah_Jahan_and_Mumtaz_Mahal.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a7/Max_Planck_%281858-1947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Max_Planck_%281858-1947%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 899,
+        "src": "/assets/img/2026-12-14/4385-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1545,
+        "src": "/assets/img/2026-12-14/4385-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1545,
+    "credit": {
+      "artist": "Unknown authorUnknown author, credited to Transocean Berlin (see imprint in the lower right corner)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMax_Planck_(1858-1947).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg": {
@@ -31756,6 +31907,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APilatre_de_Rozier.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c6/Residence_of_the_Washington_Family_on_the_Rappahannock.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Residence_of_the_Washington_Family_on_the_Rappahannock.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 431,
+        "src": "/assets/img/2026-12-14/4384-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 741,
+        "src": "/assets/img/2026-12-14/4384-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 741,
+    "credit": {
+      "artist": "Hays",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AResidence_of_the_Washington_Family_on_the_Rappahannock.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/c/c7/Amelia_Earhart_birthplace_from_NE_1.JPG": {
