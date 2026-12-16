@@ -2969,6 +2969,24 @@
     "height": 1466,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/ATLAS_OR_TENNESSEE-ALABAMA.jpg/3840px-ATLAS_OR_TENNESSEE-ALABAMA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/ATLAS_OR_TENNESSEE-ALABAMA.jpg/3840px-ATLAS_OR_TENNESSEE-ALABAMA.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 393,
+        "src": "/assets/img/2026-12-15/4393-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 675,
+        "src": "/assets/img/2026-12-15/4393-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 675,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Home_of_Warren_G._Harding_2011.jpg/3840px-Home_of_Warren_G._Harding_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Home_of_Warren_G._Harding_2011.jpg/3840px-Home_of_Warren_G._Harding_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -3345,6 +3363,24 @@
     ],
     "width": 1100,
     "height": 662,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg/3840px-Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg/3840px-Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 882,
+        "src": "/assets/img/2026-12-15/4391-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1516,
+        "src": "/assets/img/2026-12-15/4391-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1516,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg/3840px-Dibujo_Escudo_de_Armas_de_M%C3%A9xico.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -4636,6 +4672,24 @@
     ],
     "width": 1100,
     "height": 834,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/ATLAS_OR_KENTUCKY-TENNESSEE.jpg/3840px-ATLAS_OR_KENTUCKY-TENNESSEE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/ATLAS_OR_KENTUCKY-TENNESSEE.jpg/3840px-ATLAS_OR_KENTUCKY-TENNESSEE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 393,
+        "src": "/assets/img/2026-12-15/4393-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 677,
+        "src": "/assets/img/2026-12-15/4393-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 677,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sugar_cane_knife%2C_1800s%2C_Danish_West_Indies.jpg/3840px-Sugar_cane_knife%2C_1800s%2C_Danish_West_Indies.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -9803,6 +9857,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALafayette_Bunnell_1880.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/22/Seal_of_Basil_II.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Seal_of_Basil_II.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 610,
+        "src": "/assets/img/2026-12-15/4392-1-640.webp"
+      },
+      {
+        "width": 1028,
+        "height": 980,
+        "src": "/assets/img/2026-12-15/4392-1-1028.webp"
+      }
+    ],
+    "width": 1028,
+    "height": 980,
+    "credit": {
+      "artist": "Dumbarton Oaks",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASeal_of_Basil_II.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/23/%E5%8D%97%E5%AE%8B%E7%96%86%E5%9F%9F%E5%9B%BE%EF%BC%88%E7%AE%80%EF%BC%89.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/%E5%8D%97%E5%AE%8B%E7%96%86%E5%9F%9F%E5%9B%BE%EF%BC%88%E7%AE%80%EF%BC%89.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -9975,6 +10052,24 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAllegheny_Observatory_(8098380656).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/24/Alp_Arslan_on_throne_Majma_al-Tawarikh_by_Hafiz_Abru_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Alp_Arslan_on_throne_Majma_al-Tawarikh_by_Hafiz_Abru_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 484,
+        "height": 618,
+        "src": "/assets/img/2026-12-15/4394-0-484.webp"
+      }
+    ],
+    "width": 484,
+    "height": 618,
+    "credit": {
+      "artist": "Hafiz-i Abru",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAlp_Arslan_on_throne_Majma_al-Tawarikh_by_Hafiz_Abru_(cropped).png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/24/Howard_carter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -11813,6 +11908,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APortrait_of_David_Starr_Jordan.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/32/Sacre_Henry6_England-France_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sacre_Henry6_England-France_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 618,
+        "src": "/assets/img/2026-12-16/4403-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1063,
+        "src": "/assets/img/2026-12-16/4403-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1063,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASacre_Henry6_England-France_02.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/32/WestuinghouseSteamAndAirBrakes_USP144006.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -17333,6 +17451,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGiuseppe_e_Anita_Garibaldi_trovano_rifugio_a_San_Marino.JPG"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5b/Henry_VI_accession.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Henry_VI_accession.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 989,
+        "src": "/assets/img/2026-12-16/4403-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1699,
+        "src": "/assets/img/2026-12-16/4403-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1699,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHenry_VI_accession.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/5b/Norman_Macbeth_-_Sir_James_Young_Simpson._Royal_College_of_Physicians_of_Edinburgh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Norman_Macbeth_-_Sir_James_Young_Simpson._Royal_College_of_Physicians_of_Edinburgh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -19394,6 +19535,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFerdinand_II_King_of_Bohemia_Holy_Roman_Emperor.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/69/Tang_Dynasty_sancai_pottery_camel_and_man.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/Tang_Dynasty_sancai_pottery_camel_and_man.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 427,
+        "src": "/assets/img/2026-12-16/4400-1-640.webp"
+      },
+      {
+        "width": 720,
+        "height": 480,
+        "src": "/assets/img/2026-12-16/4400-1-720.webp"
+      }
+    ],
+    "width": 720,
+    "height": 480,
+    "credit": {
+      "artist": "Gary Lee Todd",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATang_Dynasty_sancai_pottery_camel_and_man.JPG"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/69/Theodore_Roosevelt_by_the_Pach_Bros_%284x5_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/Theodore_Roosevelt_by_the_Pach_Bros_%284x5_cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -19589,6 +19753,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AYoung_Ivan_IV_sits_on_the_grand_throne.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6b/Catherine_of_Aragon_%281485-1536%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Catherine_of_Aragon_%281485-1536%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 759,
+        "src": "/assets/img/2026-12-16/4402-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1304,
+        "src": "/assets/img/2026-12-16/4402-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1304,
+    "credit": {
+      "artist": "Lucas Horenbout",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACatherine_of_Aragon_(1485-1536).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/6b/General_Motors_Company_1916.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -22992,6 +23179,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AChristiansBeforeSaladin.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/83/Dinar_of_Muhammad_Alp_Arslan%2C_AH_455-465.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/83/Dinar_of_Muhammad_Alp_Arslan%2C_AH_455-465.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 314,
+        "src": "/assets/img/2026-12-15/4394-2-640.webp"
+      },
+      {
+        "width": 800,
+        "height": 393,
+        "src": "/assets/img/2026-12-15/4394-2-800.webp"
+      }
+    ],
+    "width": 800,
+    "height": 393,
+    "credit": {
+      "artist": "11th-century mint master",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADinar_of_Muhammad_Alp_Arslan%2C_AH_455-465.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/83/IsabellaofCastile03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/83/IsabellaofCastile03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -24478,6 +24688,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABattle_of_Caporetto.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8f/Harper%27s_weekly_%281865%29_%2814577710099%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Harper%27s_weekly_%281865%29_%2814577710099%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 423,
+        "src": "/assets/img/2026-12-15/4393-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 727,
+        "src": "/assets/img/2026-12-15/4393-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 727,
+    "credit": {
+      "artist": "Internet Archive Book Images",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHarper's_weekly_(1865)_(14577710099).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/8f/Meeting_of_Henry_VIII_and_Maximilian.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -26537,6 +26770,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANo-nb_bldsa_1c051_Henry_Morton_Stanley.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ten_Jiedushi_of_Tang.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Ten_Jiedushi_of_Tang.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 450,
+        "src": "/assets/img/2026-12-16/4400-0-640.webp"
+      },
+      {
+        "width": 1032,
+        "height": 725,
+        "src": "/assets/img/2026-12-16/4400-0-1032.webp"
+      }
+    ],
+    "width": 1032,
+    "height": 725,
+    "credit": {
+      "artist": "SY",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATen_Jiedushi_of_Tang.png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/9d/Thomas_Edison2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -28750,6 +29006,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJames-Clerk-Maxwell-1831-1879.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b0/Michel_Sittow_002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Michel_Sittow_002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 357,
+        "height": 500,
+        "src": "/assets/img/2026-12-16/4402-2-357.webp"
+      }
+    ],
+    "width": 357,
+    "height": 500,
+    "credit": {
+      "artist": "Michael Sittow",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMichel_Sittow_002.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/b1/Admiralty_Chart_No_657_Isthmus_of_Panama_Showing_The_Proposed_Panama_Canal_and_the_Railway_._._._%2C_Published_1885.jpg": {
@@ -31528,6 +31802,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAntoine_III_de_Gramont_-_Basque_Museum_in_Bayonne.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c4/BezeklikSogdianMerchants.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c4/BezeklikSogdianMerchants.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 406,
+        "height": 323,
+        "src": "/assets/img/2026-12-16/4400-2-406.webp"
+      }
+    ],
+    "width": 406,
+    "height": 323,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABezeklikSogdianMerchants.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mausoleum_of_Emperor_Jomei.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mausoleum_of_Emperor_Jomei.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -33475,6 +33767,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKunz_von_der_Rosen.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d1/Sitting_Bull_by_Goff%2C_1881.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Sitting_Bull_by_Goff%2C_1881.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 976,
+        "src": "/assets/img/2026-12-15/4391-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1677,
+        "src": "/assets/img/2026-12-15/4391-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1677,
+    "credit": {
+      "artist": "Orlando Scott Goff",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASitting_Bull_by_Goff%2C_1881.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/d2/Battle_of_Jena.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Battle_of_Jena.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -33629,6 +33944,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMalik-Shah_I.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d4/Coronation_of_Basil_II_as_co-emperor_by_Patriarch_Polyeuctus.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Coronation_of_Basil_II_as_co-emperor_by_Patriarch_Polyeuctus.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 384,
+        "src": "/assets/img/2026-12-15/4392-2-640.webp"
+      },
+      {
+        "width": 974,
+        "height": 584,
+        "src": "/assets/img/2026-12-15/4392-2-974.webp"
+      }
+    ],
+    "width": 974,
+    "height": 584,
+    "credit": {
+      "artist": "Unknown, 13th-century author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACoronation_of_Basil_II_as_co-emperor_by_Patriarch_Polyeuctus.png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/d4/De_slag_aan_de_Boyne_%28Ierland%29_tussen_Jacobus_II_en_Willem_III%2C_12_juli_1690_Rijksmuseum_SK-A-605.jpeg": {
@@ -34115,6 +34453,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGreat_hurricane_of_1780_Sint_Eustatius.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d7/Juan_de_Flandes_002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Juan_de_Flandes_002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 960,
+        "src": "/assets/img/2026-12-16/4402-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1649,
+        "src": "/assets/img/2026-12-16/4402-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1649,
+    "credit": {
+      "artist": "Juan de Flandes",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJuan_de_Flandes_002.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/d8/Battle_of_Leuthen_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -34609,6 +34970,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AArthurCatherine.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/dc/Basilios_II.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Basilios_II.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 795,
+        "src": "/assets/img/2026-12-15/4392-0-640.webp"
+      },
+      {
+        "width": 720,
+        "height": 894,
+        "src": "/assets/img/2026-12-15/4392-0-720.webp"
+      }
+    ],
+    "width": 720,
+    "height": 894,
+    "credit": {
+      "artist": "from the Middle Ages, unknown",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABasilios_II.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/dc/Malcolm3Canmore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -35888,6 +36272,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEmancipation_Proclamation_WDL2714.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e4/Henry_VI_of_England%2C_Shrewsbury_book.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Henry_VI_of_England%2C_Shrewsbury_book.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 552,
+        "height": 794,
+        "src": "/assets/img/2026-12-16/4403-0-552.webp"
+      }
+    ],
+    "width": 552,
+    "height": 794,
+    "credit": {
+      "artist": "Poems and Romances (Shrewsbury book), illuminated by the MASTER OF JOHN TALBOT",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHenry_VI_of_England%2C_Shrewsbury_book.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e4/Malcum_Camnoir.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -41694,6 +42096,24 @@
     ],
     "width": 250,
     "height": 383,
+    "credit": null
+  },
+  "https://upload.wikimedia.org/wikipedia/en/5/50/Sittingbullharpersweekly.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/5/50/Sittingbullharpersweekly.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 525,
+        "height": 730,
+        "src": "/assets/img/2026-12-15/4391-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1529,
+        "src": "/assets/img/2026-12-15/4391-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1529,
     "credit": null
   },
   "https://upload.wikimedia.org/wikipedia/en/5/53/Alexander_Duncan_Turnbull_1901%2C_Boer_War.jpg": {
