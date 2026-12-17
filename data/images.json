@@ -3504,6 +3504,24 @@
     "height": 1468,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Blood_transfusion_B.jpg/3840px-Blood_transfusion_B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Blood_transfusion_B.jpg/3840px-Blood_transfusion_B.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-17/4409-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2026-12-17/4409-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/3840px-Anonymous_-_Prise_de_la_Bastille.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/3840px-Anonymous_-_Prise_de_la_Bastille.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -3790,6 +3808,24 @@
     ],
     "width": 1100,
     "height": 762,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg/3840px-Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg/3840px-Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 426,
+        "src": "/assets/img/2026-12-17/4408-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 732,
+        "src": "/assets/img/2026-12-17/4408-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 732,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Concilio_Trento_Museo_Buonconsiglio.jpg/3840px-Concilio_Trento_Museo_Buonconsiglio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -4546,6 +4582,24 @@
     ],
     "width": 1100,
     "height": 825,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Blood_bag_2020.jpg/3840px-Blood_bag_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Blood_bag_2020.jpg/3840px-Blood_bag_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-12-17/4409-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-12-17/4409-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Boston_-_panoramio_%2823%29.jpg/3840px-Boston_-_panoramio_%2823%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -8706,6 +8760,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AChrysler_World_Headquarters_and_Technology_Center_(51378087937).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1b/Dickinson%27s_Letter_III_in_The_Pennsylvania_Chronicle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Dickinson%27s_Letter_III_in_The_Pennsylvania_Chronicle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 351,
+        "src": "/assets/img/2026-12-17/4407-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 603,
+        "src": "/assets/img/2026-12-17/4407-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 603,
+    "credit": {
+      "artist": "John Dickinson, The Pennsylvania Chronicle",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADickinson's_Letter_III_in_The_Pennsylvania_Chronicle.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/1b/Essex_photo_03_b.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Essex_photo_03_b.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -10610,6 +10687,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEdison's_Menlo_Park_Lab.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/28/Jalal_al-Din_Rumi%2C_Showing_His_Love_for_His_Young_Disciple_Hussam_al-Din_Chelebi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Jalal_al-Din_Rumi%2C_Showing_His_Love_for_His_Young_Disciple_Hussam_al-Din_Chelebi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 377,
+        "height": 679,
+        "src": "/assets/img/2026-12-17/4408-0-555.webp"
+      },
+      {
+        "width": 555,
+        "height": 1000,
+        "src": "/assets/img/2026-12-17/4408-0-555.webp"
+      }
+    ],
+    "width": 555,
+    "height": 1000,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJalal_al-Din_Rumi%2C_Showing_His_Love_for_His_Young_Disciple_Hussam_al-Din_Chelebi.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/28/Jethro_Tull_seed_drill_%281762%29.png": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Jethro_Tull_seed_drill_%281762%29.png",
     "sources": [
@@ -10920,6 +11020,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACinq_ma%C3%AEtres_de_la_Renaissance_florentine_-_Uccello_(Louvre).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2b/Francesco_Salviati_-_Portrait_of_Totila%2C_c._1549.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Francesco_Salviati_-_Portrait_of_Totila%2C_c._1549.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 880,
+        "src": "/assets/img/2026-12-17/4410-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1512,
+        "src": "/assets/img/2026-12-17/4410-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1512,
+    "credit": {
+      "artist": "Francesco Salviati",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFrancesco_Salviati_-_Portrait_of_Totila%2C_c._1549.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/2b/John_the_Fearless_assassination.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -14064,6 +14187,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AParis_Peace_Conference.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/40/Parliament_Stamp_Act1765.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Parliament_Stamp_Act1765.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 416,
+        "height": 800,
+        "src": "/assets/img/2026-12-17/4407-1-416.webp"
+      }
+    ],
+    "width": 416,
+    "height": 800,
+    "credit": {
+      "artist": "British Parliment 1765",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AParliament_Stamp_Act1765.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/40/Scottish_22_shillings_coin_1553.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/40/Scottish_22_shillings_coin_1553.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -16520,6 +16661,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AYoung_Thomas_Edison.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/53/Ahmad_ibn_Hajji_Abi_Bakr_al-Katib_-_Double-page_Illuminated_Frontispiece_-_Walters_W6252B_-_Full_Page.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ahmad_ibn_Hajji_Abi_Bakr_al-Katib_-_Double-page_Illuminated_Frontispiece_-_Walters_W6252B_-_Full_Page.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 975,
+        "src": "/assets/img/2026-12-17/4408-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1677,
+        "src": "/assets/img/2026-12-17/4408-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1677,
+    "credit": {
+      "artist": "Rumi",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAhmad_ibn_Hajji_Abi_Bakr_al-Katib_-_Double-page_Illuminated_Frontispiece_-_Walters_W6252B_-_Full_Page.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/53/Balc%C3%B3n_homenaxe_%C3%A1_expedici%C3%B3n_Balmis%2C_domus_A_Coru%C3%B1a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/5/53/Balc%C3%B3n_homenaxe_%C3%A1_expedici%C3%B3n_Balmis%2C_domus_A_Coru%C3%B1a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -17165,6 +17329,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Jamaica_Insurrection.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/57/Walls_of_Rome_6th_century_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/Walls_of_Rome_6th_century_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 453,
+        "src": "/assets/img/2026-12-17/4410-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 779,
+        "src": "/assets/img/2026-12-17/4410-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 779,
+    "credit": {
+      "artist": "Edward Stanford",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWalls_of_Rome_6th_century_(cropped).png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/58/George_B_Selden_Road_engine_Pat_549%2C160_drawing.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -18527,6 +18714,29 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADow_jones_daily_close_logged.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/61/Erythrozytenkonzentrat_neu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/Erythrozytenkonzentrat_neu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 926,
+        "src": "/assets/img/2026-12-17/4409-0-640.webp"
+      },
+      {
+        "width": 879,
+        "height": 1272,
+        "src": "/assets/img/2026-12-17/4409-0-879.webp"
+      }
+    ],
+    "width": 879,
+    "height": 1272,
+    "credit": {
+      "artist": "Erythrozytenkonzentrat.jpg: Pflegewiki-User Würfel derivative work:Midnightsnack",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AErythrozytenkonzentrat_neu.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/61/HaymarketRiot-Harpers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -26499,6 +26709,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOdo_bayeux_tapestry.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9c/Porta_Asinaria_2948.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Porta_Asinaria_2948.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-17/4410-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2026-12-17/4410-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": {
+      "artist": "user:Lalupa",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APorta_Asinaria_2948.JPG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/9c/Portrait_of_Margaret_Hughes_by_Peter_Lely%2C_1672.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -39320,6 +39553,29 @@
         "width": 1100,
         "height": 722,
         "src": "/assets/img/2026-06-07/1355-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 722,
+    "credit": {
+      "artist": "John Trumbull",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADeclaration_of_Independence_(1819)%2C_by_John_Trumbull.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 420,
+        "src": "/assets/img/2026-12-17/4407-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 722,
+        "src": "/assets/img/2026-12-17/4407-0-1100.webp"
       }
     ],
     "width": 1100,
