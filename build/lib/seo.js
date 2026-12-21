@@ -2,7 +2,7 @@
 'use strict';
 
 const { SITE_URL, SITE_NAME, LANGS, DEFAULT_LANG, ARCHIVE_SLUG } = require('./config');
-const { t, formatDate } = require('./i18n');
+const { t, formatDate, monthName } = require('./i18n');
 
 const esc = (s) => String(s ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -14,6 +14,11 @@ const storyPath   = (lang, date) => `/${lang}/${ARCHIVE_SLUG}/${date}/`;
 const indexPath   = (lang, page = 1) => page <= 1
   ? `/${lang}/${ARCHIVE_SLUG}/`
   : `/${lang}/${ARCHIVE_SLUG}/page/${page}/`;
+/** Evergreen month hubs: /de/on-this-day/maerz/. ASCII slugs, in the page's own language. */
+const monthSlug = (lang, month) => monthName(lang, month).toLowerCase()
+  .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue')
+  .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const monthPath   = (lang, month) => `/${lang}/${ARCHIVE_SLUG}/${monthSlug(lang, month)}/`;
 const landingPath = (lang) => (lang === DEFAULT_LANG ? '/' : `/${lang}/`);
 const abs = (p) => SITE_URL + p;
 
@@ -52,6 +57,7 @@ function head({ lang, title, description, canonical, available, pathFor, image, 
 
   return `<meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="apple-itunes-app" content="app-id=6768552706" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
   ${noindex ? '<meta name="robots" content="noindex, follow" />' : '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />'}
@@ -137,14 +143,14 @@ function jsonLd({ lang, date, stories, canonical, breadcrumb }) {
 }
 
 /** CollectionPage + ItemList for an archive index page. */
-function jsonLdIndex({ lang, canonical, entries, breadcrumb }) {
+function jsonLdIndex({ lang, canonical, entries, breadcrumb, name, description }) {
   const pageUrl = abs(canonical);
   const graph = [
     {
       '@type': 'CollectionPage',
       '@id': pageUrl,
-      name: t(lang, 'archiveTitle'),
-      description: t(lang, 'archiveMetaDesc'),
+      name: name || t(lang, 'archiveTitle'),
+      description: description || t(lang, 'archiveMetaDesc'),
       inLanguage: lang,
       isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}/#website`, name: SITE_NAME, url: SITE_URL },
       publisher: PUBLISHER,
@@ -173,5 +179,5 @@ function jsonLdIndex({ lang, canonical, entries, breadcrumb }) {
 
 module.exports = {
   esc, clamp, abs, head, jsonLd, jsonLdIndex, alternates,
-  storyPath, indexPath, landingPath, formatDate,
+  storyPath, indexPath, monthPath, landingPath, formatDate,
 };
