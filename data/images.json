@@ -4170,6 +4170,24 @@
     "height": 733,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lybidska_Boulevard_in_Ryazan.jpg/3840px-Lybidska_Boulevard_in_Ryazan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lybidska_Boulevard_in_Ryazan.jpg/3840px-Lybidska_Boulevard_in_Ryazan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 427,
+        "src": "/assets/img/2026-12-21/4439-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 733,
+        "src": "/assets/img/2026-12-21/4439-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 733,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/3840px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/3840px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -6315,6 +6333,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAugustus_Bevilacqua_Glyptothek_Munich_317.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0b/HMS_Challenger_%281858%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0b/HMS_Challenger_%281858%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 438,
+        "src": "/assets/img/2026-12-21/4438-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 754,
+        "src": "/assets/img/2026-12-21/4438-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 754,
+    "credit": {
+      "artist": "Unidentified engraver",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHMS_Challenger_(1858).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0b/RMS_Lusitania_boat.jpg": {
@@ -8607,6 +8648,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALouis_Lumiere_with_microscope_and_test_tubes.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/1/19/Ortega_meda_of_Honor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/Ortega_meda_of_Honor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 158,
+        "height": 200,
+        "src": "/assets/img/2026-12-21/4441-1-158.webp"
+      }
+    ],
+    "width": 158,
+    "height": 200,
+    "credit": {
+      "artist": "U.S. Naval History and Heritage Command Photograph; Photo #: NH 105926",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOrtega_meda_of_Honor.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/19/RomaAraPacis_ProcessioneSudParticolare.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -11692,6 +11751,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_defeat_of_Hemu%2C_Akbarnama.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tri-service_medal_of_honor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tri-service_medal_of_honor.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 303,
+        "src": "/assets/img/2026-12-21/4441-0-640.webp"
+      },
+      {
+        "width": 1000,
+        "height": 473,
+        "src": "/assets/img/2026-12-21/4441-0-1000.webp"
+      }
+    ],
+    "width": 1000,
+    "height": 473,
+    "credit": {
+      "artist": "US Special Operations Command",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATri-service_medal_of_honor.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/2f/Armisticetrain_%28slight_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Armisticetrain_%28slight_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -12887,6 +12969,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AScrooby_village_addison.PNG"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/37/Adeleide_Johannessen_som_Nora_i_%22Et_dukkehjem%22%2C_Bergen_%2811286565955%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/37/Adeleide_Johannessen_som_Nora_i_%22Et_dukkehjem%22%2C_Bergen_%2811286565955%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 971,
+        "src": "/assets/img/2026-12-21/4440-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1669,
+        "src": "/assets/img/2026-12-21/4440-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1669,
+    "credit": {
+      "artist": "National Library of Norway",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAdeleide_Johannessen_som_Nora_i_%22Et_dukkehjem%22%2C_Bergen_(11286565955).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/37/Ashingdon_Hilltop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ashingdon_Hilltop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -13100,6 +13205,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APunch_Anti-Irish_propaganda_(1882)_Irish_Frankenstein.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/38/Thalassa%3B_an_essay_on_the_depth%2C_temperature%2C_and_currents_of_the_ocean_%281877%29_%2814595726250%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/Thalassa%3B_an_essay_on_the_depth%2C_temperature%2C_and_currents_of_the_ocean_%281877%29_%2814595726250%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 457,
+        "src": "/assets/img/2026-12-21/4438-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 786,
+        "src": "/assets/img/2026-12-21/4438-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 786,
+    "credit": {
+      "artist": "Internet Archive Book Images",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThalassa%3B_an_essay_on_the_depth%2C_temperature%2C_and_currents_of_the_ocean_(1877)_(14595726250).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/38/Wagenburg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -22151,6 +22279,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APapstbullen.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/7/76/ToadLane2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/76/ToadLane2009.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-21/4442-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2026-12-21/4442-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": {
+      "artist": "Scarletharlot69",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AToadLane2009.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/77/Bundesarchiv_Bild_146-1972-025-10%2C_Hitler-Attentat%2C_20._Juli_1944.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Bundesarchiv_Bild_146-1972-025-10%2C_Hitler-Attentat%2C_20._Juli_1944.jpg",
     "sources": [
@@ -25125,6 +25276,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMonumento_a_Zumbi_dos_Palmares_(14897941949).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8d/Rochdale_Society_of_Equitable_Pioneers_1865_photograph.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Rochdale_Society_of_Equitable_Pioneers_1865_photograph.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 529,
+        "src": "/assets/img/2026-12-21/4442-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 909,
+        "src": "/assets/img/2026-12-21/4442-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 909,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARochdale_Society_of_Equitable_Pioneers_1865_photograph.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/8d/Suez_Canal%2C_Port_Said_-_ISS_2.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Suez_Canal%2C_Port_Said_-_ISS_2.jpg",
     "sources": [
@@ -27368,6 +27542,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHoughton_Inc_6316.10_(A)_-_Girolamo_Savonarola%2C_1496_-_cropped.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9d/John-Morehead-Scott-MOH-crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/John-Morehead-Scott-MOH-crop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 994,
+        "src": "/assets/img/2026-12-21/4441-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1709,
+        "src": "/assets/img/2026-12-21/4441-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1709,
+    "credit": {
+      "artist": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJohn-Morehead-Scott-MOH-crop.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9d/Justin_II_Solidus_Alexandria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Justin_II_Solidus_Alexandria.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -28502,6 +28699,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANASA-Apollo8-Dec24-Earthrise.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%9A%D1%80%D0%B5%D0%BC%D0%BB%D1%8C_%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%8C.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%9A%D1%80%D0%B5%D0%BC%D0%BB%D1%8C_%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%8C.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 430,
+        "src": "/assets/img/2026-12-21/4439-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 740,
+        "src": "/assets/img/2026-12-21/4439-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 740,
+    "credit": {
+      "artist": "Кривошеина Мария",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A%D0%9A%D1%80%D0%B5%D0%BC%D0%BB%D1%8C_%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%8C.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/a9/AMA.0006229_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -31239,6 +31459,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A14_Princes_Gate_Photo_47.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/ba/A_Doll%27s_House_%286940143233%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/ba/A_Doll%27s_House_%286940143233%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 427,
+        "src": "/assets/img/2026-12-21/4440-2-640.webp"
+      },
+      {
+        "width": 720,
+        "height": 480,
+        "src": "/assets/img/2026-12-21/4440-2-720.webp"
+      }
+    ],
+    "width": 720,
+    "height": 480,
+    "credit": {
+      "artist": "Otterbein University Theatre &amp; Dance from USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AA_Doll's_House_(6940143233).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/ba/Agustin_I_of_Mexico.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Agustin_I_of_Mexico.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -31810,6 +32053,29 @@
       "license": "CC BY-SA 3.0 de",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAugustinerkloster_Erfurt_19-05-2011_DSCF6253.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/be/Challenger_negatives_box_Picture_0105.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/be/Challenger_negatives_box_Picture_0105.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 800,
+        "src": "/assets/img/2026-12-21/4438-1-640.webp"
+      },
+      {
+        "width": 1024,
+        "height": 1280,
+        "src": "/assets/img/2026-12-21/4438-1-1024.webp"
+      }
+    ],
+    "width": 1024,
+    "height": 1280,
+    "credit": {
+      "artist": "Brutal Deluxe (talk)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AChallenger_negatives_box_Picture_0105.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/be/FieldOfGettysburg1863.PNG": {
@@ -39707,6 +39973,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARekonstruierter_Schaedel.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f5/RGU_Ryazan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/RGU_Ryazan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 427,
+        "src": "/assets/img/2026-12-21/4439-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 733,
+        "src": "/assets/img/2026-12-21/4439-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 733,
+    "credit": {
+      "artist": "Max071086",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARGU_Ryazan.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/f5/Skanderbeg_and_other_students_in_Enderun_receiving_military_training_%2881764557%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Skanderbeg_and_other_students_in_Enderun_receiving_military_training_%2881764557%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -40897,6 +41186,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWar_of_1812_Montage.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/fd/A_Doll%27s_House.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fd/A_Doll%27s_House.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 330,
+        "height": 431,
+        "src": "/assets/img/2026-12-21/4440-0-330.webp"
+      }
+    ],
+    "width": 330,
+    "height": 431,
+    "credit": {
+      "artist": "Henrik Ibsen",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AA_Doll's_House.jpeg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/fd/Isaac_Claesz._Van_Swanenburg_Washing_the_Skins_and_Grading_the_Wool.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
