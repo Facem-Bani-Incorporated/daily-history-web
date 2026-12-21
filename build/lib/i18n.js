@@ -5,6 +5,8 @@
 // so `t()` throws instead of degrading quietly.
 'use strict';
 
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
 const STRINGS = {
   en: {
     htmlLang: 'en',
@@ -36,6 +38,13 @@ const STRINGS = {
     altText: (title, place) => place ? `${title} — ${place}` : title,
     titleSuffix: 'Daily History',
     // "23 July 1914" style, used inside prose where Intl's full date is too heavy
+    dayTitle: (day) => `${day} in History`,
+    monthTitle: (month) => `What Happened in ${month}, Day by Day in History`,
+    monthH1: (month) => `${month} in history`,
+    monthDesc: (month, n) => `${n} true stories from history that happened in ${month}, day by day — each with images, location and sources.`,
+    monthIntro: (month) => `True stories that happened in ${month}, one date at a time. Pick a day.`,
+    byMonth: 'History by month',
+    relatedTitle: 'More from the archive',
     breadcrumbHome: 'Home',
   },
 
@@ -68,6 +77,13 @@ const STRINGS = {
     metaDescFallback: (title) => `${title}: la historia completa, con imágenes, lugar y fuentes.`,
     altText: (title, place) => place ? `${title} — ${place}` : title,
     titleSuffix: 'Daily History',
+    dayTitle: (day) => `${day} en la historia`,
+    monthTitle: (month) => `Qué pasó en ${month}: la historia día a día`,
+    monthH1: (month) => `${cap(month)} en la historia`,
+    monthDesc: (month, n) => `${n} historias reales que ocurrieron en ${month}, día a día, con imágenes, lugar y fuentes.`,
+    monthIntro: (month) => `Historias reales que ocurrieron en ${month}, fecha a fecha. Elige un día.`,
+    byMonth: 'La historia mes a mes',
+    relatedTitle: 'Más historias del archivo',
     breadcrumbHome: 'Inicio',
   },
 
@@ -100,6 +116,13 @@ const STRINGS = {
     metaDescFallback: (title) => `${title} — die ganze Geschichte, mit Bildern, Ort und Quellen.`,
     altText: (title, place) => place ? `${title} — ${place}` : title,
     titleSuffix: 'Daily History',
+    dayTitle: (day) => `${day} in der Geschichte`,
+    monthTitle: (month) => `Was geschah im ${month}? Geschichte Tag für Tag`,
+    monthH1: (month) => `Der ${month} in der Geschichte`,
+    monthDesc: (month, n) => `${n} wahre Geschichten, die sich im ${month} ereigneten, Tag für Tag — mit Bildern, Ort und Quellen.`,
+    monthIntro: (month) => `Wahre Geschichten aus dem ${month}, Datum für Datum. Wähle einen Tag.`,
+    byMonth: 'Geschichte nach Monaten',
+    relatedTitle: 'Mehr aus dem Archiv',
     breadcrumbHome: 'Startseite',
   },
 
@@ -132,6 +155,13 @@ const STRINGS = {
     metaDescFallback: (title) => `${title} — l'histoire complète, avec images, lieu et sources.`,
     altText: (title, place) => place ? `${title} — ${place}` : title,
     titleSuffix: 'Daily History',
+    dayTitle: (day) => `${day} dans l’histoire`,
+    monthTitle: (month) => `Que s’est-il passé en ${month} ? L’histoire jour par jour`,
+    monthH1: (month) => `${cap(month)} dans l’histoire`,
+    monthDesc: (month, n) => `${n} histoires vraies survenues en ${month}, jour après jour, avec images, lieu et sources.`,
+    monthIntro: (month) => `Des histoires vraies survenues en ${month}, date par date. Choisissez un jour.`,
+    byMonth: 'L’histoire mois par mois',
+    relatedTitle: 'D’autres histoires à lire',
     breadcrumbHome: 'Accueil',
   },
 
@@ -164,6 +194,13 @@ const STRINGS = {
     metaDescFallback: (title) => `${title} — povestea completă, cu imagini, loc și surse.`,
     altText: (title, place) => place ? `${title} — ${place}` : title,
     titleSuffix: 'Daily History',
+    dayTitle: (day) => `${day} în istorie`,
+    monthTitle: (month) => `Ce s-a întâmplat în ${month}: istoria zi cu zi`,
+    monthH1: (month) => `${cap(month)} în istorie`,
+    monthDesc: (month, n) => `${n} povești adevărate din istorie petrecute în ${month}, zi cu zi, cu imagini, loc și surse.`,
+    monthIntro: (month) => `Povești adevărate petrecute în ${month}, dată cu dată. Alege o zi.`,
+    byMonth: 'Istoria pe luni',
+    relatedTitle: 'Mai multe din arhivă',
     breadcrumbHome: 'Acasă',
   },
 };
@@ -284,4 +321,18 @@ function formatDateShort(lang, isoDate) {
   }).format(new Date(Date.UTC(y, m - 1, d)));
 }
 
-module.exports = { t, categoryLabel, formatDate, formatDateShort, STRINGS, CATEGORIES, INTL_LOCALE };
+/** "December 20", "20 de diciembre": the date with no year, the way people search it. */
+function formatDayMonth(lang, iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : INTL_LOCALE[lang], { day: 'numeric', month: 'long', timeZone: 'UTC' })
+    .format(new Date(Date.UTC(y, m - 1, d)));
+}
+
+/** "December", "diciembre": month is 1–12. */
+function monthName(lang, month) {
+  return new Intl.DateTimeFormat(INTL_LOCALE[lang], { month: 'long', timeZone: 'UTC' })
+    .format(new Date(Date.UTC(2024, month - 1, 1)));
+}
+
+module.exports = {
+  formatDayMonth, monthName, t, categoryLabel, formatDate, formatDateShort, STRINGS, CATEGORIES, INTL_LOCALE };

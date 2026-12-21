@@ -3,9 +3,9 @@
 'use strict';
 
 const { SITE_URL, SITE_NAME, LANGS, DEFAULT_LANG } = require('./config');
-const { t, categoryLabel, formatDate, formatDateShort, INTL_LOCALE } = require('./i18n');
+const { t, categoryLabel, formatDate, formatDateShort, formatDayMonth, monthName, INTL_LOCALE } = require('./i18n');
 const {
-  esc, clamp, head, jsonLd, jsonLdIndex, storyPath, indexPath, landingPath,
+  esc, clamp, head, jsonLd, jsonLdIndex, storyPath, indexPath, monthPath, landingPath,
 } = require('./seo');
 const COPY = require('./landing-copy.json');
 
@@ -201,7 +201,6 @@ function renderLanding({ lang, day, stories, langAvailable, recent, archiveCount
     type: 'website',
   }) + `
   <meta name="keywords" content="${esc(c.keywords)}" />
-  <meta name="apple-itunes-app" content="app-id=6768552706">
   <script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org',
     '@graph': [
@@ -426,31 +425,36 @@ function quizCard(lang) {
       </aside>`;
 }
 
-function renderStoryPage({ lang, date, stories, available, prev, next }) {
+/** "1803", and "44 BC" for the years before our era. */
+function yearOf(lang, iso) {
+  const m = String(iso).match(/^(-?)0*(\d+)-/);
+  if (!m) return String(iso);
+  if (!m[1]) return m[2];
+  return `${m[2]} ${{ en: 'BC', es: 'a. C.', de: 'v. Chr.', fr: 'av. J.-C.', ro: 'î.Hr.' }[lang]}`;
+}
+
+function renderStoryPage({ lang, date, stories, available, prev, next, related = [], months = [] }) {
   const dateLabel = formatDate(lang, date);
+  const month = Number(date.slice(5, 7));
   const lead = stories[0];
 
-  // Headlines run 60–90 characters. Cutting one to fit a site-name suffix costs
-  // more than a long title does — search engines truncate the display, they do
-  // not penalise the length — so nothing here clips the headline.
+  // People search for the date ("december 20 in history", "20 dezember
+  // geschichte"), so the date leads, without the publication year, which would
+  // read as if the event happened in 2026. Search engines cut a long title from
+  // the right, so the date survives whatever the headline's length.
   //
-  // The headline alone is not unique: the pipeline reuses one for consecutive
-  // days of the same event ("Genocidul din Rwanda" on both 6 and 7 April), and
-  // proper nouns like "Juneteenth" are identical across languages. The event's
-  // own historical date separates them, and it is what a reader is searching
-  // for anyway. The publication date would read as if the event happened in
-  // 2026, so it is deliberately not used here.
-  const eventDay = formatDate(lang, lead.eventDate);
-  const base = `${lead.title} — ${eventDay}`;
-  const title = base.length + t(lang, 'titleSuffix').length + 3 <= 62
-    ? `${base} | ${t(lang, 'titleSuffix')}`
-    : base;
+  // The event's year closes the title. It also keeps titles unique once the
+  // archive holds the same calendar day twice.
+  const dayTitle = t(lang, 'dayTitle')(formatDayMonth(lang, date));
+  const colon = lang === 'fr' ? ' :' : ':';
+  const title = `${dayTitle}${colon} ${lead.title} (${yearOf(lang, lead.eventDate)})`;
   const description = clamp(lead.description || t(lang, 'metaDescFallback')(lead.title));
   const canonical = storyPath(lang, date);
 
   const breadcrumb = [
     { name: t(lang, 'breadcrumbHome'), path: landingPath(lang) },
     { name: t(lang, 'archiveTitle'), path: indexPath(lang) },
+    { name: t(lang, 'monthH1')(monthName(lang, month)), path: monthPath(lang, month) },
     { name: dateLabel, path: canonical },
   ];
 
@@ -531,7 +535,7 @@ ${longReadBlock(lang, s.longRead)}
     <div class="article-shell">
       <div class="dateline">
         <span class="eyebrow">${esc(t(lang, 'storyEyebrow'))}</span>
-        <p class="dateline-date"><time datetime="${esc(date)}">${esc(dateLabel)}</time></p>
+        <p class="dateline-date"><time datetime="${esc(date)}">${esc(dayTitle)}</time></p>
         <p class="dateline-count">${esc(t(lang, 'storiesCount')(stories.length))}</p>
       </div>
 
@@ -549,10 +553,88 @@ ${articlesHtml}
 
 ${nav}
 
+${relatedBlock(lang, related)}
+
+${monthNav(lang, months, month)}
+
       <p class="archive-back"><a class="link-draw" href="${indexPath(lang)}">${esc(t(lang, 'backToArchive'))} →</a></p>
     </div>
   </main>
 ${siteFooter(lang, available, (l) => storyPath(l, date))}
+${stickyBar(lang)}`;
+
+  return shell({ lang, headTags, bodyClass: 'doc-page', content });
+}
+
+/** Four stories on the same subject. Without this a story page links only to its
+ *  two neighbours, and most of the archive sits dozens of clicks from anything. */
+function relatedBlock(lang, related) {
+  if (!related.length) return '';
+  return `      <section class="related" aria-labelledby="related-h">
+        <h2 class="related-title" id="related-h">${esc(t(lang, 'relatedTitle'))}</h2>
+        <ul class="related-list">
+${related.map((r) => `          <li><a href="${storyPath(lang, r.date)}"><time datetime="${esc(r.date)}">${esc(formatDayMonth(lang, r.date))}</time><span>${esc(r.headline)}</span></a></li>`).join('\n')}
+        </ul>
+      </section>`;
+}
+
+/** Links to every month hub that exists in this language. */
+function monthNav(lang, months, current) {
+  if (months.length < 2) return '';
+  return `      <nav class="month-jump month-nav" aria-label="${esc(t(lang, 'byMonth'))}">
+${months.map((m) => `        <a href="${monthPath(lang, m)}"${m === current ? ' class="on"' : ''}>${esc(monthName(lang, m))}</a>`).join('\n')}
+      </nav>`;
+}
+
+/* ================================= MONTH =================================== */
+
+/**
+ * One evergreen page per calendar month: the days in order, whatever year they
+ * were published. The archive index is newest-first and paginated, so its URLs
+ * change content daily; these do not, and "what happened in march" is a search.
+ */
+function renderMonthPage({ lang, month, entries, available, months }) {
+  const name = monthName(lang, month);
+  const canonical = monthPath(lang, month);
+  const h1 = t(lang, 'monthH1')(name);
+  const title = t(lang, 'monthTitle')(name);
+  const description = clamp(t(lang, 'monthDesc')(name, entries.length));
+  const breadcrumb = [
+    { name: t(lang, 'breadcrumbHome'), path: landingPath(lang) },
+    { name: t(lang, 'archiveTitle'), path: indexPath(lang) },
+    { name: h1, path: canonical },
+  ];
+  const headTags = head({
+    lang, title, description, canonical, available,
+    pathFor: (l) => monthPath(l, month), type: 'website',
+  }) + '\n\n  ' + jsonLdIndex({ lang, canonical, entries, breadcrumb, name: h1, description });
+
+  const content = `${masthead(lang)}
+  <main>
+    <div class="article-shell">
+      <div class="dateline">
+        <span class="eyebrow">${esc(t(lang, 'storyEyebrow'))}</span>
+        <h1 class="dateline-date">${esc(h1)}</h1>
+        <p class="dateline-count">${esc(t(lang, 'monthIntro')(name))}</p>
+      </div>
+
+${monthNav(lang, months, month)}
+
+      <ol class="arch-list">
+${entries.map((e) => archiveItem(lang, e, formatDayMonth(lang, e.date))).join('\n')}
+      </ol>
+
+      <aside class="story-cta rv">
+        <span class="eyebrow">${esc(t(lang, 'todayEyebrow'))}</span>
+        <h2>${esc(t(lang, 'ctaTitle'))}</h2>
+        <p>${esc(t(lang, 'ctaBody'))}</p>
+        ${storeButtons(lang, 'month')}
+      </aside>
+
+      <p class="archive-back"><a class="link-draw" href="${indexPath(lang)}">${esc(t(lang, 'backToArchive'))} →</a></p>
+    </div>
+  </main>
+${siteFooter(lang, available, (l) => monthPath(l, month))}
 ${stickyBar(lang)}`;
 
   return shell({ lang, headTags, bodyClass: 'doc-page', content });
@@ -567,7 +649,23 @@ function prettyUrl(url) {
 
 /* ================================= INDEX =================================== */
 
-function renderIndexPage({ lang, page, totalPages, entries, langAvailable }) {
+function archiveItem(lang, e, label) {
+  const thumb = e.image ? e.image.sources[0] : null;
+  return `        <li class="arch-item">
+          <a class="arch-link" href="${storyPath(lang, e.date)}">
+            ${thumb ? `<img class="arch-thumb" src="${esc(thumb.src)}" width="${thumb.width}" height="${thumb.height}" alt="" loading="lazy" decoding="async" />`
+                    : '<span class="arch-thumb arch-thumb--empty" aria-hidden="true"></span>'}
+            <span class="arch-text">
+              <time class="arch-date" datetime="${esc(e.date)}">${esc(label)}</time>
+              <span class="arch-title">${esc(e.headline)}</span>
+              ${e.categoryLabel ? `<span class="arch-cat">${esc(e.categoryLabel)}</span>` : ''}
+            </span>
+            <span class="arch-go" aria-hidden="true">→</span>
+          </a>
+        </li>`;
+}
+
+function renderIndexPage({ lang, page, totalPages, entries, langAvailable, months: hubs = [] }) {
   const canonical = indexPath(lang, page);
   const isFirst = page <= 1;
   const title = isFirst
@@ -605,21 +703,7 @@ ${months.map((m) => `        <a href="#m-${m.key}">${esc(m.label)}</a>`).join('\
   const items = months.map((m) => `        <li class="month-head" id="m-${m.key}" role="presentation">
           ${esc(m.label)} <span>${esc(t(lang, 'storiesCount')(m.entries.length))}</span>
         </li>
-${m.entries.map((e) => {
-    const thumb = e.image ? e.image.sources[0] : null;
-    return `        <li class="arch-item">
-          <a class="arch-link" href="${storyPath(lang, e.date)}">
-            ${thumb ? `<img class="arch-thumb" src="${esc(thumb.src)}" width="${thumb.width}" height="${thumb.height}" alt="" loading="lazy" decoding="async" />`
-                    : '<span class="arch-thumb arch-thumb--empty" aria-hidden="true"></span>'}
-            <span class="arch-text">
-              <time class="arch-date" datetime="${esc(e.date)}">${esc(formatDateShort(lang, e.date))}</time>
-              <span class="arch-title">${esc(e.headline)}</span>
-              ${e.categoryLabel ? `<span class="arch-cat">${esc(e.categoryLabel)}</span>` : ''}
-            </span>
-            <span class="arch-go" aria-hidden="true">→</span>
-          </a>
-        </li>`;
-  }).join('\n')}`).join('\n');
+${m.entries.map((e) => archiveItem(lang, e, formatDateShort(lang, e.date))).join('\n')}`).join('\n');
 
   const pager = totalPages > 1 ? `      <nav class="pager" aria-label="${esc(t(lang, 'pageLabel'))}">
         ${page > 1 ? `<a class="pager-btn" href="${indexPath(lang, page - 1)}" rel="prev">← ${esc(t(lang, 'newerStories'))}</a>` : '<span class="pager-btn disabled"></span>'}
@@ -635,6 +719,8 @@ ${m.entries.map((e) => {
         <h1 class="dateline-date">${esc(t(lang, 'archiveTitle'))}</h1>
         <p class="dateline-count">${esc(t(lang, 'archiveIntro'))}</p>
       </div>
+
+${monthNav(lang, hubs, null)}
 
 ${jump}
 
@@ -658,4 +744,4 @@ ${stickyBar(lang)}`;
   return shell({ lang, headTags, bodyClass: 'doc-page', content });
 }
 
-module.exports = { renderLanding, renderStoryPage, renderIndexPage };
+module.exports = { renderLanding, renderStoryPage, renderIndexPage, renderMonthPage };

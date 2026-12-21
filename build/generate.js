@@ -15,8 +15,8 @@ const {
 const api = require('./lib/api');
 const { loadManifest, saveManifest, processImage } = require('./lib/images');
 const { t, categoryLabel } = require('./lib/i18n');
-const { clamp, storyPath, indexPath } = require('./lib/seo');
-const { renderLanding, renderStoryPage, renderIndexPage } = require('./lib/render');
+const { clamp, storyPath, indexPath, monthPath } = require('./lib/seo');
+const { renderLanding, renderStoryPage, renderIndexPage, renderMonthPage } = require('./lib/render');
 
 const args = process.argv.slice(2);
 const OPTS = {
@@ -104,6 +104,10 @@ async function main() {
 
   days.sort((a, b) => (a.date < b.date ? 1 : -1));       // newest first
 
+  const monthsOf = (lang) => [...new Set(
+    days.filter((d) => d.langs.includes(lang)).map((d) => Number(d.date.slice(5, 7))),
+  )].sort((a, b) => a - b);
+
   // Pass 2 — story pages.
   const built = { pages: 0, byLang: {} };
   for (const lang of LANGS) {
@@ -121,6 +125,8 @@ async function main() {
         lang, date: day.date, stories,
         available: day.langs,
         prev: older, next: newer,
+        related: relatedDays(inLang, i, lang),
+        months: monthsOf(lang),
       });
       writePage(path.join(lang, ARCHIVE_SLUG, day.date), html);
       built.pages++;
@@ -139,16 +145,7 @@ async function main() {
 
   for (const lang of langsWithContent) {
     const inLang = days.filter((d) => d.langs.includes(lang));
-    const entries = inLang.map((day) => {
-      const lead = day.events[0];
-      const img = (day.images[0] || [])[0] || null;
-      return {
-        date: day.date,
-        headline: api.textFor(lead.titleTranslations, lang),
-        categoryLabel: categoryLabel(lang, lead.category),
-        image: img,
-      };
-    });
+    const entries = inLang.map((day) => indexEntry(day, lang));
 
     const totalPages = Math.max(1, Math.ceil(entries.length / STORIES_PER_INDEX_PAGE));
     for (let page = 1; page <= totalPages; page++) {
@@ -156,10 +153,27 @@ async function main() {
       const html = renderIndexPage({
         lang, page, totalPages, entries: slice,
         langAvailable: langsWithContent.filter((l) => pageCount[l] >= page),
+        months: monthsOf(lang),
       });
       writePage(page === 1
         ? path.join(lang, ARCHIVE_SLUG)
         : path.join(lang, ARCHIVE_SLUG, 'page', String(page)), html);
+      built.pages++;
+    }
+  }
+
+  // Pass 4 — month hubs, days in calendar order.
+  for (const lang of langsWithContent) {
+    for (const month of monthsOf(lang)) {
+      const entries = days
+        .filter((d) => d.langs.includes(lang) && Number(d.date.slice(5, 7)) === month)
+        .map((d) => indexEntry(d, lang))
+        .sort((a, b) => a.date.slice(5).localeCompare(b.date.slice(5)) || b.date.localeCompare(a.date));
+      const html = renderMonthPage({
+        lang, month, entries, months: monthsOf(lang),
+        available: langsWithContent.filter((l) => monthsOf(l).includes(month)),
+      });
+      writePage(monthPath(lang, month), html);
       built.pages++;
     }
   }
@@ -171,6 +185,33 @@ async function main() {
   console.log(`\n  built ${built.pages} pages`);
   for (const lang of LANGS) console.log(`    ${lang}: ${built.byLang[lang]} days`);
   console.log('  sitemap.xml, robots.txt written');
+}
+
+/** One line of an archive list. */
+function indexEntry(day, lang) {
+  const lead = day.events[0];
+  return {
+    date: day.date,
+    headline: api.textFor(lead.titleTranslations, lang),
+    categoryLabel: categoryLabel(lang, lead.category),
+    image: (day.images[0] || [])[0] || null,
+  };
+}
+
+/**
+ * Four days on the same subject as day `i`, skipping its two neighbours, which
+ * the page already links to. Older days come first because that set never changes:
+ * picking from newer ones would rewrite the whole archive on every daily build.
+ */
+function relatedDays(inLang, i, lang, count = 4) {
+  const category = inLang[i].events[0].category;
+  const older = inLang.slice(i + 2);
+  const newer = inLang.slice(0, Math.max(0, i - 1)).reverse();
+  const pool = [...older, ...newer];
+  const same = pool.filter((d) => d.events[0].category === category);
+  return [...new Set([...same, ...pool])].slice(0, count).map((d) => ({
+    date: d.date, headline: api.textFor(d.events[0].titleTranslations, lang),
+  }));
 }
 
 /** Shape one event for the templates, in one language. */
@@ -310,6 +351,21 @@ function writeSitemap(days, langsWithContent) {
       urls.push(urlEntry(SITE_URL + indexPath(lang, page), {
         lastmod: today, changefreq: page === 1 ? 'daily' : 'weekly',
         priority: page === 1 ? '0.8' : '0.5', alternates: alts,
+      }));
+    }
+  }
+
+  // Month hubs.
+  const hubLangs = (month) => langsWithContent.filter((l) =>
+    days.some((d) => d.langs.includes(l) && Number(d.date.slice(5, 7)) === month));
+  for (let month = 1; month <= 12; month++) {
+    const alts = hubLangs(month).map((l) => ({ lang: l, href: SITE_URL + monthPath(l, month) }));
+    const xDefault = alts.find((a) => a.lang === DEFAULT_LANG) || alts[0];
+    const newest = days.find((d) => Number(d.date.slice(5, 7)) === month);
+    for (const lang of hubLangs(month)) {
+      urls.push(urlEntry(SITE_URL + monthPath(lang, month), {
+        lastmod: newest.date, changefreq: 'weekly', priority: '0.7',
+        alternates: [...alts, { lang: 'x-default', href: xDefault.href }],
       }));
     }
   }
