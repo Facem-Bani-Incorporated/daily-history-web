@@ -3185,6 +3185,24 @@
     "height": 1350,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Alcazaba_1%2C_Almeria%2C_Spain.jpg/3840px-Alcazaba_1%2C_Almeria%2C_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Alcazaba_1%2C_Almeria%2C_Spain.jpg/3840px-Alcazaba_1%2C_Almeria%2C_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 333,
+        "src": "/assets/img/2026-12-22/4446-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 573,
+        "src": "/assets/img/2026-12-22/4446-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 573,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/3840px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/3840px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -3466,6 +3484,24 @@
     ],
     "width": 1100,
     "height": 1648,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/20220813_Cable_Ingl%C3%A9s_de_Almer%C3%ADa.jpg/3840px-20220813_Cable_Ingl%C3%A9s_de_Almer%C3%ADa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/20220813_Cable_Ingl%C3%A9s_de_Almer%C3%ADa.jpg/3840px-20220813_Cable_Ingl%C3%A9s_de_Almer%C3%ADa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 360,
+        "src": "/assets/img/2026-12-22/4446-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 619,
+        "src": "/assets/img/2026-12-22/4446-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 619,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Anonym_Entsatz_Wien_1683.jpg/3840px-Anonym_Entsatz_Wien_1683.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -6287,6 +6323,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Battle_of_the_Nile.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0b/2007-12-18-04706_Spain_Almeria_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0b/2007-12-18-04706_Spain_Almeria_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 232,
+        "src": "/assets/img/2026-12-22/4446-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 398,
+        "src": "/assets/img/2026-12-22/4446-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 398,
+    "credit": {
+      "artist": "Gernot Keller, www.gernot-keller.com",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A2007-12-18-04706_Spain_Almeria_edited.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ant%C3%B4nio_Parreiras_-_Zumbi_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -10405,6 +10464,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASuleiman_the_Magnificent_by_Dell'Altissimo.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/24/The_Perugia_Altarpiece%2C_Side_Panel_Depicting_St._Dominic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/The_Perugia_Altarpiece%2C_Side_Panel_Depicting_St._Dominic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 907,
+        "src": "/assets/img/2026-12-22/4448-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1558,
+        "src": "/assets/img/2026-12-22/4448-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1558,
+    "credit": {
+      "artist": "Fra Angelico",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Perugia_Altarpiece%2C_Side_Panel_Depicting_St._Dominic.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/24/Walter_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Walter_Wild.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -10951,6 +11033,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AYan_Xishan8.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/29/Doctrina-cristiana.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/29/Doctrina-cristiana.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 476,
+        "height": 640,
+        "src": "/assets/img/2026-12-22/4448-2-476.webp"
+      }
+    ],
+    "width": 476,
+    "height": 640,
+    "credit": {
+      "artist": "Juan de Plasencia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADoctrina-cristiana.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/29/Houghton_STC_22790_-_Generall_Historie_of_Virginia%2C_New_England%2C_and_the_Summer_Isles%2C_John_Smith.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -15093,6 +15193,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATang_Xuanzong_signature_(huaya).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/44/Weltliche_Schatzkammer_Wienc.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/Weltliche_Schatzkammer_Wienc.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 347,
+        "src": "/assets/img/2026-12-22/4447-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 597,
+        "src": "/assets/img/2026-12-22/4447-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 597,
+    "credit": {
+      "artist": "MyName (Gryffindor) stitched by Marku1988 This panoramic image was created with Autostitch (stitched images may differ f",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWeltliche_Schatzkammer_Wienc.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/45/Anglo-Flemish_School%2C_Arthur%2C_Prince_of_Wales_%28Granard_portrait%29_-004_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/45/Anglo-Flemish_School%2C_Arthur%2C_Prince_of_Wales_%28Granard_portrait%29_-004_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -17735,6 +17858,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWalls_of_Rome_6th_century_(cropped).png"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/58/856_Damghan_setting.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/58/856_Damghan_setting.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 465,
+        "src": "/assets/img/2026-12-22/4450-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 800,
+        "src": "/assets/img/2026-12-22/4450-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 800,
+    "credit": {
+      "artist": "Mikenorton",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A856_Damghan_setting.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/58/George_B_Selden_Road_engine_Pat_549%2C160_drawing.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/5/58/George_B_Selden_Road_engine_Pat_549%2C160_drawing.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -19486,6 +19632,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMayflower_Compact_Bradford.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/63/Roger_II_Sicily.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/Roger_II_Sicily.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 613,
+        "src": "/assets/img/2026-12-22/4447-2-640.webp"
+      },
+      {
+        "width": 736,
+        "height": 705,
+        "src": "/assets/img/2026-12-22/4447-2-736.webp"
+      }
+    ],
+    "width": 736,
+    "height": 705,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARoger_II_Sicily.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Mayflower_Compact_1620_cph.3g07155.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Mayflower_Compact_1620_cph.3g07155.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -20500,6 +20669,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALucius-III.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6b/Martorana_Palermo_msu2017-0166.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Martorana_Palermo_msu2017-0166.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 435,
+        "height": 601,
+        "src": "/assets/img/2026-12-22/4447-0-640.webp"
+      },
+      {
+        "width": 748,
+        "height": 1033,
+        "src": "/assets/img/2026-12-22/4447-0-1100.webp"
+      }
+    ],
+    "width": 748,
+    "height": 1033,
+    "credit": {
+      "artist": "User:Matthias Süßen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMartorana_Palermo_msu2017-0166.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/6b/Portrait_of_Charles_III_of_Habsburg.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -29087,6 +29279,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAbraham_Lincoln_O-77_matte_collodion_print.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/ab/BattleOfHoms1299.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/BattleOfHoms1299.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 424,
+        "src": "/assets/img/2026-12-22/4449-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 728,
+        "src": "/assets/img/2026-12-22/4449-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 728,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABattleOfHoms1299.JPG"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/ab/Channel_Tunnel_1856_idea_from_Gamond_1a.png": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Channel_Tunnel_1856_idea_from_Gamond_1a.png",
     "sources": [
@@ -32552,6 +32767,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANew_Hampshire_state_coat_of_arms_(illustrated%2C_1876).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c1/Santo_Domingo_en_oraci%C3%B3n.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Santo_Domingo_en_oraci%C3%B3n.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 839,
+        "src": "/assets/img/2026-12-22/4448-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1443,
+        "src": "/assets/img/2026-12-22/4448-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1443,
+    "credit": {
+      "artist": "El Greco",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASanto_Domingo_en_oraci%C3%B3n.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/c/c1/Signature_of_Emperor_Pedro_I_of_Brazil.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
