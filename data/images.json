@@ -4800,6 +4800,24 @@
     "height": 677,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ty%C3%B6v%C3%A4entalo%2C_Tampere.jpg/3840px-Ty%C3%B6v%C3%A4entalo%2C_Tampere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ty%C3%B6v%C3%A4entalo%2C_Tampere.jpg/3840px-Ty%C3%B6v%C3%A4entalo%2C_Tampere.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 464,
+        "src": "/assets/img/2026-12-23/4458-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 798,
+        "src": "/assets/img/2026-12-23/4458-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 798,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sugar_cane_knife%2C_1800s%2C_Danish_West_Indies.jpg/3840px-Sugar_cane_knife%2C_1800s%2C_Danish_West_Indies.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sugar_cane_knife%2C_1800s%2C_Danish_West_Indies.jpg/3840px-Sugar_cane_knife%2C_1800s%2C_Danish_West_Indies.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -5087,6 +5105,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AComparative-time-table.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/0/02/A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/02/A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 452,
+        "src": "/assets/img/2026-12-23/4459-0-640.webp"
+      },
+      {
+        "width": 925,
+        "height": 653,
+        "src": "/assets/img/2026-12-23/4459-0-925.webp"
+      }
+    ],
+    "width": 925,
+    "height": 653,
+    "credit": {
+      "artist": "poem by Clement Moore or Henry Livinsgston",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AA_Visit_From_St_Nicholas_-_Troy_Sentinel_(cropped).png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/02/Arte_Alhambra_I_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/0/02/Arte_Alhambra_I_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -5264,6 +5305,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACasa_natal_pedro_menendez.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/03/Lenin_at_Tampere.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/03/Lenin_at_Tampere.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 449,
+        "src": "/assets/img/2026-12-23/4458-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 771,
+        "src": "/assets/img/2026-12-23/4458-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 771,
+    "credit": {
+      "artist": null,
+      "license": "CC BY 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALenin_at_Tampere.JPG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/03/Nihon_Kenpo01.jpg": {
@@ -16201,6 +16265,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASamuel_Finley_Breese_Morse_-_Samuel_F._B._Morse_Self-Portrait_-_Google_Art_Project.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4b/Theo_van_Gogh_May_1878_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Theo_van_Gogh_May_1878_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 724,
+        "src": "/assets/img/2026-12-23/4456-1-640.webp"
+      },
+      {
+        "width": 988,
+        "height": 1118,
+        "src": "/assets/img/2026-12-23/4456-1-988.webp"
+      }
+    ],
+    "width": 988,
+    "height": 1118,
+    "credit": {
+      "artist": "De Lavieter &amp; Co",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATheo_van_Gogh_May_1878_(restored).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4c/1798-balloon-henri.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/1798-balloon-henri.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -23494,6 +23581,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A16_Princes_Gate.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7e/A_Visit_From_St_Nicholas_-_Troy_Sentinel.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/A_Visit_From_St_Nicholas_-_Troy_Sentinel.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 435,
+        "height": 2795,
+        "src": "/assets/img/2026-12-23/4459-2-640.webp"
+      },
+      {
+        "width": 629,
+        "height": 4041,
+        "src": "/assets/img/2026-12-23/4459-2-925.webp"
+      }
+    ],
+    "width": 629,
+    "height": 4041,
+    "credit": {
+      "artist": "poem by Clement Moore or Henry Livinsgston; preface possibly by Orville Holley",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AA_Visit_From_St_Nicholas_-_Troy_Sentinel.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/7e/Inca-espa%C3%B1oles.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Inca-espa%C3%B1oles.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -30346,6 +30456,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFran%C3%A7ois_Clouet_-_Portrait_of_King_Charles_IX_of_France%2C_full_portrait.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b2/Lenin-museum_3.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Lenin-museum_3.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-23/4458-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2026-12-23/4458-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": {
+      "artist": "M62",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALenin-museum_3.JPG"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mariner_4_Launch_Preparations.jpeg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mariner_4_Launch_Preparations.jpeg",
     "sources": [
@@ -35317,6 +35450,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMalik-Shah_I.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d3/Vincent_van_Gogh_January_1873_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Vincent_van_Gogh_January_1873_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 724,
+        "src": "/assets/img/2026-12-23/4456-0-640.webp"
+      },
+      {
+        "width": 988,
+        "height": 1118,
+        "src": "/assets/img/2026-12-23/4456-0-988.webp"
+      }
+    ],
+    "width": 988,
+    "height": 1118,
+    "credit": {
+      "artist": "Jacobus Marinus Wilhelmus de Louw",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_January_1873_(restored).jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/d4/Coronation_of_Basil_II_as_co-emperor_by_Patriarch_Polyeuctus.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Coronation_of_Basil_II_as_co-emperor_by_Patriarch_Polyeuctus.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -37305,6 +37461,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABow-knot_sweater_Schiaparelli.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e1/Koning_Willem_II_Hogere_Burgerschool_te_Tilburg_%281866%29_%28Vincent%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Koning_Willem_II_Hogere_Burgerschool_te_Tilburg_%281866%29_%28Vincent%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 200,
+        "height": 267,
+        "src": "/assets/img/2026-12-23/4456-2-200.webp"
+      }
+    ],
+    "width": 200,
+    "height": 267,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKoning_Willem_II_Hogere_Burgerschool_te_Tilburg_(1866)_(Vincent)_(cropped).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e1/MLK_and_Malcolm_X_USNWR_cropped.jpg": {
@@ -40723,6 +40897,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AQueequeg.JPG"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/f7/The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore_crop.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f7/The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore_crop.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 386,
+        "height": 480,
+        "src": "/assets/img/2026-12-23/4459-1-386.webp"
+      }
+    ],
+    "width": 386,
+    "height": 480,
+    "credit": {
+      "artist": "Engraved by J. W. Evans",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Author_of_'A_Visit_from_St._Nicholas'_-_Clement_C._Moore_crop.png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/f8/Dante_and_beatrice.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
