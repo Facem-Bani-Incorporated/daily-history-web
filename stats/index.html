@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F7FAFC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090A0B" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="DH Statistici">
+<title>Statistici · Daily History</title>
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="gate" class="gate" hidden>
+  <form id="login" class="login" autocomplete="on">
+    <img src="/logo-sm.jpg" alt="" width="72" height="72">
+    <h1>Statistici</h1>
+    <p>Pagină privată Daily History.</p>
+    <input type="text" name="username" value="daily-history" autocomplete="username" tabindex="-1" aria-hidden="true" class="ghost">
+    <label for="password">Parola</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <p id="login-error" class="error" role="alert"></p>
+    <button type="submit">Intră</button>
+  </form>
+</main>
+
+<div id="page" hidden>
+  <header class="top">
+    <div class="wrap top-in">
+      <div class="brand">
+        <img src="/logo-sm.jpg" alt="" width="36" height="36">
+        <div>
+          <h1>Statistici</h1>
+          <p class="live"><span id="live-dot" class="dot" aria-hidden="true"></span><span id="live-text">Se încarcă…</span></p>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="seg" id="range" role="group" aria-label="Perioada">
+          <button data-v="7">7 zile</button><button data-v="28">28 zile</button><button data-v="90">90 zile</button><button data-v="0">Tot</button>
+        </div>
+        <div class="seg" id="platform" role="group" aria-label="Platforma">
+          <button data-v="all">Toate</button><button data-v="android">Android</button><button data-v="ios">iPhone</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section aria-labelledby="h-now">
+      <div class="head"><h2 id="h-now">Azi, live</h2><p id="online" class="pill" hidden></p></div>
+      <div class="tiles" id="tiles"></div>
+    </section>
+
+    <div class="cols wide-left">
+      <section class="card" aria-labelledby="h-brief">
+        <h2 id="h-brief">Pe scurt</h2>
+        <ul class="brief" id="brief"></ul>
+      </section>
+      <section class="card" aria-labelledby="h-feed">
+        <h2 id="h-feed">Ce se întâmplă acum</h2>
+        <ol class="feed" id="feed"></ol>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="h-trend">
+      <h2 id="h-trend">Ce crește și ce scade</h2>
+      <p class="sub" id="trend-sub"></p>
+      <div class="scroll"><table id="trend" class="data"></table></div>
+      <p class="note">„Crește” și „Scade” apar doar când diferența e sigură. „Neclar” înseamnă că numerele variază prea mult de la o zi la alta ca să fie sigur.</p>
+    </section>
+
+    <div class="cols">
+      <section class="card" aria-labelledby="h-new">
+        <h2 id="h-new">Telefoane noi</h2>
+        <p class="sub" id="new-sub"></p>
+        <div class="chart" id="c-new"></div>
+        <p class="note">Telefoane care au deschis aplicația prima dată. Se numără live, nu așteaptă magazinele.</p>
+      </section>
+      <section class="card" aria-labelledby="h-active">
+        <h2 id="h-active">Oameni în aplicație pe zi</h2>
+        <p class="sub" id="active-sub"></p>
+        <div class="chart" id="c-active"></div>
+      </section>
+    </div>
+
+    <div class="cols">
+      <section class="card" aria-labelledby="h-funnel">
+        <h2 id="h-funnel">Ce fac oamenii noi</h2>
+        <p class="sub" id="funnel-sub"></p>
+        <ol class="funnel" id="funnel"></ol>
+      </section>
+      <section class="card" aria-labelledby="h-back">
+        <h2 id="h-back">Se întorc în aplicație?</h2>
+        <p class="sub">Câți dintre cei veniți într-o săptămână au mai deschis aplicația.</p>
+        <div class="scroll"><table id="back" class="data"></table></div>
+      </section>
+    </div>
+
+    <section aria-labelledby="h-money">
+      <div class="head"><h2 id="h-money">Bani</h2></div>
+      <div class="cols wide-left">
+        <div class="card">
+          <h3>Comenzi</h3>
+          <p class="sub" id="orders-sub"></p>
+          <div class="scroll"><table id="orders" class="data"></table></div>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Încasări pe luni</h3>
+            <p class="sub">Dolari, înainte de comisionul magazinelor.</p>
+            <div class="chart" id="c-money"></div>
+          </div>
+          <div class="card">
+            <h3>Unde văd oamenii abonamentul</h3>
+            <p class="sub">Persoane, ultimele 28 de zile.</p>
+            <div id="paywall" class="bars"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-stores">
+      <div class="head"><h2 id="h-stores">Cifrele oficiale din magazine</h2></div>
+      <p class="lead" id="stores-sub"></p>
+      <div class="card">
+        <div class="scroll"><table id="stores" class="data"></table></div>
+      </div>
+      <div class="cols">
+        <div class="card" id="card-play"><h3>Android: instalări și dezinstalări pe săptămână</h3><div class="chart" id="c-keep"></div></div>
+        <div class="card" id="card-ads"><h3>Reclame: câștig pe luni</h3><p class="sub">Euro, din AdMob.</p><div class="chart" id="c-ads"></div></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-site">
+      <div class="head"><h2 id="h-site">Site și linkuri</h2></div>
+      <div class="cols">
+        <div class="card"><h3>Vizitatori pe site</h3><p class="sub" id="site-sub"></p><div class="chart" id="c-site"></div></div>
+        <div class="card"><h3>Click-uri de pe site spre magazine</h3><p class="sub" id="click-sub"></p><div class="chart" id="c-click"></div></div>
+      </div>
+      <div class="card">
+        <h3>De unde vin</h3>
+        <p class="sub">Vizitatori și click-uri spre magazine, ultimele 28 de zile, față de cele 28 dinainte.</p>
+        <div class="scroll"><table id="sources" class="data"></table></div>
+        <p class="note">„Bio” sunt linkurile din profilurile voastre. Intră aici și verificările automate făcute de TikTok, care arată ca niște telefoane, așa că uită-te dacă numărul crește după o postare.</p>
+      </div>
+    </section>
+
+    <div class="cols">
+      <section class="card" aria-labelledby="h-countries">
+        <h2 id="h-countries">Țări</h2>
+        <p class="sub">Ultimele 28 de zile, față de cele 28 dinainte.</p>
+        <div class="scroll"><table id="countries" class="data"></table></div>
+        <button class="more" id="more-countries" hidden>Vezi toate țările</button>
+      </section>
+      <section class="card" aria-labelledby="h-stories">
+        <h2 id="h-stories">Cele mai citite povești</h2>
+        <p class="sub">Persoane, ultimele 28 de zile.</p>
+        <div class="scroll"><table id="stories" class="data"></table></div>
+      </section>
+    </div>
+
+    <div class="cols">
+      <section class="card" aria-labelledby="h-hours">
+        <h2 id="h-hours">La ce oră intră în aplicație</h2>
+        <p class="sub">Deschideri pe ore, ora României, ultimele 28 de zile.</p>
+        <div class="chart" id="c-hours"></div>
+      </section>
+      <section class="card" aria-labelledby="h-versions">
+        <h2 id="h-versions">Ce versiune folosesc</h2>
+        <p class="sub">Persoane, ultimele 7 zile.</p>
+        <div id="versions" class="bars"></div>
+        <p class="sub" id="health"></p>
+      </section>
+    </div>
+
+    <footer class="foot">
+      <p>Sunt numărate și telefoanele voastre. Zilele sunt după ora României.</p>
+      <button id="logout" class="link">Ieși</button>
+    </footer>
+  </div>
+</div>
+
+<noscript>Pagina are nevoie de JavaScript.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
