@@ -363,7 +363,7 @@ function drawMoney() {
     x.fee > 0 && line('Comisionul magazinelor', `${n0(100 * x.share)}% din prețul fără taxe`, -x.fee),
     line('Reclame', eur(x.euros) + ' din AdMob', x.clips),
     whole && line('Groq', x.writing === null ? 'nemăsurat în luna asta' : 'scrie și traduce poveștile', x.writing === null ? null : -x.writing),
-    whole && line('Railway', x.server === null ? 'nemăsurat în luna asta' : x.metered ? 'serverul, citit live' : 'serverul, estimat', x.server === null ? null : -x.server),
+    whole && line('Railway', x.server === null ? 'nemăsurat în luna asta' : x.atLeast ? 'serverul, cel puțin abonamentul de 5 dolari' : chosen === now ? 'serverul, citit live' : 'serverul', x.server === null ? null : -x.server),
     line(whole ? 'Rămân' : 'Rămân, fără costul serverelor', lei(x.left), x.left, true),
   ].filter(Boolean));
 

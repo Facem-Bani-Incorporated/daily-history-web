@@ -22,10 +22,11 @@ export function ledger(q, m) {
   const all = q.platform === 'all', orders = q.rows('orders').filter((o) => dayOf(o.ts).startsWith(m) && (all || o.store === q.platform));
   const paid = sum(orders.map((o) => o.usd)), tax = sum(orders.map((o) => o.tax)), fee = sum(orders.map((o) => o.fee));
   const euros = sum(['android', 'ios'].filter((p) => all || p === q.platform).map((p) => ads(q, p, m))), clips = euros * rate(q, 'eurusd', 1.07);
-  const groq = cost(q, m, 'groq'), rail = cost(q, m, 'railway'), meter = rail.find((r) => r.how === 'live') || rail[0];
-  const writing = groq.length ? sum(groq.map((r) => r.usd)) : null, server = meter ? Math.max(RAILWAY_MINIMUM, meter.usd) : null;
+  // Railway forgets after about three months, so an old month is the most it ever said, not what it says now.
+  const groq = cost(q, m, 'groq'), used = Math.max(-1, ...cost(q, m, 'railway').map((r) => r.usd));
+  const writing = groq.length ? sum(groq.map((r) => r.usd)) : null, server = used < 0 ? null : Math.max(RAILWAY_MINIMUM, used);
   return {
-    paid, orders: orders.filter((o) => o.usd > 0).length, tax, fee, share: paid - tax > 0 ? fee / (paid - tax) : 0, euros, clips, writing, server, metered: meter?.how === 'live',
+    paid, orders: orders.filter((o) => o.usd > 0).length, tax, fee, share: paid - tax > 0 ? fee / (paid - tax) : 0, euros, clips, writing, server, atLeast: used >= 0 && used < RAILWAY_MINIMUM,
     left: paid - tax - fee + clips - (all ? (writing || 0) + (server || 0) : 0),
   };
 }
