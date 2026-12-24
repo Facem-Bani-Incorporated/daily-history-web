@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Daily History</title>
+<link rel="icon" href="/favicon.png">
+<script>
+(function () {
+  var ua = navigator.userAgent;
+  var os = /android/i.test(ua) ? 'android' : /iphone|ipad|ipod/i.test(ua) ? 'ios' : 'desktop';
+  window.dhTrack = function (event, extra) {
+    try {
+      var id = Date.now().toString(36) + Math.random().toString(36).slice(2);
+      try { id = localStorage.getItem('dh_go_id') || id; localStorage.setItem('dh_go_id', id); } catch (e) {}
+      var p = { utm_source: 'instagram', utm_medium: 'bio', utm_campaign: 'ig-ro', page_language: 'ro', device_platform: os, $process_person_profile: false };
+      for (var k in extra) p[k] = extra[k];
+      fetch('https://us.i.posthog.com/i/v0/e/', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain' },
+        body: JSON.stringify({ api_key: 'phc_pSMS9UwJ6WknXf3iMRQ9P83mrELnUNqJeyHXwHGPqHMG', event: event, distinct_id: id, properties: p }) }).catch(function () {});
+    } catch (e) {}
+  };
+  dhTrack('bio_link_opened');
+  var to = os === 'android' ? 'https://play.google.com/store/apps/details?id=com.rexinus.dailyhistorymobile&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dig-ro' : os === 'ios' ? 'https://apps.apple.com/app/id6768552706' : '/ro/';
+  // Give the request a moment to leave. replace() keeps "back" from bouncing here again.
+  setTimeout(function () { location.replace(to); }, 120);
+})();
+</script>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0c0a0b;color:#f4efe7;font:17px/1.5 Georgia,serif;text-align:center}
+main{padding:32px 24px;max-width:360px}
+img{width:88px;height:88px;border-radius:20px}
+h1{font-size:26px;line-height:1.25;font-weight:500;margin:22px 0 8px}
+p{color:#a89f97;margin:0 0 26px;font-family:system-ui,sans-serif;font-size:15px}
+a{display:block;padding:15px;margin:12px 0;border-radius:14px;background:#c9a24b;color:#0c0a0b;text-decoration:none;font:600 16px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<main>
+<img src="/logo-sm.jpg" alt="Daily History">
+<h1>O poveste adevărată din istorie, în fiecare zi.</h1>
+<p>Gratis. Poți începe fără cont.</p>
+<a href="https://play.google.com/store/apps/details?id=com.rexinus.dailyhistorymobile&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dig-ro" onclick="dhTrack('store_click',{store:'android',placement:'bio'})">Descarcă din Google Play</a>
+<a href="https://apps.apple.com/app/id6768552706" onclick="dhTrack('store_click',{store:'ios',placement:'bio'})">Descarcă din App Store</a>
+</main>
+</body>
+</html>

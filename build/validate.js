@@ -20,6 +20,8 @@ function walk(dir, out = []) {
   if (!fs.existsSync(dir)) return out;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     if (entry.name === 'node_modules' || entry.name.startsWith('.')) continue;
+    // Bio-link redirects are noindex and stay out of the sitemap on purpose.
+    if (dir === ROOT && entry.name === 'go') continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) walk(full, out);
     else if (entry.name === 'index.html') out.push(full);
