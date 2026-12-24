@@ -1,84 +1,18 @@
 /* Daily History: the owners' private statistics page. The page holds no numbers and no keys;
    everything comes from the server after the password. */
 import { loadWorld, Globe, drawMap } from './world.js';
+import {
+  $, el, dot, flag, keep, n0, n1, dollars, usd, eur, of100, de, many, LONG, clock, dayOf, timeOf, today, shift, span, short, long, monday, week, land,
+  PLATFORM, COLOR, PRODUCT, KIND, triggerName, siteName, sum, mean, verdict, columns, timeline, spark, hundred, table, bars, roll, tidy,
+} from './kit.js';
+import { conclusions, tell, actions, stops } from './think.js';
+import { months, monthLabel, ledger, ads, rate } from './money.js';
+import { KINDS, choices, usual, drawVersus, drawMonths } from './compare.js';
 
 const API = (location.hostname === 'localhost' ? '' : 'https://daily-history-server-production.up.railway.app') + '/api/v1/stats/';
-const ZONE = 'Europe/Bucharest';
 const START = '2026-07-21';                 // the first day the app was measured
 const LIVE_FOR = 5 * 60;                    // seconds without a sign before someone is no longer "here"
-const LIVE = ['now', 'people', 'orders'], SLOW = ['new', 'daily', 'countries', 'stories', 'site', 'stores', 'mix', 'sources', 'hours', 'paywall'];
-const calm = matchMedia('(prefers-reduced-motion: reduce)');
-
-/* ---------- making elements; data only ever goes in as text ---------- */
-const $ = (id) => document.getElementById(id);
-const el = (tag, props, ...kids) => {
-  const n = document.createElement(tag);
-  for (const k in props || {}) {
-    if (k === 'text') n.textContent = props[k];
-    else if (k === 'class') n.className = props[k];
-    else n.setAttribute(k, props[k]);
-  }
-  n.append(...kids.filter((x) => x !== null && x !== undefined && x !== false));
-  return n;
-};
-const svg = (tag, props, text) => {
-  const n = document.createElementNS('http://www.w3.org/2000/svg', tag);
-  for (const k in props) n.setAttribute(k, props[k]);
-  if (text !== undefined) n.textContent = text;
-  return n;
-};
-const dot = (color) => el('i', { style: 'background:' + color });
-function flag(cc) {
-  const img = el('img', { alt: '', width: 40, height: 40 });
-  img.addEventListener('error', () => { img.src = 'flags/xx.svg'; }, { once: true });
-  img.src = 'flags/' + (/^[A-Z]{2}$/.test(cc || '') ? cc.toLowerCase() : 'xx') + '.svg';
-  return img;
-}
-const keep = {
-  get(k) { try { return localStorage.getItem('dhs_' + k); } catch (e) { return null; } },
-  set(k, v) { try { v === null ? localStorage.removeItem('dhs_' + k) : localStorage.setItem('dhs_' + k, v); } catch (e) { /* private mode */ } },
-};
-
-/* ---------- numbers, dates, names ---------- */
-const number = (o) => new Intl.NumberFormat('ro-RO', o);
-const f0 = number({ maximumFractionDigits: 0 }), f1 = number({ maximumFractionDigits: 1 }), f2 = number({ minimumFractionDigits: 2, maximumFractionDigits: 2 });
-const n0 = (v) => f0.format(v), n1 = (v) => f1.format(v);
-const dollars = (v) => (v < 0 ? '−' : '') + '$' + n0(Math.abs(v));
-const usd = (v) => (v < 0 ? '−' : '') + '$' + f2.format(Math.abs(v));
-const eur = (v) => f2.format(v) + ' €';
-const of100 = (a, b) => (b ? Math.round((100 * a) / b) : 0);
-const de = (n) => (n === 0 || (n % 100 > 0 && n % 100 < 20) ? '' : 'de ');
-/** 1 om, 5 oameni, 25 de oameni */
-const many = (n, one, more) => (n === 1 ? '1 ' + one : n0(n) + ' ' + de(n) + more);
-const MONTHS = ['ian.', 'feb.', 'mar.', 'apr.', 'mai', 'iun.', 'iul.', 'aug.', 'sept.', 'oct.', 'nov.', 'dec.'];
-const LONG = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'];
-const clock = () => Date.now() / 1000;
-const dayOf = (ts) => new Intl.DateTimeFormat('sv-SE', { timeZone: ZONE }).format(new Date(ts * 1000));
-const timeOf = (ts) => new Intl.DateTimeFormat('ro-RO', { timeZone: ZONE, hour: '2-digit', minute: '2-digit' }).format(new Date(ts * 1000));
-const today = () => dayOf(clock());
-const shift = (day, by) => { const d = new Date(day + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + by); return d.toISOString().slice(0, 10); };
-const span = (from, to) => { const out = []; for (let d = from; d <= to; d = shift(d, 1)) out.push(d); return out; };
-const short = (day) => +day.slice(8) + ' ' + MONTHS[+day.slice(5, 7) - 1];
-const long = (day) => +day.slice(8) + ' ' + LONG[+day.slice(5, 7) - 1];
-const monday = (day) => shift(day, -((new Date(day + 'T12:00:00Z').getUTCDay() + 6) % 7));
-const week = (from) => { const to = shift(from, 6); return (from.slice(5, 7) === to.slice(5, 7) ? +from.slice(8) : short(from)) + ' – ' + short(to); };
-let regions = null;
-try { regions = new Intl.DisplayNames(['ro'], { type: 'region' }); } catch (e) { /* old browser */ }
-const EVERYDAY = { US: 'SUA', GB: 'Marea Britanie', CD: 'Congo (RDC)', HK: 'Hong Kong', MO: 'Macao', PS: 'Palestina', CZ: 'Cehia', NL: 'Olanda' };
-const land = (cc, fallback) => { try { return EVERYDAY[cc] || (cc && regions && regions.of(cc)) || fallback || 'Țară necunoscută'; } catch (e) { return fallback || cc; } };
-const PLATFORM = { android: 'Android', ios: 'iPhone', site: 'Site' };
-const COLOR = { android: 'var(--android)', ios: 'var(--ios)', site: 'var(--site)', gold: 'var(--gold)' };
-const PRODUCT = { Lifetime: 'Pe viață', Yearly: 'Un an', Monthly: 'O lună' };
-const KIND = { new: '', renewal: 'reînnoire', refund: 'rambursată', cancel: 'a oprit reînnoirea', expired: 'a expirat' };
-const TRIGGER = {
-  third_session: 'La a treia vizită', first_quiz: 'După primul quiz', pro_card_section: 'Secțiunea PRO de pe prima pagină', pro_card_tap: 'Pe o poveste PRO',
-  deep_dive_gate: 'La articolul lung', profile_upsell: 'Din profil', pro_day_locked: 'La o zi blocată', parallel_runs_out: 'Fără încercări în Lumi paralele',
-  saved_screen: 'Din povești salvate', profile_theme_locked: 'La o temă blocată', pass_expiring: 'Când expiră accesul', save_limit: 'La limita de salvări',
-  pro_story_blocked: 'Pe o poveste PRO blocată', map_layer_pro: 'Pe hartă', streak_at_risk: 'Când își pierde seria', rewarded_milestone: 'După reclame', unknown: 'Din alt loc',
-};
-const triggerName = (t) => TRIGGER[t] || (/^locked_future/.test(t) ? 'La o zi din viitor' : t.replace(/_/g, ' '));
-const SITES = { direct: 'Direct', facebook: 'Facebook', instagram: 'Instagram', ig: 'Instagram', tiktok: 'TikTok', google: 'Google', bing: 'Bing', yahoo: 'Yahoo', producthunt: 'Product Hunt', 'chatgpt.com': 'ChatGPT', 'api.microsoft.ai': 'Copilot', 'duckduckgo.com': 'DuckDuckGo', 'www.ecosia.org': 'Ecosia', 'www.qwant.com': 'Qwant' };
-const siteName = (s) => SITES[s] || Object.entries(SITES).find(([k]) => k.length > 3 && s.includes(k))?.[1] || s.replace(/^www\./, '');
+const LIVE = ['now', 'people', 'orders'], SLOW = ['new', 'daily', 'countries', 'stories', 'site', 'stores', 'costs', 'insights', 'mix', 'sources', 'hours', 'paywall', 'topics'];
 
 /* ---------- state ---------- */
 const D = {};                                // set name -> [{column: value}]
@@ -86,9 +20,13 @@ let password = keep.get('p');
 let days = +(keep.get('range') ?? 28);
 let platform = keep.get('platform') || 'all';
 let view = 'live', world = null, globe = null;
+let month = null;                            // the month whose money is spelled out; empty means this one
+let versus = { kind: 'months', one: null, two: null };
 let lastOk = 0, failing = false, allLands = false, mapAt = () => null;
 const rows = (set) => D[set] || [];
 const mine = (r) => platform === 'all' || r.pl === platform;
+/** What the files that only do the maths are allowed to ask. */
+const q = { rows, mine, get platform() { return platform; } };
 /** The part of a total that belongs to the chosen platform. */
 const part = (all, ios) => (platform === 'all' ? all : platform === 'ios' ? ios : all - ios);
 
@@ -116,25 +54,16 @@ async function load(sets) {
     }
   };
   await Promise.all([worker(), worker()]);
+  drawSources();
   failing = failed === sets.length;
   if (!failing) lastOk = Date.now();
 }
 
 /* ---------- counting ---------- */
-const sum = (a) => a.reduce((x, y) => x + y, 0);
-const mean = (a) => (a.length ? sum(a) / a.length : 0);
-const spread = (a) => { const m = mean(a); return a.length > 1 ? sum(a.map((x) => (x - m) ** 2)) / (a.length - 1) : 0; };
 function perDay(set, field, list, filter = mine) {
   const by = {};
   for (const r of rows(set)) if (filter(r)) by[r.day] = (by[r.day] || 0) + (typeof field === 'function' ? field(r) : r[field]);
   return list.map((d) => by[d] || 0);
-}
-/** Is the change between two runs of days bigger than the usual day-to-day noise? */
-function verdict(now, before) {
-  if (sum(now) + sum(before) < 10) return { few: true, change: '' };
-  const a = mean(now), b = mean(before), noise = Math.sqrt(spread(now) / now.length + spread(before) / before.length);
-  const sure = noise ? Math.abs((a - b) / noise) >= 2.1 : a !== b;
-  return { sure, up: a > b, flat: !sure && Math.abs(a - b) < 0.1 * b, change: b ? n0(Math.abs((100 * (a - b)) / b)) + '%' : '' };
 }
 /** Full days only: today is still being written. */
 const compared = () => { const n = days === 7 ? 7 : 28, end = shift(today(), -1); return { n, now: span(shift(end, 1 - n), end), before: span(shift(end, 1 - 2 * n), shift(end, -n)) }; };
@@ -142,141 +71,11 @@ const shown = () => span(days ? shift(today(), -days) : START, today());
 const fromOrders = (n) => (n === 1 ? 'dintr-o comandă' : 'din ' + many(n, '', 'comenzi'));
 const inDays = (n) => 'în ' + many(n, 'zi', 'zile');
 
-/* ---------- charts ---------- */
-const openTables = new Set();
-function nice(max) {
-  if (max <= 4) return Math.max(1, Math.ceil(max));
-  const p = 10 ** Math.floor(Math.log10(max));
-  return [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].map((k) => k * p).find((v) => v >= max);
-}
-const capped = (x, y, w, h, r) => { r = Math.min(r, h, w / 2); return `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`; };
-
-/** Columns with only a baseline and the highest value written down. `bars`: [{label, full, partial}]. */
-function columns(id, bars, series, o = {}) {
-  const host = $(id), width = host.clientWidth, fmt = o.fmt || n0;
-  if (!width) return;
-  host.replaceChildren();
-  series = series.filter((s) => s.values.some(Boolean));
-  if (!series.length) { host.append(el('p', { class: 'empty', text: 'Nimic în perioada asta.' })); return; }
-  if (series.length > 1) host.append(el('p', { class: 'key' }, ...series.map((s) => el('span', {}, dot(s.color), s.name))));
-
-  const beside = o.beside && series.length > 1, H = o.height || 250, top = 26, bottom = 28, plot = H - top - bottom;
-  const totals = bars.map((_, i) => (beside ? Math.max(...series.map((s) => s.values[i])) : sum(series.map((s) => s.values[i]))));
-  const peak = totals.indexOf(Math.max(...totals)), max = nice(totals[peak]), band = width / bars.length, slot = Math.max(1.5, Math.min(26, band * 0.66));
-  const y = (v) => top + plot - (plot * v) / max;
-  const root = svg('svg', { viewBox: `0 0 ${width} ${H}`, height: H, role: 'img', tabindex: '0', 'aria-label': o.label || '' });
-  const cols = bars.map((b, i) => {
-    const g = svg('g', { class: 'col' }), x0 = band * i + (band - slot) / 2;
-    if (beside) {
-      const w = (slot - 2) / series.length;
-      series.forEach((s, k) => { const v = s.values[i]; if (v > 0) g.append(svg('path', { d: capped(x0 + k * (w + 2), y(v), w, y(0) - y(v), 4), style: 'fill:' + s.color })); });
-    } else {
-      const last = series.map((s) => s.values[i] > 0).lastIndexOf(true);
-      let base = 0;
-      series.forEach((s, k) => {
-        const v = s.values[i];
-        if (!(v > 0)) return;
-        const y1 = y(base + v), h = Math.max(1, y(base) - y1 - (base ? 2 : 0));
-        g.append(svg('path', { d: capped(x0, y1, slot, h, k === last ? 4 : 0), style: 'fill:' + (o.peakColor && i === peak ? o.peakColor : s.color), opacity: b.partial ? 0.5 : 1 }));
-        base += v;
-      });
-    }
-    root.append(g);
-    return g;
-  });
-  root.append(svg('line', { x1: 0, x2: width, y1: y(0) + 0.5, y2: y(0) + 0.5, stroke: 'var(--line)' }));
-  const half = 4.2 * fmt(totals[peak]).length;
-  root.append(svg('text', { class: 'peak', 'text-anchor': 'middle', x: Math.min(width - half, Math.max(half, band * (peak + 0.5))), y: y(totals[peak]) - 9 }, fmt(totals[peak])));
-  const step = Math.max(1, Math.ceil(bars.length / Math.max(1, Math.floor(width / (o.room || 84)))));
-  let free = width + 1;
-  for (let i = bars.length - 1; i >= 0; i -= step) {
-    const w = 7 * bars[i].label.length, start = Math.max(0, Math.min(width - w, band * (i + 0.5) - w / 2));
-    if (start + w > free) continue;
-    root.append(svg('text', { x: start + w / 2, y: H - 6, 'text-anchor': 'middle' }, bars[i].label));
-    free = start - 14;
-  }
-
-  const tip = el('div', { class: 'tip', hidden: '' });
-  let at = -1;
-  const hide = () => { tip.hidden = true; root.classList.remove('on'); cols[at]?.classList.remove('at'); };
-  const show = (i) => {
-    cols[at]?.classList.remove('at');
-    at = Math.max(0, Math.min(bars.length - 1, i));
-    root.classList.add('on'); cols[at].classList.add('at');
-    tip.replaceChildren(el('p', { text: (bars[at].full || bars[at].label) + (bars[at].partial ? ', până acum' : '') }),
-      ...series.map((s) => el('div', {}, dot(s.color), el('b', { text: fmt(s.values[at]) }), series.length > 1 ? s.name : o.unit || s.name)));
-    tip.hidden = false;
-    const x = band * (at + 0.5), w = tip.offsetWidth;
-    tip.style.transform = `translate(${Math.max(0, Math.min(width - w, x > width / 2 ? x - w - 14 : x + 14))}px, ${series.length > 1 ? 36 : 0}px)`;
-  };
-  const find = (e) => Math.floor((e.clientX - root.getBoundingClientRect().left) / band);
-  root.addEventListener('pointermove', (e) => show(find(e)));
-  root.addEventListener('pointerdown', (e) => show(find(e)));
-  root.addEventListener('pointerleave', (e) => { if (e.pointerType !== 'touch') hide(); });
-  root.addEventListener('blur', hide);
-  root.addEventListener('keydown', (e) => { if (/^Arrow(Left|Right)$/.test(e.key)) { show(at + (e.key === 'ArrowLeft' ? -1 : 1)); e.preventDefault(); } if (e.key === 'Escape') hide(); });
-  host.hideTip = hide;
-  const box = el('details', { class: 'tbl' }, el('summary', { text: 'Vezi ca tabel' }));
-  const fill = () => { if (box.open && box.children.length < 2) box.append(el('div', { class: 'scroll' }, table(['', ...series.map((s) => s.name)], bars.map((b, i) => [b.full || b.label, ...series.map((s) => fmt(s.values[i]))]).reverse()))); };
-  box.addEventListener('toggle', () => { box.open ? openTables.add(id) : openTables.delete(id); fill(); });
-  if (openTables.has(id)) { box.open = true; fill(); }
-  host.append(root, tip, box);
-}
-document.addEventListener('pointerdown', (e) => { for (const c of document.querySelectorAll('.chart')) if (c.hideTip && !c.contains(e.target)) c.hideTip(); });
-
-/** Daily values as columns, or weekly ones when there are too many days to tell apart. */
-function timeline(list, series) {
-  if (list.length <= 45) return [list.map((d) => ({ label: short(d), full: long(d), partial: d === today() })), series];
-  const weeks = [...new Set(list.map(monday))], slot = Object.fromEntries(weeks.map((w, i) => [w, i]));
-  const by = series.map((s) => { const v = weeks.map(() => 0); list.forEach((d, i) => { v[slot[monday(d)]] += s.values[i]; }); return { ...s, values: v }; });
-  return [weeks.map((w) => ({ label: short(w), full: week(w), partial: w === monday(today()) })), by];
-}
 const shownPlatforms = () => ['android', 'ios'].filter((p) => platform === 'all' || platform === p);
 const byPlatform = (set, field, list) => shownPlatforms().map((p) => ({ name: PLATFORM[p], color: COLOR[p], values: perDay(set, field, list, (r) => r.pl === p) }));
 
-/** The last days in gold, after the same number of days before them in grey. */
-function spark(before, now) {
-  const all = [...before, ...now], W = 220, H = 34, n = all.length;
-  const smooth = all.map((_, i) => mean(all.slice(Math.max(0, i - 2), i + 3))), max = Math.max(0.1, ...smooth);
-  const line = (from, to) => smooth.slice(from, to).map((v, k) => (k ? 'L' : 'M') + (((from + k) / (n - 1)) * W).toFixed(1) + ',' + (H - 3 - (v / max) * (H - 7)).toFixed(1)).join('');
-  const s = svg('svg', { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', 'aria-hidden': 'true' }), o = { fill: 'none', 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke', 'stroke-linejoin': 'round', 'stroke-linecap': 'round' };
-  s.append(svg('path', { ...o, d: line(0, before.length + 1), stroke: 'rgba(180,182,190,.42)' }), svg('path', { ...o, d: line(before.length, n), stroke: 'var(--gold)' }));
-  return s;
-}
-/** A hundred people as a hundred dots; the lit ones got there. */
-function hundred(lit) {
-  const s = svg('svg', { viewBox: '0 0 100 100', role: 'img', 'aria-label': lit + ' din 100' });
-  for (let i = 0; i < 100; i++) s.append(svg('circle', { cx: (i % 10) * 10 + 5, cy: 95 - Math.floor(i / 10) * 10, r: 3.1, fill: i < lit ? 'var(--gold)' : 'rgba(226,230,244,.13)' }));
-  return s;
-}
-function table(head, body) {
-  const cell = (v, i) => { const c = el(i ? 'td' : 'th', v && v.wait ? { class: 'wait' } : {}); c.append(v && v.wait ? v.wait : String(v)); return c; };
-  return el('table', {}, el('thead', {}, el('tr', {}, ...head.map((h) => el('th', { text: h })))), el('tbody', {}, ...body.map((r) => el('tr', {}, ...r.map(cell)))));
-}
-/** Rows of [name, value, [{v, color}], note]. */
-function bars(host, list, top) {
-  const max = top || Math.max(1, ...list.map((r) => sum(r[2].map((p) => p.v))));
-  host.replaceChildren(...(list.length ? list.map(([name, value, parts, note]) => el('li', {},
-    el('p', {}, el('span', { text: name }), el('b', {}, value, note ? el('small', { text: note }) : null)),
-    el('div', {}, ...parts.filter((p) => p.v > 0).map((p) => el('i', { style: `width:${(100 * p.v) / max}%;background:${p.color}` }))))) : [el('li', { class: 'empty', text: 'Nimic încă.' })]));
-}
 const split = (r) => shownPlatforms().map((p) => ({ v: r[p], color: COLOR[p] }));
 const count = (r) => sum(shownPlatforms().map((p) => r[p]));
-
-/** Numbers count up the first time and roll when they change. */
-const rolled = {};
-function roll(node, to, fmt = n0) {
-  const from = rolled[node.id] ?? 0;
-  rolled[node.id] = to;
-  if (from === to || calm.matches) { node.textContent = fmt(to); return; }
-  const t0 = performance.now(), run = (t) => {
-    if (rolled[node.id] !== to) return;
-    const f = Math.min(1, (t - t0) / 900);
-    node.textContent = fmt(f === 1 ? to : from + (to - from) * (1 - (1 - f) ** 4));
-    if (f < 1) requestAnimationFrame(run);
-  };
-  requestAnimationFrame(run);
-}
 
 /* ---------- acum ---------- */
 const here = (p) => clock() - p.last < LIVE_FOR;
@@ -537,25 +336,50 @@ function drawHabits() {
 }
 
 /* ---------- bani ---------- */
+const monthName = (m) => LONG[+m.slice(5) - 1];
 function drawMoney() {
   if (!D.orders) return;
-  const all = rows('orders').filter((o) => platform === 'all' || o.store === platform), from = days ? shift(today(), -days) : '0', got = all.filter((o) => dayOf(o.ts) >= from), paid = got.filter((o) => o.usd > 0).length, ever = sum(all.map((o) => o.usd));
-  const life = sum(all.filter((o) => o.product === 'Lifetime').map((o) => o.usd));
-  roll($('money-n'), Math.round(sum(got.map((o) => o.usd))), dollars);
-  $('money-label').textContent = (days ? inDays(days) : 'de la lansare') + ', ' + (paid ? fromOrders(paid) : 'nicio comandă');
-  $('money-note').textContent = (days ? dollars(ever) + ' de la lansare. ' : '') + (ever ? of100(life, ever) + '% vin din varianta pe viață. ' : '') + 'Înainte de comisionul magazinelor.';
-  const months = [];
-  for (let m = '2026-06'; m <= today().slice(0, 7); m = shift(m + '-28', 6).slice(0, 7)) months.push(m);
-  const label = (m) => ({ label: MONTHS[+m.slice(5) - 1], full: LONG[+m.slice(5) - 1] + ' ' + m.slice(0, 4) });
-  const series = (per) => shownPlatforms().map((p) => ({ name: PLATFORM[p], color: COLOR[p], values: months.map((m) => per(p, m)) }));
-  columns('c-money', months.map(label), series((p, m) => sum(all.filter((o) => o.store === p && dayOf(o.ts).startsWith(m)).map((o) => o.usd))), { fmt: usd, room: 60, height: innerWidth < 860 ? 210 : 300, label: 'Încasări pe luni' });
+  const all = rows('orders').filter((o) => platform === 'all' || o.store === platform);
   $('orders').replaceChildren(...(all.length ? all.slice(0, 30).map((o) => el('li', {}, flag(o.country), el('span', {}, el('b', { text: PRODUCT[o.product] || o.product }), KIND[o.kind] ? el('em', { text: KIND[o.kind] }) : null,
     el('small', {}, dot(COLOR[o.store]), [PLATFORM[o.store], land(o.country), short(dayOf(o.ts))].join(', '))), el('strong', { class: o.usd > 0 ? '' : 'off', text: o.usd ? usd(o.usd) : '–' }))) : [el('li', { class: 'empty', text: 'Nicio comandă încă.' })]));
-  if (!D.stores) return;
-  const ads = series((p, m) => sum(rows('stores').filter((r) => r.day.startsWith(m)).map((r) => r['ads_' + p + '_eur'])));
-  $('ads-title').textContent = eur(sum(ads.map((s) => s.values[s.values.length - 1]))) + ' din reclame în ' + LONG[+today().slice(5, 7) - 1];
-  $('ads-note').textContent = eur(sum(ads.flatMap((s) => s.values))) + ' de la 22 iunie, din AdMob.';
-  columns('c-ads', months.map(label), ads, { fmt: eur, room: 60, height: 190, label: 'Câștig din reclame pe luni' });
+  if (!D.stores || !D.costs) return;
+
+  const list = months(), now = list[list.length - 1], was = list[list.length - 2], sheets = list.map((m) => ledger(q, m)), last = sheets[list.length - 1], before = sheets[list.length - 2], whole = platform === 'all';
+  const chosen = list.includes(month) ? month : now, x = sheets[list.indexOf(chosen)], lei = (v) => n0(v * rate(q, 'usdron', 4.6)) + ' ' + de(Math.round(Math.abs(v * rate(q, 'usdron', 4.6)))) + 'lei';
+  roll($('money-n'), Math.round(last.left), dollars);
+  $('money-label').textContent = whole ? `vă rămân în ${monthName(now)}, până azi` : `vin de pe ${PLATFORM[platform]} în ${monthName(now)}, fără costul serverelor`;
+  $('money-note').textContent = `Adică ${lei(last.left)}. ` + (before ? `În ${monthName(was)} ${before.left < 0 ? 'ați ieșit pe minus cu ' + dollars(-before.left) : 'v-au rămas ' + dollars(before.left)}. ` : '') + `De la lansare: ${dollars(sum(sheets.map((r) => r.left)))}.`;
+  columns('c-money', list.map(monthLabel), [{ name: 'Rămas', color: COLOR.gold, values: sheets.map((r) => r.left) }], {
+    fmt: usd, brief: dollars, at: list.indexOf(chosen), pick: (i) => { month = list[i]; drawView(); }, room: 44, height: innerWidth < 860 ? 230 : 320, label: 'Cât v-a rămas pe luni',
+  });
+
+  const pick = $('sheet-month');
+  if (pick.options.length !== list.length) pick.replaceChildren(...list.slice().reverse().map((m) => el('option', { value: m, text: monthName(m) })));
+  pick.value = chosen;
+  const line = (name, note, v, total) => el('div', { class: total ? 'total' : '' }, el('dt', {}, name, note ? el('small', { text: note }) : null), el('dd', { class: v === null ? 'off' : v < 0 ? 'minus' : '', text: v === null ? '–' : (v > 0 && !total && name !== 'Au plătit oamenii' ? '+' : '') + usd(v) }));
+  $('sheet').replaceChildren(...[
+    line('Au plătit oamenii', x.orders ? many(x.orders, 'comandă', 'comenzi') : 'nicio comandă', x.paid),
+    x.tax > 0 && line('Taxe', 'TVA, o reține magazinul', -x.tax),
+    x.fee > 0 && line('Comisionul magazinelor', `${n0(100 * x.share)}% din prețul fără taxe`, -x.fee),
+    line('Reclame', eur(x.euros) + ' din AdMob', x.clips),
+    whole && line('Groq', x.writing === null ? 'nemăsurat în luna asta' : 'scrie și traduce poveștile', x.writing === null ? null : -x.writing),
+    whole && line('Railway', x.server === null ? 'nemăsurat în luna asta' : x.metered ? 'serverul, citit live' : 'serverul, estimat', x.server === null ? null : -x.server),
+    line(whole ? 'Rămân' : 'Rămân, fără costul serverelor', lei(x.left), x.left, true),
+  ].filter(Boolean));
+
+  const income = x.paid + x.clips, costs = whole ? (x.writing || 0) + (x.server || 0) : 0, share = (v) => Math.round((100 * v) / income);
+  $('hundred').hidden = !(income > 1 && x.left > 0);
+  if (!$('hundred').hidden) {
+    const parts = [['vă rămân', 100 - share(x.tax) - share(x.fee) - share(costs), 'var(--gold)'], ['taxe', share(x.tax), 'rgba(226, 230, 244, .52)'], ['comision', share(x.fee), 'rgba(226, 230, 244, .32)'], ['costuri', share(costs), 'var(--down)']].filter((p) => p[1] > 0);
+    $('hundred').replaceChildren(hundred(parts.map((p) => p[1]), parts.map((p) => p[2])), el('ul', {}, el('li', { text: `Din 100 de dolari intrați în ${monthName(chosen)}:` }), ...parts.map(([name, v, color]) => el('li', {}, dot(color), el('b', { text: v }), name))));
+  }
+  const measured = (kind) => list.find((m) => rows('costs').some((r) => r.kind === kind && r.month === m));
+  $('sheet-note').textContent = whole && measured('groq') && measured('railway') ? `Groq e măsurat din ${monthName(measured('groq'))}, Railway din ${monthName(measured('railway'))}.` : '';
+
+  const clips = shownPlatforms().map((p) => ({ name: PLATFORM[p], color: COLOR[p], values: list.map((m) => ads(q, p, m)) }));
+  $('ads-title').textContent = eur(sum(clips.map((s) => s.values[s.values.length - 1]))) + ' din reclame în ' + monthName(now);
+  $('ads-note').textContent = eur(sum(clips.flatMap((s) => s.values))) + ' de la 22 iunie, din AdMob.';
+  columns('c-ads', list.map(monthLabel), clips, { fmt: eur, room: 44, height: 190, label: 'Câștig din reclame pe luni' });
 }
 function drawPaywall() {
   bars($('paywall'), rows('paywall').map((r) => ({ name: triggerName(r.trigger), android: r.people - r.ios, ios: r.ios })).filter(count).slice(0, 8).map((r) => [r.name, n0(count(r)), split(r)]));
@@ -596,20 +420,79 @@ function drawHealth() {
   $('health').textContent = failed ? 'Încărcări eșuate în ultimele 7 zile: ' + n0(failed) + '.' : 'Nicio încărcare eșuată în ultimele 7 zile.';
 }
 
+/* ---------- ce înseamnă ---------- */
+function drawTells() {
+  const host = $('tells-' + view), list = conclusions(view, q).slice(0, 4), key = JSON.stringify(list);
+  if (host.dataset.key === key) return;
+  host.dataset.key = key; host.dataset.n = list.length;
+  host.closest('section').hidden = !list.length;
+  host.replaceChildren(...list.map(tell));
+}
+function drawFirst() {
+  if (!D.insights) return;
+  bars($('first'), actions(q).map((r) => [r.name, r.yes + '%', [{ v: r.yes, color: COLOR.gold }], 'fac asta ' + (r.reach < 1 ? 'sub 1' : n0(r.reach)) + ' din 100', r.no]), 100);
+  const list = stops(q), all = sum(list.map((r) => r.n));
+  $('stops-note').textContent = all ? `${many(all, 'om nou n-a', 'oameni noi n-au')} deschis nicio poveste în ultimele 28 de zile. Ultimul lucru pe care l-au făcut:` : 'Nimeni în ultimele 28 de zile.';
+  bars($('stops'), list.map((r) => [r.name, n0(r.n), [{ v: r.n, color: COLOR.gold }], of100(r.n, all) + '%']));
+}
+
+/* ---------- compară ---------- */
+function fill(id, list, value) {
+  const box = $(id), key = JSON.stringify(list || null);
+  box.hidden = !list;
+  if (!list) return null;
+  if (box.dataset.key !== key) { box.dataset.key = key; box.replaceChildren(...list.map(([v, name]) => el('option', { value: v, text: name }))); }
+  box.value = list.some(([v]) => v === value) ? value : list[0][0];
+  return box.value;
+}
+function drawCompare() {
+  $('vs-on').hidden = $('platform').hidden = versus.kind === 'phones';
+  if (['new', 'daily', 'stores', 'orders', 'site', 'countries', 'insights', 'costs'].some((set) => !D[set])) return;
+  const lists = choices(q, versus.kind), first = usual(versus.kind, lists[0]);
+  versus.one = fill('vs-one', lists[0], versus.one ?? first[0]);
+  versus.two = fill('vs-two', lists[1], versus.two ?? first[1]);
+  $('vs-and').hidden = !lists[1];
+  drawVersus(q, versus.kind, versus.one, versus.two);
+  $('months-key').replaceChildren(...shownPlatforms().map((p) => el('span', {}, dot(COLOR[p]), PLATFORM[p])));
+  drawMonths(q);
+}
+fill('vs-kind', Object.entries(KINDS), versus.kind);
+$('vs-kind').addEventListener('change', (e) => { versus = { kind: e.target.value, one: null, two: null }; drawView(); });
+for (const [side, other] of [['one', 'two'], ['two', 'one']]) $('vs-' + side).addEventListener('change', (e) => {
+  if (e.target.value === versus[other]) versus[other] = versus[side];       // the same thing twice: they trade places
+  versus[side] = e.target.value; drawView();
+});
+$('sheet-month').addEventListener('change', (e) => { month = e.target.value; drawView(); });
+
+/* ---------- where the numbers come from ---------- */
+function drawSources() {
+  if (!D.stores || !D.costs) return;
+  const until = (f) => rows('stores').filter((r) => r[f] >= 0).map((r) => r.day).pop(), ok = (day) => day >= shift(today(), -4);
+  const daily = (name, f) => { const day = until(f); return [name, day ? (ok(day) ? 'în fiecare zi, acum până pe ' : 'oprit pe ') + long(day) : 'lipsește', day && ok(day)]; };
+  const live = (kind) => rows('costs').some((r) => r.kind === kind && r.how === 'live');
+  $('sources-list').replaceChildren(...[
+    ['Aplicația, comenzile și site-ul', 'live', true], daily('Google Play', 'play_installs'), daily('App Store', 'ios_installs'), daily('Reclame, din AdMob', 'ads_android_eur'),
+    ['Costul Railway', live('railway') ? 'live' : 'estimat', live('railway')], ['Costul Groq', live('groq') ? 'live' : 'din consola Groq, până pe 24 decembrie', live('groq')],
+  ].map(([name, say, good]) => el('li', {}, el('i', { class: good ? '' : 'off' }), el('b', { text: name }), say)));
+}
+
 /* ---------- which answer changes what, on the open view only ---------- */
 const VIEWS = {
-  live: { now: [drawNow], orders: [drawNow], people: [drawPeople] },
-  grow: { new: [drawNew, drawTrend], daily: [drawTrend], site: [drawSite, drawTrend], sources: [drawSite], stores: [drawStores] },
-  people: { new: [drawFunnel, drawBack], countries: [drawLands], hours: [drawHabits], mix: [drawHabits] },
-  money: { orders: [drawMoney], stores: [drawMoney], paywall: [drawPaywall] },
-  read: { stories: [drawStories], mix: [drawUse], daily: [drawHealth] },
+  live: { now: [drawNow], orders: [drawNow, drawTells], people: [drawPeople, drawTells], insights: [drawTells] },
+  grow: { new: [drawNew, drawTrend], daily: [drawTrend], site: [drawSite, drawTrend, drawTells], sources: [drawSite], stores: [drawStores, drawTells], orders: [drawTells] },
+  people: { new: [drawFunnel, drawBack], countries: [drawLands], hours: [drawHabits], mix: [drawHabits], insights: [drawTells, drawFirst] },
+  money: { orders: [drawMoney, drawTells], stores: [drawMoney], costs: [drawMoney], paywall: [drawPaywall], insights: [drawTells] },
+  read: { stories: [drawStories], mix: [drawUse], daily: [drawHealth], topics: [drawTells] },
+  compare: Object.fromEntries(['new', 'daily', 'stores', 'orders', 'site', 'countries', 'insights', 'costs'].map((set) => [set, [drawCompare]])),
 };
-function draw(set) { (VIEWS[view][set] || []).forEach((f) => f()); if (set === 'people' || set === 'orders') news(); }
-const drawView = () => new Set(Object.values(VIEWS[view]).flat()).forEach((f) => f());
+function redraw(steps) { new Set(steps).forEach((f) => f()); tidy($('v-' + view)); }
+function draw(set) { redraw(VIEWS[view][set] || []); if (set === 'people' || set === 'orders') news(); }
+const drawView = () => redraw(Object.values(VIEWS[view]).flat());
 function open(name) {
   view = name;
   for (const v in VIEWS) $('v-' + v).hidden = v !== view;
-  $('filter').hidden = view === 'live'; $('range-box').hidden = view === 'read';
+  $('filter').hidden = ['live', 'compare'].includes(view); $('range-box').hidden = ['read', 'money'].includes(view);
+  $('platform').hidden = false; (view === 'compare' ? $('vs-on') : $('range-box')).after($('platform'));     // one choice of phones, part of either sentence
   $('tabs').querySelectorAll('button').forEach((b) => (b.dataset.v === view ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
   scrollTo(0, 0);
   drawView();
