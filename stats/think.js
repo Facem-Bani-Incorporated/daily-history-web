@@ -231,11 +231,13 @@ function finish(q) {
   const all = topics(q), n = sum(all.map((r) => r.n)), done = sum(all.map((r) => r.done)), by = {};
   if (n < 300) return null;
   for (const r of all) if (TOPIC[r.category]) { const t = (by[r.category] = by[r.category] || [0, 0]); t[0] += r.done; t[1] += r.n; }
-  const odd = Object.entries(by).filter(([, [d, m]]) => m >= 60 && Math.abs(gap(d, m, done - d, n - m)) >= SURE).sort((a, b) => b[1][0] / b[1][1] - a[1][0] / a[1][1])[0];
+  const odd = Object.entries(by).filter(([, [d, m]]) => m >= 60 && Math.abs(gap(d, m, done - d, n - m)) >= SURE).sort((a, b) => Math.abs(b[1][0] / b[1][1] - done / n) - Math.abs(a[1][0] / a[1][1] - done / n))[0];
+  const more = odd && odd[1][0] / odd[1][1] > done / n;
   return {
-    dots: [[of100(done, n), 'o termină']], title: odd ? `Doar ${of100(done, n)} din 100 termină povestea, dar ${of100(...odd[1])} când e despre ${TOPIC[odd[0]]}` : `Doar ${of100(done, n)} din 100 termină povestea, orice subiect ar avea`,
+    dots: [[of100(done, n), 'o termină'], ...(odd ? [[of100(...odd[1]), TOPIC[odd[0]]]] : [])],
+    title: `Doar ${of100(done, n)} din 100 termină povestea` + (!odd ? ', orice subiect ar avea' : more ? `, dar ${of100(...odd[1])} când e despre ${TOPIC[odd[0]]}` : `, și doar ${of100(...odd[1])} când e despre ${TOPIC[odd[0]]}`),
     why: `În 90 de zile: ${n0(n)} ${de(n)}citiri, ${n0(done)} duse până la capăt.` + (odd ? '' : ' Diferențele dintre subiecte sunt prea mici ca să conteze.'),
-    todo: odd ? 'Vedeți ce au în plus poveștile acelea și scrieți-le la fel pe celelalte.' : 'Contează cum e scrisă, nu despre ce e: partea tare la început și mai puțin text.',
+    todo: !odd ? 'Contează cum e scrisă, nu despre ce e: partea tare la început și mai puțin text.' : more ? 'Vedeți ce au în plus poveștile acelea și scrieți-le la fel pe celelalte.' : 'Pe acelea începeți-le cu momentul cel mai tare și scurtați-le.',
   };
 }
 
