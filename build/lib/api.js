@@ -81,13 +81,28 @@ function writeSnapshot(date, events) {
   return payload;
 }
 
+// Hate groups stay readable but never open a day: the same rule as the server's
+// SensitiveTopics. The server orders what it sends now; a day saved before it did
+// (24 December 2026) keeps its old order in the snapshot, so the rule sits here too.
+const HATE_GROUP = /ku[ _-]klux|\bklan\b|white supremac|neo-?nazi|nazi party/i;
+const neverLeads = (event) => HATE_GROUP.test(`${textFor(event.titleTranslations, 'en')} ${event.sourceUrl || ''}`);
+
+function leadFirst(day) {
+  if (!day || !Array.isArray(day.events) || !day.events.some(neverLeads)) return day;
+  return { ...day, events: [...day.events.filter((e) => !neverLeads(e)), ...day.events.filter(neverLeads)] };
+}
+
 /**
  * A day's events. Served from the snapshot when we have one — published days are
  * immutable, so re-fetching them would only risk replacing good content with a
  * bad response. `refresh` forces the network for today, whose content can still
  * be corrected upstream.
  */
-async function fetchDay(date, { refresh = false, offline = false } = {}) {
+async function fetchDay(date, options = {}) {
+  return leadFirst(await loadDay(date, options));
+}
+
+async function loadDay(date, { refresh = false, offline = false } = {}) {
   const cached = readSnapshot(date);
   if (cached && !refresh) return cached;
   if (offline) return cached;
