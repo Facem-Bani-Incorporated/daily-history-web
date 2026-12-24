@@ -3792,6 +3792,24 @@
     "height": 395,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Paris_Comedie-Francaise_exterior.jpg/3840px-Paris_Comedie-Francaise_exterior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Paris_Comedie-Francaise_exterior.jpg/3840px-Paris_Comedie-Francaise_exterior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 423,
+        "src": "/assets/img/2026-12-24/4465-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 727,
+        "src": "/assets/img/2026-12-24/4465-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 727,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/William_Simpson_-_Attack_on_the_Malakoff.jpg/3840px-William_Simpson_-_Attack_on_the_Malakoff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/William_Simpson_-_Attack_on_the_Malakoff.jpg/3840px-William_Simpson_-_Attack_on_the_Malakoff.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4422,6 +4440,24 @@
     "height": 1467,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/PlotRueSaint-Nicaise.jpg/3840px-PlotRueSaint-Nicaise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/PlotRueSaint-Nicaise.jpg/3840px-PlotRueSaint-Nicaise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 459,
+        "src": "/assets/img/2026-12-24/4465-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 789,
+        "src": "/assets/img/2026-12-24/4465-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 789,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Europe_1748-1766_en.png/3840px-Europe_1748-1766_en.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Europe_1748-1766_en.png/3840px-Europe_1748-1766_en.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4993,6 +5029,29 @@
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHudson%E2%80%99s_Detroit_Building_2026-01-01.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/00/Ku_Klux_Klan_costumes_in_North_Carolina_in_1870.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ku_Klux_Klan_costumes_in_North_Carolina_in_1870.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 490,
+        "src": "/assets/img/2026-12-24/4462-0-640.webp"
+      },
+      {
+        "width": 738,
+        "height": 565,
+        "src": "/assets/img/2026-12-24/4462-0-738.webp"
+      }
+    ],
+    "width": 738,
+    "height": 565,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKu_Klux_Klan_costumes_in_North_Carolina_in_1870.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/00/Nasser_in_1969_%283x4_close_cropped%29.jpg": {
@@ -6750,6 +6809,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGuglielmo_Marconi.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0d/KKK_night_rally_in_Chicago_c1920_cph.3b12355.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/KKK_night_rally_in_Chicago_c1920_cph.3b12355.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 472,
+        "src": "/assets/img/2026-12-24/4462-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 812,
+        "src": "/assets/img/2026-12-24/4462-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 812,
+    "credit": {
+      "artist": "Underwood &amp; Underwood",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKKK_night_rally_in_Chicago_c1920_cph.3b12355.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lawn_Tennis_Court_1874.jpg": {
@@ -12194,6 +12276,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AA_nun%2C_traditionally_identified_as_Suor_Maria_Celeste%2C_daugh_Wellcome_L0031890.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/31/Autograph_Mohr_Stille_Nacht.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/31/Autograph_Mohr_Stille_Nacht.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 471,
+        "src": "/assets/img/2026-12-24/4463-1-640.webp"
+      },
+      {
+        "width": 915,
+        "height": 673,
+        "src": "/assets/img/2026-12-24/4463-1-915.webp"
+      }
+    ],
+    "width": 915,
+    "height": 673,
+    "credit": {
+      "artist": "Text und Autograph Joseph Mohr; Melodie: Franz X. Gruber, digitalisiert von der Stille Nacht Gesellschaft geschrieben 18",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAutograph_Mohr_Stille_Nacht.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/31/Bhuvaneshwari-Devi-1841-1911.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bhuvaneshwari-Devi-1841-1911.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -13346,6 +13451,24 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJamestownShips.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/38/JudgeMagazine16Aug1924.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/JudgeMagazine16Aug1924.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 518,
+        "height": 705,
+        "src": "/assets/img/2026-12-24/4462-2-518.webp"
+      }
+    ],
+    "width": 518,
+    "height": 705,
+    "credit": {
+      "artist": "Judge Magazine",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJudgeMagazine16Aug1924.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/38/Punch_Anti-Irish_propaganda_%281882%29_Irish_Frankenstein.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -15063,6 +15186,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJames_Mitchell_Ashley_-_Brady-Handy.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/43/KI_Line_islands.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/KI_Line_islands.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 500,
+        "height": 500,
+        "src": "/assets/img/2026-12-24/4466-1-500.webp"
+      }
+    ],
+    "width": 500,
+    "height": 500,
+    "credit": {
+      "artist": "Hobe / Holger Behr",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKI_Line_islands.PNG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/43/RIAN_archive_848095_Signing_the_Agreement_to_eliminate_the_USSR_and_establish_the_Commonwealth_of_Independent_States.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -17442,6 +17583,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOrestilla%2C_wife_of_Caligula.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/54/Orthographic_projection_over_Kiritimati.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/Orthographic_projection_over_Kiritimati.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 500,
+        "height": 500,
+        "src": "/assets/img/2026-12-24/4466-2-500.webp"
+      }
+    ],
+    "width": 500,
+    "height": 500,
+    "credit": {
+      "artist": "SDC at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOrthographic_projection_over_Kiritimati.png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/54/Saints_Boyar_Theodore_and_Prince_Michael_of_Chernigov.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -23834,6 +23993,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALaunch_of_Jupiter_C_with_Explorer_1.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7f/Turgot_Attentat_rue_St-Nicaise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Turgot_Attentat_rue_St-Nicaise.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-24/4465-1-640.webp"
+      },
+      {
+        "width": 960,
+        "height": 720,
+        "src": "/assets/img/2026-12-24/4465-1-960.webp"
+      }
+    ],
+    "width": 960,
+    "height": 720,
+    "credit": {
+      "artist": "fr:Louis Bretez",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATurgot_Attentat_rue_St-Nicaise.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/80/%E9%AD%8F%C2%B7%E5%A4%AA%E5%82%85_%E5%8F%B8%E9%A6%AC%E6%87%BF.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/%E9%AD%8F%C2%B7%E5%A4%AA%E5%82%85_%E5%8F%B8%E9%A6%AC%E6%87%BF.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -28248,6 +28430,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHerrera_Decada_VII_Cabrilho_portugues.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a0/Kiritimati-EO.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Kiritimati-EO.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 509,
+        "src": "/assets/img/2026-12-24/4466-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 874,
+        "src": "/assets/img/2026-12-24/4466-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 874,
+    "credit": {
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKiritimati-EO.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/a0/L%C3%A9on_Cogniet_-_La_Garde_nationale_de_Paris.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/L%C3%A9on_Cogniet_-_La_Garde_nationale_de_Paris.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -30244,6 +30449,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASiege_of_Sevastopol_by_George_Baxter.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b0/Franz_Xaver_Gruber_%281787-1863%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Franz_Xaver_Gruber_%281787-1863%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 766,
+        "src": "/assets/img/2026-12-24/4463-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1316,
+        "src": "/assets/img/2026-12-24/4463-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1316,
+    "credit": {
+      "artist": "Sebastian Stief",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFranz_Xaver_Gruber_(1787-1863).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/b0/Giovanni_Medici_-_Pope_Leo_X.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -38979,6 +39207,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHaymarketnewspaper.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stille_nacht.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stille_nacht.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 457,
+        "src": "/assets/img/2026-12-24/4463-0-640.webp"
+      },
+      {
+        "width": 901,
+        "height": 644,
+        "src": "/assets/img/2026-12-24/4463-0-901.webp"
+      }
+    ],
+    "width": 901,
+    "height": 644,
+    "credit": {
+      "artist": "Franz Xaver Gruber (1787–1863)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AStille_nacht.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/ec/Corradino_Statue.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
