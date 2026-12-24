@@ -335,6 +335,7 @@ function person(p) {
   return li;
 }
 function drawPeople() {
+  if (!D.people) return;
   const list = lately(), live = list.filter(here), rest = list.filter((p) => !here(p)), focus = document.activeElement?.dataset?.id, out = [];
   const group = (title, people) => { if (people.length) out.push(el('li', {}, el('h3', { text: title })), ...people.map(person)); };
   group('Live', live); group(live.length ? 'Mai devreme azi' : 'Azi', rest.filter((p) => dayOf(p.last) === today())); group('Ieri', rest.filter((p) => dayOf(p.last) !== today()));
@@ -365,7 +366,7 @@ function drawTags(g) {
   const wanted = new Map();
   if (view === 'live') {
     for (const p of lately().filter(here).slice(0, 6)) if (!wanted.has(p.cc)) wanted.set(p.cc, p);
-    if (spot && !wanted.has(spot.cc)) wanted.set(spot.cc, spot);
+    if (spot && !wanted.has(spot.cc) && (!wanted.size || opened === spot.id + spot.pl)) wanted.set(spot.cc, spot);
   }
   for (const [cc, t] of tags) if (!wanted.has(cc)) { t.node.remove(); tags.delete(cc); }
   const placed = [];
