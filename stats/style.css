@@ -72,8 +72,26 @@ button { background: none; border: 0; padding: 0; cursor: pointer; text-align: i
 .block > .two, .block.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px clamp(40px, 6vw, 104px); }
 .next { margin-top: 72px; }
 
+/* ---------- ce înseamnă: the proof, what it says, what to do ---------- */
+.tells { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(36px, 4.6vw, 80px); margin-top: 36px; }
+.tells[data-n="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: clamp(28px, 3vw, 52px); }
+.tells[data-n="2"] { grid-template-columns: repeat(2, minmax(0, 520px)); } .tells[data-n="1"] { grid-template-columns: minmax(0, 560px); }
+/* The four parts of neighbours share their rows, so titles stay level whatever stands above them. */
+.tells li { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
+.proof { display: flex; gap: 26px; align-items: flex-start; }
+.proof figure { margin: 0; width: 84px; } .proof .few { width: 100%; align-self: flex-end; } .proof .nums { width: auto; align-self: flex-end; }
+.proof svg { display: block; width: 100%; }
+.proof figcaption { font-size: 14px; line-height: 1.25; color: var(--soft); margin-top: 11px; } .proof figcaption b { color: var(--ink); font-weight: 600; margin-right: 5px; }
+.proof .nums > b { font: 500 58px/.9 PlexSerif, Georgia, serif; letter-spacing: -.035em; color: var(--gold); } .proof .nums + .nums > b { color: var(--soft); }
+.tells h3 { font: 500 23px/1.24 PlexSerif, Georgia, serif; letter-spacing: -.012em; margin-top: 22px; text-wrap: balance; }
+.tells p { color: var(--soft); margin-top: 10px; text-wrap: pretty; }
+.tells .do { color: var(--ink); padding-left: 25px; position: relative; margin-top: 14px; }
+.tells .do::before { content: ''; position: absolute; left: 0; top: .74em; width: 14px; height: 1.5px; background: var(--gold); }
+.tells .do::after { content: ''; position: absolute; left: 8px; top: calc(.74em - 2.5px); width: 5px; height: 5px; border: solid var(--gold); border-width: 1.5px 1.5px 0 0; transform: rotate(45deg); }
+
 /* ---------- acum ---------- */
-.live { display: grid; grid-template-columns: minmax(230px, 280px) minmax(0, 1fr) minmax(300px, 372px); gap: 0 28px; height: calc(100dvh - 68px); min-height: 560px; max-height: 1000px; }
+.live { display: grid; grid-template-columns: minmax(230px, 280px) minmax(0, 1fr) minmax(300px, 372px); gap: 0 28px; grid-template-rows: clamp(560px, calc(100dvh - 68px), 1000px) auto; }
+.live > .block { grid-column: 1 / -1; padding-top: 40px; }
 .today { align-self: center; padding-bottom: 20px; }
 .more { margin-top: 34px; display: grid; gap: 13px; }
 .more div { display: grid; grid-template-columns: minmax(64px, max-content) 1fr; gap: 13px; align-items: baseline; }
@@ -148,6 +166,40 @@ button { background: none; border: 0; padding: 0; cursor: pointer; text-align: i
 .bars div { height: 5px; border-radius: 3px; background: rgba(226, 230, 244, .08); display: flex; gap: 2px; overflow: hidden; }
 .bars div i { display: block; height: 100%; border-radius: 3px; background: var(--gold); min-width: 3px; }
 
+.marked div { position: relative; overflow: visible; } .marked s { position: absolute; top: -4px; width: 2px; height: 13px; background: var(--ink); border-radius: 1px; box-shadow: 0 0 0 2px var(--bg); }
+
+/* ---------- bani ---------- */
+.picks { cursor: pointer; }
+.sheet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 40px clamp(40px, 6vw, 104px); align-items: start; }
+.sheet select, .ask select { appearance: none; field-sizing: content; background: none; border: 0; border-bottom: 1.5px solid var(--gold); border-radius: 0; padding: 0 2px 2px; cursor: pointer; font: inherit; letter-spacing: inherit; }
+.sheet option, .ask option { background: var(--raise); color: var(--ink); font: 400 16px Plex, system-ui, sans-serif; letter-spacing: 0; }
+.sheet dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.sheet dt { font-weight: 500; } .sheet dt small { display: block; color: var(--dim); font-size: 14px; font-weight: 400; }
+.sheet dd { font: 500 25px/1 PlexSerif, Georgia, serif; letter-spacing: -.02em; white-space: nowrap; } .sheet dd.minus { color: var(--soft); } .sheet dd.off { color: var(--dim); }
+.sheet .total { border: 0; border-top: 1.5px solid var(--gold); margin-top: -1px; padding-top: 18px; } .sheet .total dt { font-size: 19px; } .sheet .total dd { font-size: 42px; color: var(--ink); }
+
+.split { display: flex; align-items: center; gap: 34px; margin-top: 40px; } .split svg { width: 176px; flex: none; }
+.split li { color: var(--soft); padding: 3px 0; } .split li:first-child { color: var(--ink); font-weight: 500; padding-bottom: 8px; max-width: 24ch; } .split b { color: var(--ink); font-weight: 600; display: inline-block; min-width: 28px; }
+.split i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 11px; }
+
+/* ---------- compară ---------- */
+.ask { padding-top: 26px; font-size: clamp(19px, 1.7vw, 24px); color: var(--soft); line-height: 1.9; } .ask select { color: var(--ink); font-weight: 500; line-height: 1.35; }
+.versus { margin-top: 40px; }
+.versus li { display: grid; grid-template-columns: minmax(170px, 250px) 92px minmax(0, 1fr) minmax(0, 1fr) 92px 150px; align-items: center; gap: 0 18px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.versus .head { display: block; padding: 34px 0 10px; } .versus .head h3 { color: var(--dim); font-weight: 500; font-size: 14px; }
+.versus .sides { border: 0; padding: 0; font-weight: 600; } .versus .one, .versus .two { grid-column: span 2; display: flex; align-items: center; gap: 10px; } .versus .one { justify-content: flex-end; }
+.versus .sides i { width: 10px; height: 10px; border-radius: 50%; } .versus .sides img { width: 26px; height: 26px; }
+.versus .name { font-weight: 500; line-height: 1.3; } .versus .name small { color: var(--dim); font-weight: 400; font-size: 14px; margin-left: 7px; }
+.versus b.a, .versus b.b { font: 500 24px/1 PlexSerif, Georgia, serif; letter-spacing: -.02em; white-space: nowrap; } .versus b.a { text-align: right; }
+.pull { display: flex; justify-content: flex-end; height: 8px; margin-right: -8px; } .pull.right { justify-content: flex-start; margin: 0 0 0 -8px; }
+.pull i { display: block; height: 100%; border-radius: 4px 0 0 4px; } .pull.right i { border-radius: 0 4px 4px 0; }
+.versus .say { color: var(--soft); font-size: 15px; text-align: right; white-space: nowrap; } .versus .say b { font-weight: 600; }
+#months-key { margin: 26px 0 0; }
+.months { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 60px clamp(28px, 3.4vw, 60px); margin-top: 40px; }
+.months h3 { font-size: 17px; } .months .lead { margin-top: 2px; font-size: 14px; color: var(--dim); } .months .chart { margin-top: 12px; }
+.from summary { cursor: pointer; padding: 8px 0; width: max-content; } .from li { padding: 3px 0; } .from b { color: var(--soft); font-weight: 500; margin-right: 8px; }
+.from i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--up); margin-right: 10px; vertical-align: 1px; } .from i.off { background: var(--down); }
+
 .hundreds { margin-top: 34px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 40px clamp(20px, 3vw, 52px); }
 .hundreds.three { grid-template-columns: repeat(3, minmax(0, 190px)); }
 .hundreds svg { display: block; width: 100%; max-width: 150px; }
@@ -186,6 +238,8 @@ th:first-child { text-align: left; padding-left: 0; } thead th { color: var(--di
 @media (max-width: 1180px) {
   .live { grid-template-columns: minmax(200px, 240px) minmax(0, 1fr) 300px; gap: 0 14px; }
   .hundreds { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tells[data-n="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } .tells[data-n="4"] li:nth-child(n+3) { margin-top: 56px; } .months { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .versus li { grid-template-columns: minmax(150px, 200px) 76px minmax(0, 1fr) minmax(0, 1fr) 76px 128px; gap: 0 14px; }
   .trend li { grid-template-columns: minmax(150px, 1fr) minmax(100px, 1fr) 80px 160px; gap: 12px 20px; }
 }
 @media (max-width: 860px) {
@@ -196,17 +250,16 @@ th:first-child { text-align: left; padding-left: 0; } thead th { color: var(--di
   .tabs button[aria-current] { background: none; color: var(--gold); }
   .tabs svg { display: block; }
   .filter { font-size: 16px; padding-top: 14px; } .filter > span { display: none; }
-  .live { display: block; height: auto; max-height: none; min-height: 0; }
   .stage { height: min(100vw, 480px); margin: -92px calc(var(--edge) * -1) 0; }
   .online { bottom: 2px; }
   .today { display: contents; }
-  .live { display: grid; grid-template-columns: 1fr; }
+  .live { display: grid; grid-template-columns: 1fr; grid-template-rows: none; } .live > .block { order: 4; padding-top: 52px; }
   .today > .huge { font-size: 104px; margin-top: 12px; position: relative; z-index: 2; pointer-events: none; }
   .today > .huge-label { font-size: 19px; margin-top: 12px; max-width: 12ch; position: relative; z-index: 2; pointer-events: none; }
   .today > .huge-note { font-size: 14px; max-width: 20ch; position: relative; z-index: 2; pointer-events: none; }
   .more { order: 3; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 26px; margin-top: 18px; }
   .more div { grid-template-columns: 1fr; gap: 6px; padding: 15px 0; border-top: 1px solid var(--line); align-content: start; } .more dt { order: 2; } .more dd { font-size: 37px; }
-  .who { order: 4; padding-top: 26px; } .people { height: auto; mask-image: none; padding: 0; margin: 0; }
+  .who { order: 5; padding-top: 44px; } .people { height: auto; mask-image: none; padding: 0; margin: 0; }
   .hero, .block > .two, .block.two, .stores { grid-template-columns: minmax(0, 1fr); }
   .hero { gap: 34px; }
   .hundreds, .hundreds.three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px 18px; }
@@ -214,6 +267,13 @@ th:first-child { text-align: left; padding-left: 0; } thead th { color: var(--di
   .trend li { grid-template-columns: minmax(0, 1fr) auto; gap: 9px 16px; } .trend .spark { order: 3; } .trend .say { order: 4; text-align: right; max-width: 190px; }
   .lands { grid-template-columns: minmax(0, 1fr); }
   .stories { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+  .tells, .tells[data-n] { grid-template-columns: minmax(0, 1fr); } .tells li + li { margin-top: 52px; } .tells h3 { font-size: 22px; margin-top: 18px; }
+  .sheet { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .months { grid-template-columns: minmax(0, 1fr); gap: 46px; }
+  .versus li { grid-template-columns: 72px minmax(0, 1fr) minmax(0, 1fr) 72px; gap: 7px 10px; padding: 13px 0; }
+  .versus .name { grid-column: 1 / 4; grid-row: 1; } .versus .say { grid-column: 3 / 5; grid-row: 1; justify-self: end; } .versus b.a { text-align: left; } .versus b.b { text-align: right; }
+  .versus b.a, .versus b.b { font-size: 21px; } .pull { margin-right: -5px; } .pull.right { margin-left: -5px; }
+  .versus .sides > span:first-child, .versus .sides > span:last-child { display: none; } .versus .one { justify-content: flex-start; } .versus .two { justify-content: flex-end; }
   .foot { flex-direction: column; align-items: flex-start; padding-top: 64px; }
   .status span { max-width: 44vw; overflow: hidden; text-overflow: ellipsis; }
 }
