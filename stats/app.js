@@ -468,11 +468,11 @@ $('sheet-month').addEventListener('change', (e) => { month = e.target.value; dra
 function drawSources() {
   if (!D.stores || !D.costs) return;
   const until = (f) => rows('stores').filter((r) => r[f] >= 0).map((r) => r.day).pop(), ok = (day) => day >= shift(today(), -4);
-  const daily = (name, f) => { const day = until(f); return [name, day ? (ok(day) ? 'în fiecare zi, acum până pe ' : 'oprit pe ') + long(day) : 'lipsește', day && ok(day)]; };
-  const live = (kind) => rows('costs').some((r) => r.kind === kind && r.how === 'live');
+  const alone = (kind) => rows('costs').some((r) => r.month === 'source' && r.kind === kind && r.how === 'live'), live = (kind) => rows('costs').some((r) => r.kind === kind && r.how === 'live');
+  const daily = (name, f, kind) => { const day = until(f); return [name, !day ? 'lipsește' : (!alone(kind) ? 'copiat de mână până pe ' : ok(day) ? 'vine singur în fiecare zi, acum până pe ' : 'oprit pe ') + long(day), day && alone(kind) && ok(day)]; };
   $('sources-list').replaceChildren(...[
-    ['Aplicația, comenzile și site-ul', 'live', true], daily('Google Play', 'play_installs'), daily('App Store', 'ios_installs'), daily('Reclame, din AdMob', 'ads_android_eur'),
-    ['Costul Railway', live('railway') ? 'live' : 'estimat', live('railway')], ['Costul Groq', live('groq') ? 'live' : 'din consola Groq, până pe 24 decembrie', live('groq')],
+    ['Aplicația, comenzile și site-ul', 'live', true], daily('Google Play', 'play_installs', 'play'), daily('App Store', 'ios_installs', 'apple'), daily('Reclame, din AdMob', 'ads_android_eur', 'ads'),
+    ['Costul Railway', live('railway') ? 'live' : 'fără date noi', live('railway')], ['Costul Groq', live('groq') ? 'live' : 'copiat de mână până pe 24 decembrie', live('groq')],
   ].map(([name, say, good]) => el('li', {}, el('i', { class: good ? '' : 'off' }), el('b', { text: name }), say)));
 }
 
