@@ -4926,6 +4926,24 @@
     "height": 733,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Adoration_of_the_sheperds_-_Matthias_Stomer.jpg/3840px-Adoration_of_the_sheperds_-_Matthias_Stomer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Adoration_of_the_sheperds_-_Matthias_Stomer.jpg/3840px-Adoration_of_the_sheperds_-_Matthias_Stomer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 433,
+        "src": "/assets/img/2026-12-25/4474-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 744,
+        "src": "/assets/img/2026-12-25/4474-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 744,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg/3840px-Thure_de_Thulstrup_-_Battle_of_Antietam.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg/3840px-Thure_de_Thulstrup_-_Battle_of_Antietam.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -11307,6 +11325,29 @@
       "license": "CC BY-SA 3.0 de",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHeinrich_Himmler_1938_SS_Portrait_(3x4_close_cropped).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lspn_comet_halley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lspn_comet_halley.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 444,
+        "src": "/assets/img/2026-12-25/4473-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 764,
+        "src": "/assets/img/2026-12-25/4473-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 764,
+    "credit": {
+      "artist": "NASA/W. Liller",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALspn_comet_halley.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/2a/Reforma_Gregoriana_del_Calendario_Juliano.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -26013,6 +26054,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMeeting_of_Henry_VIII_and_Maximilian.png"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8f/NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/NativityChristmasLights2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 457,
+        "src": "/assets/img/2026-12-25/4474-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 786,
+        "src": "/assets/img/2026-12-25/4474-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 786,
+    "credit": {
+      "artist": "File:NativityChristmasLights.jpg: derivative work: Crumpled Fire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANativityChristmasLights2.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/8f/Vicente_salvador_gomez-san_alberto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Vicente_salvador_gomez-san_alberto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -27742,6 +27806,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACH-53_landing_at_Defense_Attach%C3%A9_Office_compound%2C_Operation_Frequent_Wind.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9c/Couronnement_de_Pharamond_Child%C3%A9ric_et_la_reine_Basine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Couronnement_de_Pharamond_Child%C3%A9ric_et_la_reine_Basine.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 450,
+        "src": "/assets/img/2026-12-25/4475-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 773,
+        "src": "/assets/img/2026-12-25/4475-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 773,
+    "credit": {
+      "artist": "Virgil Master",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACouronnement_de_Pharamond_Child%C3%A9ric_et_la_reine_Basine.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ferdinand_Magellan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ferdinand_Magellan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -28231,6 +28318,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AChinese_generals_1910.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hortus_Deliciarum%2C_Die_Geburt_Christi.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hortus_Deliciarum%2C_Die_Geburt_Christi.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 383,
+        "src": "/assets/img/2026-12-25/4474-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 659,
+        "src": "/assets/img/2026-12-25/4474-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 659,
+    "credit": {
+      "artist": "Herrad of Landsberg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHortus_Deliciarum%2C_Die_Geburt_Christi.JPG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/9e/Predappio_house.JPG": {
@@ -29001,6 +29111,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A19190117_Prohibition_-_Eighteenth_Amendment_-_The_New_York_Times.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/a/a5/Francia_714.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Francia_714.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 634,
+        "src": "/assets/img/2026-12-25/4471-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1089,
+        "src": "/assets/img/2026-12-25/4471-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1089,
+    "credit": {
+      "artist": "Kairom13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFrancia_714.png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/a/a5/Guardian_of_Scotland_Great_Seal_after_the_death_of_King_Alexander_III.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -34327,6 +34460,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A1966-08_1966%E5%B9%B4%E6%A8%AA%E6%89%AB%E4%B8%80%E5%88%87%E7%89%9B%E9%AC%BC%E8%9B%87%E7%A5%9E.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/ca/Charlemagne_c_800.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Charlemagne_c_800.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 375,
+        "height": 485,
+        "src": "/assets/img/2026-12-25/4471-2-457.webp"
+      },
+      {
+        "width": 457,
+        "height": 591,
+        "src": "/assets/img/2026-12-25/4471-2-457.webp"
+      }
+    ],
+    "width": 457,
+    "height": 591,
+    "credit": {
+      "artist": "Unknown 9th century artist",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACharlemagne_c_800.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/ca/Istanbul%2C_Topkapi_Palace_Museum_MS_Hazine_1517_fol._149r_Suleiman_Siege_of_Rhodes_%281522%29_cropped.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Istanbul%2C_Topkapi_Palace_Museum_MS_Hazine_1517_fol._149r_Suleiman_Siege_of_Rhodes_%281522%29_cropped.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -36771,6 +36927,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABasilios_II.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/dc/Francis_williams.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Francis_williams.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 836,
+        "src": "/assets/img/2026-12-25/4473-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1438,
+        "src": "/assets/img/2026-12-25/4473-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1438,
+    "credit": {
+      "artist": "possibly William Williams (1727-1791)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFrancis_williams.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/dc/Malcolm3Canmore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -41583,6 +41762,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A1991_Bangladesh_cyclone_track.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/fb/Charlemagne_denier_Mayence_812_814.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Charlemagne_denier_Mayence_812_814.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 640,
+        "src": "/assets/img/2026-12-25/4471-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1100,
+        "src": "/assets/img/2026-12-25/4471-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1100,
+    "credit": {
+      "artist": "Charlemagne. Autorité émettrice de monnaie indéterminé. Atelier monétaire. Émetteur",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACharlemagne_denier_Mayence_812_814.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/fb/Maharaja_Hemu_Bhargava_-_Victor_of_Twenty_Two_Pitched_Battles%2C_1910s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {

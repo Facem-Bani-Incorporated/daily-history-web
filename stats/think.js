@@ -53,7 +53,7 @@ const STOP = {
   paywall: ['Se opresc la abonament', 's-au oprit la abonament', 'se opresc la abonament', 'Nu arătați abonamentul înainte de prima poveste.'],
   wheel: ['Se opresc la roata zilei', 's-au oprit la roată', 'se opresc la roata zilei', 'Arătați roata abia după prima poveste.'],
   game: ['Se opresc în Lumi paralele', 's-au oprit în Lumi paralele', 'se opresc în Lumi paralele', 'Trimiteți-i din joc spre povestea lui.'],
-  account: ['Se opresc la crearea contului', 's-au oprit la cont', 'se opresc la crearea contului', 'Lăsați-i să citească înainte să le cereți cont.'],
+  account: ['Se opresc la ecranul de cont', 's-au oprit la ecranul de cont', 'se opresc la ecranul de cont', 'Versiunile vechi cer cont înainte de prima poveste. De la 1.5 nu mai cer, deci numărul trebuie să scadă.'],
   looked: ['Se uită prin aplicație și pleacă', 's-au uitat și au plecat', 'se uită prin aplicație și pleacă', 'Puneți o poveste gata deschisă pe fiecare ecran.'],
 };
 /** Newcomers of the last 28 days who opened no story, by the last thing they did. */
