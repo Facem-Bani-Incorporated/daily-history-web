@@ -261,13 +261,13 @@ function drawStores() {
   if (!all.length) return;
   const until = (f) => all.filter((r) => r[f] >= 0).map((r) => r.day).pop(), play = until('play_installs'), ios = until('ios_installs'), n = days;
   const add = (f, end, back) => sum(all.filter((r) => (!n || (r.day >= shift(end, 1 - n - back * n) && r.day <= shift(end, -back * n))) && r[f] >= 0).map((r) => r[f]));
-  const old = shift(today(), -4) > play || shift(today(), -4) > ios;
-  $('stores-note').textContent = `Cifrele oficiale: Google Play până pe ${long(play)}, App Store până pe ${long(ios)}. ` + (old ? 'S-au oprit aici pentru că magazinele nu sunt legate încă de pagină.' : 'Google și Apple le publică cu una-două zile întârziere.');
+  const old = shift(today(), -8) > play || shift(today(), -4) > ios, seen = until('play_seen');
+  $('stores-note').textContent = `Cifrele oficiale: Google Play până pe ${long(play)}, App Store până pe ${long(ios)}. ` + (old ? 'Întârzie mai mult decât de obicei.' : 'Google le publică după vreo cinci zile, Apple după una-două.');
   const line = (f, end, first, name, extra) => el('div', {}, el('dd', { text: n0(add(f, end, 0)) }), el('dt', {}, name, el('small', { text: [n && shift(end, 1 - 2 * n) >= first && 'înainte ' + n0(add(f, end, 1)), extra].filter(Boolean).join(', ') })));
   const rate = (a, b, end) => { const seen = add(b, end, 0); return seen ? n0((1000 * add(a, end, 0)) / seen) + ' la 1.000 de afișări' : ''; };
   const card = (name, color, ...lines) => el('div', { class: 'store' }, el('h3', {}, dot(color), name), el('dl', {}, ...lines));
   $('stores').replaceChildren(...[
-    platform !== 'ios' && card('Google Play', COLOR.android, line('play_seen', play, '2026-06-22', 'afișări în magazin'), line('play_installs', play, '2026-06-22', 'instalări', rate('play_installs', 'play_seen', play)), line('play_lost', play, '2026-06-22', 'dezinstalări')),
+    platform !== 'ios' && card('Google Play', COLOR.android, line('play_seen', seen, '2026-06-22', 'afișări în magazin', seen < play && 'până pe ' + long(seen)), line('play_installs', play, '2026-06-22', 'instalări', rate('play_installs', 'play_seen', seen)), line('play_lost', play, '2026-06-22', 'dezinstalări')),
     platform !== 'android' && card('App Store', COLOR.ios, line('ios_seen', ios, '2026-06-26', 'afișări în magazin'), line('ios_views', ios, '2026-06-26', 'au deschis pagina aplicației'), line('ios_installs', ios, '2026-06-26', 'instalări', rate('ios_installs', 'ios_seen', ios))),
   ].filter(Boolean));
   $('keep').hidden = platform === 'ios';
@@ -374,7 +374,7 @@ function drawMoney() {
     $('hundred').replaceChildren(hundred(parts.map((p) => p[1]), parts.map((p) => p[2])), el('ul', {}, el('li', { text: `Din 100 de dolari intrați în ${monthName(chosen)}:` }), ...parts.map(([name, v, color]) => el('li', {}, dot(color), el('b', { text: v }), name))));
   }
   const measured = (kind) => list.find((m) => rows('costs').some((r) => r.kind === kind && r.month === m));
-  $('sheet-note').textContent = whole && measured('groq') && measured('railway') ? `Groq e măsurat din ${monthName(measured('groq'))}, Railway din ${monthName(measured('railway'))}.` : '';
+  $('sheet-note').textContent = whole && measured('groq') && measured('railway') ? measured('groq') === measured('railway') ? `Groq și Railway sunt măsurate din ${monthName(measured('groq'))}.` : `Groq e măsurat din ${monthName(measured('groq'))}, Railway din ${monthName(measured('railway'))}.` : '';
 
   const clips = shownPlatforms().map((p) => ({ name: PLATFORM[p], color: COLOR[p], values: list.map((m) => ads(q, p, m)) }));
   $('ads-title').textContent = eur(sum(clips.map((s) => s.values[s.values.length - 1]))) + ' din reclame în ' + monthName(now);
@@ -467,11 +467,11 @@ $('sheet-month').addEventListener('change', (e) => { month = e.target.value; dra
 /* ---------- where the numbers come from ---------- */
 function drawSources() {
   if (!D.stores || !D.costs) return;
-  const until = (f) => rows('stores').filter((r) => r[f] >= 0).map((r) => r.day).pop(), ok = (day) => day >= shift(today(), -4);
+  const until = (f) => rows('stores').filter((r) => r[f] >= 0).map((r) => r.day).pop(), ok = (day, late) => day >= shift(today(), -late);
   const alone = (kind) => rows('costs').some((r) => r.month === 'source' && r.kind === kind && r.how === 'live'), live = (kind) => rows('costs').some((r) => r.kind === kind && r.how === 'live');
-  const daily = (name, f, kind) => { const day = until(f); return [name, !day ? 'lipsește' : (!alone(kind) ? 'copiat de mână până pe ' : ok(day) ? 'vine singur în fiecare zi, acum până pe ' : 'oprit pe ') + long(day), day && alone(kind) && ok(day)]; };
+  const daily = (name, f, kind, late = 4) => { const day = until(f); return [name, !day ? 'lipsește' : (!alone(kind) ? 'copiat de mână până pe ' : ok(day, late) ? 'vine singur în fiecare zi, acum până pe ' : 'oprit pe ') + long(day), day && alone(kind) && ok(day, late)]; };
   $('sources-list').replaceChildren(...[
-    ['Aplicația, comenzile și site-ul', 'live', true], daily('Google Play', 'play_installs', 'play'), daily('App Store', 'ios_installs', 'apple'), daily('Reclame, din AdMob', 'ads_android_eur', 'ads'),
+    ['Aplicația, comenzile și site-ul', 'live', true], daily('Google Play', 'play_installs', 'play', 8), daily('App Store', 'ios_installs', 'apple'), daily('Reclame, din AdMob', 'ads_android_eur', 'ads'),
     ['Costul Railway', live('railway') ? 'live' : 'fără date noi', live('railway')], ['Costul Groq', live('groq') ? 'live' : 'copiat de mână până pe 24 decembrie', live('groq')],
   ].map(([name, say, good]) => el('li', {}, el('i', { class: good ? '' : 'off' }), el('b', { text: name }), say)));
 }
