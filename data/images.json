@@ -3594,6 +3594,24 @@
     "height": 741,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/William_Seward%2C_Secretary_of_State%2C_c1860-1865.jpg/3840px-William_Seward%2C_Secretary_of_State%2C_c1860-1865.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/William_Seward%2C_Secretary_of_State%2C_c1860-1865.jpg/3840px-William_Seward%2C_Secretary_of_State%2C_c1860-1865.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 738,
+        "src": "/assets/img/2026-12-26/4481-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1268,
+        "src": "/assets/img/2026-12-26/4481-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1268,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Winston_Churchill_1874_-_1965_ZZZ5426F.jpg/3840px-Winston_Churchill_1874_-_1965_ZZZ5426F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Winston_Churchill_1874_-_1965_ZZZ5426F.jpg/3840px-Winston_Churchill_1874_-_1965_ZZZ5426F.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -3682,6 +3700,24 @@
     ],
     "width": 1100,
     "height": 825,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Battle-trenton-sketch-rochambeau.jpg/3840px-Battle-trenton-sketch-rochambeau.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Battle-trenton-sketch-rochambeau.jpg/3840px-Battle-trenton-sketch-rochambeau.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 415,
+        "src": "/assets/img/2026-12-26/4480-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 713,
+        "src": "/assets/img/2026-12-26/4480-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 713,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Firing_upon_the_Russian_Men-of-War_in_Amur_River.jpg/3840px-Firing_upon_the_Russian_Men-of-War_in_Amur_River.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -6742,6 +6778,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATheodore_Roosevelt_1907_Portrait_(3x4_close_cropped).jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0c/Trent_and_San_Jacinto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Trent_and_San_Jacinto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 960,
+        "src": "/assets/img/2026-12-26/4481-0-640.webp"
+      },
+      {
+        "width": 902,
+        "height": 1353,
+        "src": "/assets/img/2026-12-26/4481-0-1100.webp"
+      }
+    ],
+    "width": 902,
+    "height": 1353,
+    "credit": {
+      "artist": "Edward Sylvester Ellis",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATrent_and_San_Jacinto.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/0/0c/Wpdms_battleoflakeerie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Wpdms_battleoflakeerie.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -8525,6 +8584,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEnsisheim.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/18/GaleazzoMariaSforza.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/18/GaleazzoMariaSforza.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 413,
+        "src": "/assets/img/2026-12-26/4483-1-640.webp"
+      },
+      {
+        "width": 1032,
+        "height": 666,
+        "src": "/assets/img/2026-12-26/4483-1-1032.webp"
+      }
+    ],
+    "width": 1032,
+    "height": 666,
+    "credit": {
+      "artist": "User:G.dallorto",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGaleazzoMariaSforza.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/18/Henry_ford_1919.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/1/18/Henry_ford_1919.jpg",
     "sources": [
@@ -9518,6 +9600,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJapanese_ambassadors_in_London.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1d/Pillage_d_une_%C3%A9glise_pendant_la_R%C3%A9volution_de_1793--Juglar_IMG_2414.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Pillage_d_une_%C3%A9glise_pendant_la_R%C3%A9volution_de_1793--Juglar_IMG_2414.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 856,
+        "src": "/assets/img/2026-12-26/4482-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1471,
+        "src": "/assets/img/2026-12-26/4482-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1471,
+    "credit": {
+      "artist": "Victor-Henri Juglar (1826-1855)",
+      "license": "CC BY-SA 2.0 fr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APillage_d_une_%C3%A9glise_pendant_la_R%C3%A9volution_de_1793--Juglar_IMG_2414.JPG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/1d/Pilule_contraceptive.jpg": {
@@ -17145,6 +17250,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWar_of_the_first_coalition.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/5/51/Je_jure_de_maintenir_la_constitution.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/Je_jure_de_maintenir_la_constitution.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 458,
+        "src": "/assets/img/2026-12-26/4482-0-640.webp"
+      },
+      {
+        "width": 720,
+        "height": 515,
+        "src": "/assets/img/2026-12-26/4482-0-720.webp"
+      }
+    ],
+    "width": 720,
+    "height": 515,
+    "credit": {
+      "artist": null,
+      "license": "CC BY-SA 2.1 es",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/es/deed.en",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJe_jure_de_maintenir_la_constitution.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/5/51/King_Charles_II_by_John_Michael_Wright_or_studio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/King_Charles_II_by_John_Michael_Wright_or_studio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -20741,6 +20869,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADisa_cornuta00.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 831,
+        "src": "/assets/img/2026-12-26/4484-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1428,
+        "src": "/assets/img/2026-12-26/4484-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1428,
+    "credit": {
+      "artist": "Elias Gottlob Haussmann",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJohann_Sebastian_Bach.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/6a/M51Sketch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -24727,6 +24878,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AValluvar_Kottam_Edit1.JPG"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/86/Arnstadt_Bachkirche_Wender-Orgel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/Arnstadt_Bachkirche_Wender-Orgel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 609,
+        "src": "/assets/img/2026-12-26/4484-2-640.webp"
+      },
+      {
+        "width": 774,
+        "height": 736,
+        "src": "/assets/img/2026-12-26/4484-2-774.webp"
+      }
+    ],
+    "width": 774,
+    "height": 736,
+    "credit": {
+      "artist": "Mtag",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AArnstadt_Bachkirche_Wender-Orgel.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/86/Boris_Yeltsin_%283x4_cropped%29.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/Boris_Yeltsin_%283x4_cropped%29.jpg",
     "sources": [
@@ -26602,6 +26776,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANaturales_4.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/92/Piero_Pollaiuolo_Portrait_of_Galeazzo_Maria_Sforza.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/Piero_Pollaiuolo_Portrait_of_Galeazzo_Maria_Sforza.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 979,
+        "src": "/assets/img/2026-12-26/4483-0-640.webp"
+      },
+      {
+        "width": 951,
+        "height": 1454,
+        "src": "/assets/img/2026-12-26/4483-0-951.webp"
+      }
+    ],
+    "width": 951,
+    "height": 1454,
+    "credit": {
+      "artist": "Piero del Pollaiuolo",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APiero_Pollaiuolo_Portrait_of_Galeazzo_Maria_Sforza.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/93/East_Numidia.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -31508,6 +31705,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AIstanbul_Archaeology_Museum_Bust_of_Diocletian%2C_from_Nikomedia%2C_Izmit%2C_end_3rd_century_AD_1536.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b5/Palmerston.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Palmerston.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 190,
+        "height": 286,
+        "src": "/assets/img/2026-12-26/4481-2-190.webp"
+      }
+    ],
+    "width": 190,
+    "height": 286,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APalmerston.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/b5/The_Palace_of_Art_and_Industry%2C_exhibition_of_1862%3B_the_inte_Wellcome_V0013592.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/b/b5/The_Palace_of_Art_and_Industry%2C_exhibition_of_1862%3B_the_inte_Wellcome_V0013592.jpg",
     "sources": [
@@ -32304,6 +32519,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEmperor_Jomei.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/b/bb/FrenchChurchOathConcordat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/bb/FrenchChurchOathConcordat.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 505,
+        "src": "/assets/img/2026-12-26/4482-1-640.webp"
+      },
+      {
+        "width": 1076,
+        "height": 849,
+        "src": "/assets/img/2026-12-26/4482-1-1076.webp"
+      }
+    ],
+    "width": 1076,
+    "height": 849,
+    "credit": {
+      "artist": "Renaud",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFrenchChurchOathConcordat.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/b/bb/Harvey%2C_Prince_of_Wales_and_Duke_of_York_Wellcome_M0016114_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -35179,6 +35417,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APeople_looking_miracle_sun.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/cf/Battle-of-Trenton.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Battle-of-Trenton.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-26/4480-1-640.webp"
+      },
+      {
+        "width": 986,
+        "height": 740,
+        "src": "/assets/img/2026-12-26/4480-1-986.webp"
+      }
+    ],
+    "width": 986,
+    "height": 740,
+    "credit": {
+      "artist": "Center of Military History",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABattle-of-Trenton.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bundesarchiv_Bild_183-F0417-0001-011%2C_Berlin%2C_VII._SED-Parteitag%2C_Er%C3%B6ffnung.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Bundesarchiv_Bild_183-F0417-0001-011%2C_Berlin%2C_VII._SED-Parteitag%2C_Er%C3%B6ffnung.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -37714,6 +37975,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHittin.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e0/Johann_Ambrosius_Bach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Johann_Ambrosius_Bach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 300,
+        "height": 426,
+        "src": "/assets/img/2026-12-26/4484-1-300.webp"
+      }
+    ],
+    "width": 300,
+    "height": 426,
+    "credit": {
+      "artist": "Attributed to Johann David Herlicius",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJohann_Ambrosius_Bach.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/e/e0/MorelandHillsGarfieldCabin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/MorelandHillsGarfieldCabin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -38613,6 +38892,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFaraday_Michael_grave.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e6/Frontespizio_Lamento_del_duca_Galeazzo_Maria_-Sforza%2C_1444-1473-%2C_1476.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Frontespizio_Lamento_del_duca_Galeazzo_Maria_-Sforza%2C_1444-1473-%2C_1476.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 673,
+        "src": "/assets/img/2026-12-26/4483-2-640.webp"
+      },
+      {
+        "width": 1015,
+        "height": 1067,
+        "src": "/assets/img/2026-12-26/4483-2-1015.webp"
+      }
+    ],
+    "width": 1015,
+    "height": 1067,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFrontespizio_Lamento_del_duca_Galeazzo_Maria_-Sforza%2C_1444-1473-%2C_1476.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e6/Leonid_Brezhnev%2C_Staatshoofden%2C_portretten%2C_Bestanddeelnr_925-6564_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
