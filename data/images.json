@@ -3954,6 +3954,24 @@
     "height": 825,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hagia_Szophia_-_Isztambul%2C_2014.10.23_%2814%29.JPG/3840px-Hagia_Szophia_-_Isztambul%2C_2014.10.23_%2814%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hagia_Szophia_-_Isztambul%2C_2014.10.23_%2814%29.JPG/3840px-Hagia_Szophia_-_Isztambul%2C_2014.10.23_%2814%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-27/4492-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2026-12-27/4492-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg/3840px-Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg/3840px-Persia_with_part_of_the_Ottoman_Empire%2C_1872.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4980,6 +4998,24 @@
     "height": 744,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/American_Progress_%28John_Gast_painting%29.jpg/3840px-American_Progress_%28John_Gast_painting%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/American_Progress_%28John_Gast_painting%29.jpg/3840px-American_Progress_%28John_Gast_painting%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 476,
+        "src": "/assets/img/2026-12-27/4490-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 819,
+        "src": "/assets/img/2026-12-27/4490-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 819,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg/3840px-Thure_de_Thulstrup_-_Battle_of_Antietam.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Thure_de_Thulstrup_-_Battle_of_Antietam.jpg/3840px-Thure_de_Thulstrup_-_Battle_of_Antietam.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -5533,6 +5569,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASir_Charles_Hanbury_Williams_by_John_Giles_Eccardt.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/03/The-Blue-Angel-Dietrich.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/03/The-Blue-Angel-Dietrich.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 600,
+        "height": 767,
+        "src": "/assets/img/2026-12-27/4491-1-600.webp"
+      }
+    ],
+    "width": 600,
+    "height": 767,
+    "credit": {
+      "artist": "Paramount Pictures",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe-Blue-Angel-Dietrich.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/04/Castello_d%27Albertis-DSCF5494.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -9717,6 +9771,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACastillo_javier.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marlene_Dietrich_in_Shanghai_Express_%281932%29_by_Don_English.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marlene_Dietrich_in_Shanghai_Express_%281932%29_by_Don_English.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 800,
+        "src": "/assets/img/2026-12-27/4491-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1375,
+        "src": "/assets/img/2026-12-27/4491-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1375,
+    "credit": {
+      "artist": "Don English (1901-1964); Paramount Pictures",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMarlene_Dietrich_in_Shanghai_Express_(1932)_by_Don_English.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/1/1e/Wounded_Swedish_ONUC_soldier.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Wounded_Swedish_ONUC_soldier.jpg",
     "sources": [
@@ -11865,6 +11942,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJoseph_Stalin%2C_circa_1942_(close_cropped).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/2/2d/Marlene_Dietrich_in_No_Highway_%281951%29_%28Cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Marlene_Dietrich_in_No_Highway_%281951%29_%28Cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 600,
+        "height": 750,
+        "src": "/assets/img/2026-12-27/4491-0-600.webp"
+      }
+    ],
+    "width": 600,
+    "height": 750,
+    "credit": {
+      "artist": "Marlene_Dietrich_in_No_Highway_(1951).jpg: Twentieth Century Fox derivative work: TonyPolar (talk)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMarlene_Dietrich_in_No_Highway_(1951)_(Cropped).png"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/2/2d/Michel_Sittow_004.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -16360,6 +16455,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEmperor_Taizu_play_Cuju.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hagia_Sophia_%28228968325%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hagia_Sophia_%28228968325%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 387,
+        "src": "/assets/img/2026-12-27/4492-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 665,
+        "src": "/assets/img/2026-12-27/4492-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 665,
+    "credit": {
+      "artist": "Adli Wahid",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHagia_Sophia_(228968325).jpeg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4a/ISS-02_Soyuz_TM-32_Taxi_crewmembers.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/ISS-02_Soyuz_TM-32_Taxi_crewmembers.jpg",
     "sources": [
@@ -17184,6 +17302,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/50/John_Quincy_Adams.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/John_Quincy_Adams.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 853,
+        "src": "/assets/img/2026-12-27/4490-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1467,
+        "src": "/assets/img/2026-12-27/4490-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1467,
+    "credit": {
+      "artist": "Charles Robert Leslie",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJohn_Quincy_Adams.jpeg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/5/50/Ruth_Handler_1961_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -23019,6 +23160,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALouis-Auguste_de_France%2C_duc_de_Berry.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/7/78/Constantinople_imperial_district.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/78/Constantinople_imperial_district.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 725,
+        "src": "/assets/img/2026-12-27/4492-1-640.webp"
+      },
+      {
+        "width": 717,
+        "height": 812,
+        "src": "/assets/img/2026-12-27/4492-1-717.webp"
+      }
+    ],
+    "width": 717,
+    "height": 812,
+    "credit": {
+      "artist": "Cplakidas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AConstantinople_imperial_district.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/78/Elizabeth_I_George_Gower.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/7/78/Elizabeth_I_George_Gower.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -25264,6 +25428,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGold_dinar_of_al-Mansur%2C_al-Mansuriya%2C_AH_338.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Morning_Song_of_India.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/88/The_Morning_Song_of_India.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 525,
+        "height": 871,
+        "src": "/assets/img/2026-12-27/4493-2-640.webp"
+      },
+      {
+        "width": 848,
+        "height": 1407,
+        "src": "/assets/img/2026-12-27/4493-2-848.webp"
+      }
+    ],
+    "width": 848,
+    "height": 1407,
+    "credit": {
+      "artist": "Rabindranath Tagore",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Morning_Song_of_India.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/89/Amir_Abdur_Rahman_Khan_of_Afghanistan-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/89/Amir_Abdur_Rahman_Khan_of_Afghanistan-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -26561,6 +26748,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANewspaper_fatima_353.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/91/Rabindranath_Tagore_in_1909.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Rabindranath_Tagore_in_1909.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 896,
+        "src": "/assets/img/2026-12-27/4493-1-640.webp"
+      },
+      {
+        "width": 1071,
+        "height": 1500,
+        "src": "/assets/img/2026-12-27/4493-1-1071.webp"
+      }
+    ],
+    "width": 1071,
+    "height": 1500,
+    "credit": {
+      "artist": "Generalstabens litografiska anstalt",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARabindranath_Tagore_in_1909.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/91/William_III%2C_when_Prince_of_Orange_-_Wissing_1685.jpg": {
@@ -33790,6 +34000,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGreen_Laser.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_O%27Sullivan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_O%27Sullivan.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 523,
+        "height": 622,
+        "src": "/assets/img/2026-12-27/4490-1-523.webp"
+      }
+    ],
+    "width": 523,
+    "height": 622,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJohn_O'Sullivan.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c3/JohnEvelyn1687.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/JohnEvelyn1687.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -39688,6 +39916,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHaymarketnewspaper.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/eb/Jana_Gana_Mana_sheet_music.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Jana_Gana_Mana_sheet_music.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 906,
+        "src": "/assets/img/2026-12-27/4493-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1557,
+        "src": "/assets/img/2026-12-27/4493-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1557,
+    "credit": {
+      "artist": "Rabindranath Tagore",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJana_Gana_Mana_sheet_music.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stille_nacht.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
