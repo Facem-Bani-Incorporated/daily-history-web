@@ -4476,6 +4476,24 @@
     "height": 771,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lumi%C3%A8re_brothers.jpg/3840px-Lumi%C3%A8re_brothers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lumi%C3%A8re_brothers.jpg/3840px-Lumi%C3%A8re_brothers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 837,
+        "src": "/assets/img/2026-12-28/4501-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1439,
+        "src": "/assets/img/2026-12-28/4501-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1439,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gregmalolosjf.JPG/1920px-Gregmalolosjf.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gregmalolosjf.JPG/1920px-Gregmalolosjf.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4870,6 +4888,24 @@
     ],
     "width": 1100,
     "height": 834,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg/3840px-Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg/3840px-Wilhelm_Conrad_R%C3%B6ntgen_%281888-1900%29%2C_88374_p.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 823,
+        "src": "/assets/img/2026-12-28/4498-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1416,
+        "src": "/assets/img/2026-12-28/4498-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1416,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/ATLAS_OR_KENTUCKY-TENNESSEE.jpg/3840px-ATLAS_OR_KENTUCKY-TENNESSEE.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -16524,6 +16560,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APanama_Embera0605.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4a/WCBonnerjee.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/WCBonnerjee.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 1017,
+        "src": "/assets/img/2026-12-28/4499-1-640.webp"
+      },
+      {
+        "width": 678,
+        "height": 1077,
+        "src": "/assets/img/2026-12-28/4499-1-678.webp"
+      }
+    ],
+    "width": 678,
+    "height": 1077,
+    "credit": {
+      "artist": "Unknown photographer",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AWCBonnerjee.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ang_Espedisyong_Balmis_NHI_historical_marker.webp?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ang_Espedisyong_Balmis_NHI_historical_marker.webp?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -19694,6 +19753,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGeorge_Eastman_7.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/60/House-of_birth_of_Wilhelm_Conrad_Roentgen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/House-of_birth_of_Wilhelm_Conrad_Roentgen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 568,
+        "src": "/assets/img/2026-12-28/4498-1-640.webp"
+      },
+      {
+        "width": 667,
+        "height": 592,
+        "src": "/assets/img/2026-12-28/4498-1-667.webp"
+      }
+    ],
+    "width": 667,
+    "height": 592,
+    "credit": {
+      "artist": "Markus Schweiss",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHouse-of_birth_of_Wilhelm_Conrad_Roentgen.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/60/Wilde_Family_home_on_Merrion_Square.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/Wilde_Family_home_on_Merrion_Square.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -21649,6 +21731,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANihon_Kenpo03.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sri_Aurobindo_presiding_over_a_meeting_of_the_Nationalists_after_the_Surat_Congress%2C_with_Tilak_speaking%2C_1907.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sri_Aurobindo_presiding_over_a_meeting_of_the_Nationalists_after_the_Surat_Congress%2C_with_Tilak_speaking%2C_1907.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 400,
+        "height": 300,
+        "src": "/assets/img/2026-12-28/4499-2-400.webp"
+      }
+    ],
+    "width": 400,
+    "height": 300,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASri_Aurobindo_presiding_over_a_meeting_of_the_Nationalists_after_the_Surat_Congress%2C_with_Tilak_speaking%2C_1907.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/6e/USS_Nautilus_SSN571.JPG": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/USS_Nautilus_SSN571.JPG",
     "sources": [
@@ -22539,6 +22639,29 @@
       "license": "CC BY 2.5",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACasa_di_dante_01.JPG"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/74/Cin%C3%A9matographe_Lumi%C3%A8re_%281896%29_poster%2C_by_Henri_Brispot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/Cin%C3%A9matographe_Lumi%C3%A8re_%281896%29_poster%2C_by_Henri_Brispot.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 884,
+        "src": "/assets/img/2026-12-28/4501-1-640.webp"
+      },
+      {
+        "width": 1024,
+        "height": 1415,
+        "src": "/assets/img/2026-12-28/4501-1-1024.webp"
+      }
+    ],
+    "width": 1024,
+    "height": 1415,
+    "credit": {
+      "artist": "Henri Brispot",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACin%C3%A9matographe_Lumi%C3%A8re_(1896)_poster%2C_by_Henri_Brispot.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/7/74/Dinar_of_Malik_Shah_I%2C_AH_465-485.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -28060,6 +28183,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGeorge_McCord_-_New_York_Harbor.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9b/Original_Tay_Bridge_from_south_before_collapse_%28user_restored_version%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Original_Tay_Bridge_from_south_before_collapse_%28user_restored_version%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 407,
+        "src": "/assets/img/2026-12-28/4502-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 699,
+        "src": "/assets/img/2026-12-28/4502-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 699,
+    "credit": {
+      "artist": "Creator:Great Britain. Board of Trade",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOriginal_Tay_Bridge_from_south_before_collapse_(user_restored_version).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pakistan_Mountain_Ranges_BMNG.jpg": {
@@ -34041,6 +34187,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJohnEvelyn1687.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c3/Original_Tay_Bridge_before_the_1879_collapse.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Original_Tay_Bridge_before_the_1879_collapse.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 303,
+        "src": "/assets/img/2026-12-28/4502-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 522,
+        "src": "/assets/img/2026-12-28/4502-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 522,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOriginal_Tay_Bridge_before_the_1879_collapse.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c3/OttomanEmpire1566.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/OttomanEmpire1566.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -37955,6 +38124,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHaymarket_Flier.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/df/LumiereAlgerijnen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/LumiereAlgerijnen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 428,
+        "src": "/assets/img/2026-12-28/4501-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 735,
+        "src": "/assets/img/2026-12-28/4501-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 735,
+    "credit": {
+      "artist": "Jean-Baptiste Tournassoud",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALumiereAlgerijnen.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/df/M%C3%BCnster%2C_Historisches_Rathaus_--_2014_--_6855.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/M%C3%BCnster%2C_Historisches_Rathaus_--_2014_--_6855.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -38265,6 +38457,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AOpening_day_of_the_Nixon_impeachment_inquiry.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e0/Roentgen_family-grave-Giessen-Alter_Friedhof-2011-07.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Roentgen_family-grave-Giessen-Alter_Friedhof-2011-07.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-28/4498-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2026-12-28/4498-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": {
+      "artist": "Sipalius",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARoentgen_family-grave-Giessen-Alter_Friedhof-2011-07.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e0/Tycho_Light_Curve.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -42294,6 +42509,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFan_Zhongyan_scth.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/f/fa/First_meeting_session_of_the_Indian_National_Congress_in_Bombay%2C_1885.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/First_meeting_session_of_the_Indian_National_Congress_in_Bombay%2C_1885.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 420,
+        "src": "/assets/img/2026-12-28/4499-0-640.webp"
+      },
+      {
+        "width": 1060,
+        "height": 696,
+        "src": "/assets/img/2026-12-28/4499-0-1060.webp"
+      }
+    ],
+    "width": 1060,
+    "height": 696,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFirst_meeting_session_of_the_Indian_National_Congress_in_Bombay%2C_1885.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/f/fb/1991_Bangladesh_cyclone_track.png": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/f/fb/1991_Bangladesh_cyclone_track.png",
     "sources": [
@@ -42791,6 +43029,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABiruni-russian.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/f/ff/Catastrophe_du_pont_sur_le_Tay_-_1879_-_Illustration.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Catastrophe_du_pont_sur_le_Tay_-_1879_-_Illustration.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 443,
+        "src": "/assets/img/2026-12-28/4502-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 762,
+        "src": "/assets/img/2026-12-28/4502-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 762,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACatastrophe_du_pont_sur_le_Tay_-_1879_-_Illustration.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/f/ff/Domiziano_da_collezione_albani%2C_fine_del_I_sec._dc._02.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
