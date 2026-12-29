@@ -3504,6 +3504,24 @@
     "height": 619,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Thomas_Becket_Memorial_Plaque_on_Cheapside.jpg/3840px-Thomas_Becket_Memorial_Plaque_on_Cheapside.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Thomas_Becket_Memorial_Plaque_on_Cheapside.jpg/3840px-Thomas_Becket_Memorial_Plaque_on_Cheapside.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 426,
+        "src": "/assets/img/2026-12-29/4507-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 733,
+        "src": "/assets/img/2026-12-29/4507-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 733,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Anonym_Entsatz_Wien_1683.jpg/3840px-Anonym_Entsatz_Wien_1683.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Anonym_Entsatz_Wien_1683.jpg/3840px-Anonym_Entsatz_Wien_1683.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -4222,6 +4240,24 @@
     ],
     "width": 1100,
     "height": 509,
+    "credit": null
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/HMS_warriorjune20092.jpg/3840px-HMS_warriorjune20092.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/HMS_warriorjune20092.jpg/3840px-HMS_warriorjune20092.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 640,
+        "height": 413,
+        "src": "/assets/img/2026-12-29/4510-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 711,
+        "src": "/assets/img/2026-12-29/4510-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 711,
     "credit": null
   },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cheng_Ho_Fleet.JPG/3840px-Cheng_Ho_Fleet.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
@@ -5132,6 +5168,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGermans-airlift-1948.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/00/HMS_Warrior_%281860%29_bulkhead_armour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/HMS_Warrior_%281860%29_bulkhead_armour.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 503,
+        "src": "/assets/img/2026-12-29/4510-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 865,
+        "src": "/assets/img/2026-12-29/4510-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 865,
+    "credit": {
+      "artist": "Geni",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHMS_Warrior_(1860)_bulkhead_armour.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/00/Hudson%E2%80%99s_Detroit_Building_2026-01-01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -6485,6 +6544,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFalkirk1298(1).JPG"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ghost_dance.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ghost_dance.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 451,
+        "src": "/assets/img/2026-12-29/4508-1-640.webp"
+      },
+      {
+        "width": 1024,
+        "height": 722,
+        "src": "/assets/img/2026-12-29/4508-1-1024.webp"
+      }
+    ],
+    "width": 1024,
+    "height": 722,
+    "credit": {
+      "artist": "Amédée Forestier (1854-1940)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGhost_dance.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/0/0a/Juan_del_Aguila_y_Arellano.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -10393,6 +10475,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APunch_-_Oscar_Wilde.png"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/21/StThomasEnthroned.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/StThomasEnthroned.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 640,
+        "src": "/assets/img/2026-12-29/4507-2-640.webp"
+      },
+      {
+        "width": 768,
+        "height": 768,
+        "src": "/assets/img/2026-12-29/4507-2-768.webp"
+      }
+    ],
+    "width": 768,
+    "height": 768,
+    "credit": {
+      "artist": "The original uploader was Saracen78 at English Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AStThomasEnthroned.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/21/Treasury_department_official_1907.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Treasury_department_official_1907.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -13364,6 +13469,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATrinity_Site_Obelisk_National_Historic_Landmark.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/3/35/YuanEmperorAlbumGenghisPortrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/35/YuanEmperorAlbumGenghisPortrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 813,
+        "src": "/assets/img/2026-12-29/4511-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1397,
+        "src": "/assets/img/2026-12-29/4511-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1397,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AYuanEmperorAlbumGenghisPortrait.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/3/36/Arthur_Scherbius_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/3/36/Arthur_Scherbius_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -13623,6 +13751,29 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AIsraeli_soldiers_in_battle_with_the_Arab_village_of_Sassa_(cropped).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/37/RBL_7_inch_Armstrong_gun_HMS_Warrior_left_side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/37/RBL_7_inch_Armstrong_gun_HMS_Warrior_left_side.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-29/4510-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2026-12-29/4510-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": {
+      "artist": "Flickr user \"Simon Davison\" : https://www.flickr.com/photos/suzanneandsimon",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARBL_7_inch_Armstrong_gun_HMS_Warrior_left_side.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/3/38/%EA%B1%B4%EA%B5%AD%EC%A4%80%EB%B9%84%EC%9C%84%EC%9B%90%ED%9A%8C.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -16993,6 +17144,24 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJohn_Harvard_statue.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4e/London._British_Library%2C_Cotton_MS_Claudius_B_II._f.341r_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4e/London._British_Library%2C_Cotton_MS_Claudius_B_II._f.341r_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 238,
+        "height": 357,
+        "src": "/assets/img/2026-12-29/4507-0-238.webp"
+      }
+    ],
+    "width": 238,
+    "height": 357,
+    "credit": {
+      "artist": "Unknown Miniaturist, English (active 1170s in Cirenchester)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALondon._British_Library%2C_Cotton_MS_Claudius_B_II._f.341r_(cropped).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/4e/Portrait_of_Emperor_Kanmu.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -20380,6 +20549,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APippinImperialChronicleCorpusChristiCollegeMS373Fol14.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/6/64/Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 462,
+        "src": "/assets/img/2026-12-29/4508-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 794,
+        "src": "/assets/img/2026-12-29/4508-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 794,
+    "credit": {
+      "artist": "Northwestern Photo Co.",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASoldiers_at_a_burial_for_the_dead_at_Wounded_Knee%2C_South_Dakota%2C_c._1891.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/6/64/Uppsala_University_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/Uppsala_University_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -21046,6 +21238,29 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AUSA-San_Jose-Bank_of_Italy-5_(cropped).jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/69/ZaamarTomb.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/ZaamarTomb.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2026-12-29/4511-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2026-12-29/4511-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": {
+      "artist": "Yastanovog",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AZaamarTomb.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/6a/1945-08-01JapWW2BattlefrontAtlas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -27617,6 +27832,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATribal_Council_Building%2C_Isleta_Pueblo_NM.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/9/96/Yuen_Dynasty_1294_-_Goryeo_as_vassal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Yuen_Dynasty_1294_-_Goryeo_as_vassal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 556,
+        "height": 537,
+        "src": "/assets/img/2026-12-29/4511-1-556.webp"
+      }
+    ],
+    "width": 556,
+    "height": 537,
+    "credit": {
+      "artist": "Yuen_Dynasty_1294.png: Ian Kiu derivative work: Idh0854 (talk)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AYuen_Dynasty_1294_-_Goryeo_as_vassal.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/9/97/%22Portrait_d%27Elsa_Schiaparelli%22_de_J._Dunand_%28mus%C3%A9e_des_arts_d%C3%A9coratifs%2C_Paris%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/9/97/%22Portrait_d%27Elsa_Schiaparelli%22_de_J._Dunand_%28mus%C3%A9e_des_arts_d%C3%A9coratifs%2C_Paris%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -28032,6 +28265,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMichelade.jpeg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nelson_A._Miles_by_Brands_Studios%2C_1898.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nelson_A._Miles_by_Brands_Studios%2C_1898.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 522,
+        "height": 728,
+        "src": "/assets/img/2026-12-29/4508-2-522.webp"
+      }
+    ],
+    "width": 522,
+    "height": 728,
+    "credit": {
+      "artist": "Brands Studios, Chicago",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANelson_A._Miles_by_Brands_Studios%2C_1898.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/9a/Passages_d%27outremer_Fr5594%2C_fol._19r%2C_Concile_de_Clermont.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
