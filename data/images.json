@@ -10654,6 +10654,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALafayette_Bunnell_1880.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/2/22/Parliament-Ottawa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Parliament-Ottawa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 479,
+        "src": "/assets/img/2026-12-31/4529-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 823,
+        "src": "/assets/img/2026-12-31/4529-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 823,
+    "credit": {
+      "artist": "No machine-readable author provided. Arctic.gnome assumed (based on copyright claims).",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AParliament-Ottawa.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/2/22/Seal_of_Basil_II.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Seal_of_Basil_II.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -17215,6 +17238,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AQubilai_Setsen_Khaan.JPG"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4d/Seal_of_West_Virginia_%28reverse%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Seal_of_West_Virginia_%28reverse%29.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 643,
+        "src": "/assets/img/2026-12-31/4528-0-640.webp"
+      },
+      {
+        "width": 789,
+        "height": 793,
+        "src": "/assets/img/2026-12-31/4528-0-789.webp"
+      }
+    ],
+    "width": 789,
+    "height": 793,
+    "credit": {
+      "artist": "Joseph H. Diss Debar",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASeal_of_West_Virginia_(reverse).png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/4d/St_Erkenwald_in_a_Stained_Glass_Window.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/St_Erkenwald_in_a_Stained_Glass_Window.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -17438,6 +17484,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACharles_Dickens-A_Christmas_Carol-Cloth-First_Edition_1843.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4f/Fort_St._George%2C_Chennai.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Fort_St._George%2C_Chennai.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 413,
+        "src": "/assets/img/2026-12-31/4526-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 710,
+        "src": "/assets/img/2026-12-31/4526-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 710,
+    "credit": {
+      "artist": "Jan Van Ryne (1712–60); Publisher: Robert Sayer",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFort_St._George%2C_Chennai.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/4f/Fran%C3%A7ais_5594%2C_fol._176v_bas.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -24120,6 +24189,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANasser_and_Naguib%2C_1954.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7a/Rideau_Canal_at_downtown_Ottawa.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Rideau_Canal_at_downtown_Ottawa.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 360,
+        "src": "/assets/img/2026-12-31/4529-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 618,
+        "src": "/assets/img/2026-12-31/4529-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 618,
+    "credit": {
+      "artist": "Suwannee.payne",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARideau_Canal_at_downtown_Ottawa.JPG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/7/7a/US_Army_Infantrymen%2C_2nd_Infantry_Division%2C_Battle_of_Belleau_Wood%2C_June_1918.jpg": {
@@ -31672,6 +31764,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMichel_Sittow_002.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/b/b1/10_Rideau_Hall_P1350151.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b1/10_Rideau_Hall_P1350151.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 361,
+        "src": "/assets/img/2026-12-31/4529-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 619,
+        "src": "/assets/img/2026-12-31/4529-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 619,
+    "credit": {
+      "artist": "Paul Tavares",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A10_Rideau_Hall_P1350151.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/b/b1/Admiralty_Chart_No_657_Isthmus_of_Panama_Showing_The_Proposed_Panama_Canal_and_the_Railway_._._._%2C_Published_1885.jpg": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Admiralty_Chart_No_657_Isthmus_of_Panama_Showing_The_Proposed_Panama_Canal_and_the_Railway_._._._%2C_Published_1885.jpg",
     "sources": [
@@ -37628,6 +37743,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABenjamin_Franklin_Birthplace_2.JPG"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d8/Reddragonship.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Reddragonship.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 584,
+        "src": "/assets/img/2026-12-31/4526-1-640.webp"
+      },
+      {
+        "width": 691,
+        "height": 630,
+        "src": "/assets/img/2026-12-31/4526-1-691.webp"
+      }
+    ],
+    "width": 691,
+    "height": 630,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AReddragonship.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/d9/Helicopter_evacuation_of_Saigon_atop_22_Gia_Long_Street.webp": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Helicopter_evacuation_of_Saigon_atop_22_Gia_Long_Street.webp",
     "sources": [
@@ -38641,6 +38779,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHaymarket_Flier.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/df/Jameslancaster.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Jameslancaster.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 831,
+        "src": "/assets/img/2026-12-31/4526-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1428,
+        "src": "/assets/img/2026-12-31/4526-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1428,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJameslancaster.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/df/LumiereAlgerijnen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/LumiereAlgerijnen.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -39299,6 +39460,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFirma_de_Vasco_Nu%C3%B1ez_de_Balboa.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e3/Harper%27s_Ferry_seen_from_Maryland_side_of_Potomac_River.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Harper%27s_Ferry_seen_from_Maryland_side_of_Potomac_River.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 390,
+        "src": "/assets/img/2026-12-31/4528-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 671,
+        "src": "/assets/img/2026-12-31/4528-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 671,
+    "credit": {
+      "artist": "Picture taken by Kevin Smith",
+      "license": "Copyrighted free use",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHarper's_Ferry_seen_from_Maryland_side_of_Potomac_River.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e3/Infante_D._Henrique_signed_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -40213,6 +40397,29 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThe_shrine_of_Imam_Hussain_in_Karbala.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/e9/Col._Thomas_Lee_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Col._Thomas_Lee_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 895,
+        "src": "/assets/img/2026-12-31/4528-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1538,
+        "src": "/assets/img/2026-12-31/4528-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1538,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACol._Thomas_Lee_(cropped).jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dachau_Death_Train.jpeg": {
