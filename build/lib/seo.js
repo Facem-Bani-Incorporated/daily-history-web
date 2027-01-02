@@ -118,7 +118,8 @@ function jsonLd({ lang, date, stories, canonical, breadcrumb }) {
       height: img.height,
     })),
     about: s.location ? { '@type': 'Place', name: s.location } : undefined,
-    temporalCoverage: s.eventDate,
+    // ISO 8601 counts a year 0: 43 BC is -0042.
+    temporalCoverage: String(s.eventDate).replace(/^-(\d+)/, (_, y) => (y === '0001' ? '0000' : `-${String(y - 1).padStart(4, '0')}`)),
     citation: s.sourceUrl || undefined,
     position: i + 1,
   }));

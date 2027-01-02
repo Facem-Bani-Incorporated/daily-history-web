@@ -306,19 +306,32 @@ function categoryLabel(lang, category) {
 }
 
 /** "23 July 1914" / "23 iulie 1914" — the historical date, spelled out. */
+/** Year, month, day. A minus in front is before Christ, with the year people say: "-0043-08-19". */
+function parts(isoDate) {
+  const m = String(isoDate).match(/^(-?)(\d{1,6})-(\d{2})-(\d{2})/);
+  return m ? { before: m[1] === '-', y: Number(m[2]), m: Number(m[3]), d: Number(m[4]) } : { before: false, y: 2000, m: 1, d: 1 };
+}
+
+const ERA = { en: 'BC', es: 'a. C.', de: 'v. Chr.', fr: 'av. J.-C.', ro: 'î.Hr.' };
+
+function format(lang, isoDate, month) {
+  const { before, y, m, d } = parts(isoDate);
+  // Only the words come from Intl; a year below 100 would be read as 19xx, and it is written as it is said.
+  const at = new Date(Date.UTC(2024, m - 1, d));
+  at.setUTCFullYear(before || y < 100 ? 2000 : y, m - 1, d);
+  const said = new Intl.DateTimeFormat(INTL_LOCALE[lang], { day: 'numeric', month, year: 'numeric', timeZone: 'UTC' }).format(at);
+  if (!before && y >= 100) return said;
+  return said.replace('2000', `${y}${before ? ` ${ERA[lang]}` : ''}`);
+}
+
+/** "19 August 43 BC", "20 July 1969". */
 function formatDate(lang, isoDate) {
-  const [y, m, d] = isoDate.split('-').map(Number);
-  return new Intl.DateTimeFormat(INTL_LOCALE[lang], {
-    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
-  }).format(new Date(Date.UTC(y, m - 1, d)));
+  return format(lang, isoDate, 'long');
 }
 
 /** Short form for dense lists: "23 Jul 1914". */
 function formatDateShort(lang, isoDate) {
-  const [y, m, d] = isoDate.split('-').map(Number);
-  return new Intl.DateTimeFormat(INTL_LOCALE[lang], {
-    day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC',
-  }).format(new Date(Date.UTC(y, m - 1, d)));
+  return format(lang, isoDate, 'short');
 }
 
 /** "December 20", "20 de diciembre": the date with no year, the way people search it. */
