@@ -10,6 +10,8 @@ const fs = require('fs');
 const path = require('path');
 const { API_BASE, STORIES_DIR, USER_AGENT, LANGS, MIN_NARRATIVE_CHARS } = require('./config');
 
+const { correct } = require('./corrections');
+
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 async function request(url, { retries = 3 } = {}) {
@@ -99,7 +101,7 @@ function leadFirst(day) {
  * be corrected upstream.
  */
 async function fetchDay(date, options = {}) {
-  return leadFirst(await loadDay(date, options));
+  return correct(date, leadFirst(await loadDay(date, options)));
 }
 
 async function loadDay(date, { refresh = false, offline = false } = {}) {

@@ -1,0 +1,2567 @@
+{
+ "hooks": {
+  "2026-07-24/Apollo_11": {
+   "de": "Niemand durfte ihnen die Hand geben. Sie kamen sofort in Quarantäne.",
+   "en": "Nobody could shake their hands. They went straight into quarantine.",
+   "es": "Nadie pudo darles la mano. Fueron directos a la cuarentena.",
+   "fr": "Personne ne put leur serrer la main. Ils partirent droit en quarantaine.",
+   "ro": "Nimeni nu le-a putut strânge mâna. Au intrat direct în carantină."
+  }
+ },
+ "texts": {
+  "2026-06-18/Battle_of_Waterloo": {
+   "de": "Es hatte die ganze Nacht geregnet. Am Morgen des 18. Juni 1815, einem Sonntag, waren die Felder südlich von Waterloo nur noch Schlamm, und Napoleon wartete, bis sie trockneten, damit seine Kanonen vorankamen und ihre Kugeln weiterspringen konnten. Er wartete bis gegen halb zwölf. Genau diese Stunden sollten ihm fehlen.\n\nAuf der anderen Seite des Tals stand der Herzog von Wellington mit rund 68.000 britischen, niederländischen, belgischen und deutschen Soldaten. Napoleon hatte etwa 73.000 und hielt die Preußen für geschlagen und weit weg. Sie marschierten auf ihn zu.\n\nDen ganzen Nachmittag griffen die Franzosen an. Immer wieder ritt ihre Kavallerie gegen Karrees der Infanterie an, die nicht zerbrachen. Dann, gegen halb fünf, hörte man Geschütze aus dem Osten: Blüchers Preußen waren da.\n\nAm Abend schickte Napoleon die Kaisergarde vor, die letzten Männer, die er hatte. Sie wurde zurückgeworfen, und durch die französische Armee ging ein Ruf, den noch niemand gehört hatte: Die Garde weicht.\n\nBei Einbruch der Nacht lagen mehr als 40.000 Männer tot oder verwundet auf dem Feld. Vier Tage später verzichtete Napoleon auf seine Krone, diesmal für immer.",
+   "en": "It had rained all night. On the morning of Sunday, 18 June 1815, the fields south of Waterloo were mud, and Napoleon waited for them to dry, so that his cannon could move and their shot could bounce. He waited until about half past eleven. Those hours were what he would run out of.\n\nAcross the valley stood the Duke of Wellington, with some 68,000 British, Dutch, Belgian and German soldiers. Napoleon had about 73,000, and believed the Prussians were beaten and far away. They were marching towards him.\n\nAll afternoon the French attacked. Their cavalry rode again and again at squares of infantry that did not break. Then, around half past four, guns were heard from the east: Blücher’s Prussians had arrived.\n\nIn the evening Napoleon sent in the Imperial Guard, the last men he had. They were driven back, and a cry went through the French army that no one had ever heard before: the Guard is retreating.\n\nBy nightfall more than 40,000 men lay dead or wounded. Four days later Napoleon gave up his crown, this time for good.",
+   "es": "Había llovido toda la noche. La mañana del domingo 18 de junio de 1815, los campos al sur de Waterloo eran barro, y Napoleón esperó a que se secaran para que sus cañones pudieran avanzar y sus balas rebotaran. Esperó hasta cerca de las once y media. Esas horas iban a faltarle.\n\nAl otro lado del valle estaba el duque de Wellington, con unos 68.000 soldados británicos, neerlandeses, belgas y alemanes. Napoleón tenía unos 73.000 y creía que los prusianos estaban vencidos y lejos. Marchaban hacia él.\n\nToda la tarde atacaron los franceses. Su caballería se lanzó una y otra vez contra cuadros de infantería que no se rompieron. Entonces, hacia las cuatro y media, se oyeron cañones por el este: habían llegado los prusianos de Blücher.\n\nAl anochecer, Napoleón envió a la Guardia Imperial, los últimos hombres que le quedaban. Fue rechazada, y por el ejército francés corrió un grito que nadie había oído jamás: la Guardia retrocede.\n\nAl caer la noche, más de 40.000 hombres yacían muertos o heridos. Cuatro días después, Napoleón renunció a su corona, esta vez para siempre.",
+   "fr": "Il avait plu toute la nuit. Au matin du dimanche 18 juin 1815, les champs au sud de Waterloo n’étaient que boue, et Napoléon attendit qu’ils sèchent, pour que ses canons puissent avancer et que leurs boulets ricochent. Il attendit jusque vers onze heures et demie. Ce sont ces heures-là qui allaient lui manquer.\n\nDe l’autre côté du vallon se tenait le duc de Wellington, avec quelque 68 000 soldats britanniques, néerlandais, belges et allemands. Napoléon en avait environ 73 000 et croyait les Prussiens battus et loin. Ils marchaient vers lui.\n\nTout l’après-midi, les Français attaquèrent. Leur cavalerie se jeta encore et encore sur des carrés d’infanterie qui ne rompirent pas. Puis, vers quatre heures et demie, on entendit le canon à l’est : les Prussiens de Blücher arrivaient.\n\nLe soir, Napoléon engagea la Garde impériale, ses derniers hommes. Elle fut repoussée, et un cri que personne n’avait jamais entendu parcourut l’armée française : la Garde recule.\n\nÀ la nuit tombée, plus de 40 000 hommes gisaient, morts ou blessés. Quatre jours plus tard, Napoléon renonça à sa couronne, cette fois pour de bon.",
+   "ro": "A plouat toată noaptea. În dimineața de duminică, 18 iunie 1815, câmpurile de la sud de Waterloo erau noroi, iar Napoleon a așteptat să se usuce, ca să-și poată muta tunurile și ca ghiulelele să ricoșeze. A așteptat până pe la unsprezece și jumătate. Tocmai orele acelea aveau să-i lipsească.\n\nDe cealaltă parte a văii stătea ducele de Wellington, cu vreo 68.000 de soldați britanici, olandezi, belgieni și germani. Napoleon avea cam 73.000 și îi credea pe prusaci bătuți și departe. Ei mărșăluiau spre el.\n\nToată după-amiaza au atacat francezii. Cavaleria lor s-a aruncat iar și iar asupra unor careuri de infanterie care nu s-au rupt. Apoi, pe la patru și jumătate, dinspre răsărit s-au auzit tunuri: veniseră prusacii lui Blücher.\n\nSeara, Napoleon a trimis Garda Imperială, ultimii oameni pe care îi mai avea. Garda a fost respinsă, iar prin armata franceză a trecut un strigăt pe care nu-l mai auzise nimeni: Garda dă înapoi.\n\nPână la căderea nopții, peste 40.000 de oameni zăceau morți sau răniți. Patru zile mai târziu, Napoleon a renunțat la coroană, de data asta pentru totdeauna."
+  }
+ },
+ "titles": {
+  "2026-03-26/Auschwitz_concentration_camp": {
+   "ro": "Primele prizoniere la Auschwitz"
+  },
+  "2026-03-30/Congress_of_Vienna": {
+   "ro": "Napoleon e scos în afara legii"
+  },
+  "2026-04-07/2003_invasion_of_Iraq": {
+   "ro": "Invazia Irakului condusă de SUA"
+  },
+  "2026-04-08/Entente_Cordiale": {
+   "ro": "Antanta Cordială"
+  },
+  "2026-04-10/RMS_Titanic": {
+   "de": "Die Titanic legt zu ihrer Jungfernfahrt ab",
+   "es": "El Titanic zarpa en su viaje inaugural",
+   "fr": "Le Titanic part pour son premier voyage",
+   "ro": "Titanicul pleacă în călătoria inaugurală"
+  },
+  "2026-04-10/The_Beatles": {
+   "ro": "The Beatles se despart"
+  },
+  "2026-04-12/Yuri_Gagarin": {
+   "ro": "Iuri Gagarin, primul om în spațiu"
+  },
+  "2026-04-17/Fall_of_Phnom_Penh": {
+   "ro": "Khmerii Roșii cuceresc Phnom Penh"
+  },
+  "2026-04-18/Doolittle_Raid": {
+   "ro": "Raidul Doolittle asupra Japoniei"
+  },
+  "2026-04-19/Battles_of_Lexington_and_Concord": {
+   "ro": "Începe Războiul de Independență al Americii"
+  },
+  "2026-04-21/Battle_of_Berlin": {
+   "ro": "Sovieticii intră în Berlin"
+  },
+  "2026-04-21/Elizabeth_II": {
+   "ro": "Se naște Elisabeta a II-a"
+  },
+  "2026-04-23/Vladimir_Komarov": {
+   "ro": "Vladimir Komarov, primul om mort într-o misiune spațială"
+  },
+  "2026-04-23/YouTube": {
+   "ro": "Primul videoclip urcat pe YouTube"
+  },
+  "2026-04-24/YouTube": {
+   "ro": "„Me at the zoo”, primul videoclip de pe YouTube"
+  },
+  "2026-04-25/United_Nations_Conference_on_International_Organization": {
+   "ro": "Conferința de la San Francisco, unde se naște ONU"
+  },
+  "2026-04-30/World_Wide_Web": {
+   "ro": "Web-ul devine liber pentru toată lumea"
+  },
+  "2026-05-02/Battle_of_Berlin": {
+   "ro": "Uniunea Sovietică anunță că a cucerit Berlinul"
+  },
+  "2026-05-02/Global_Positioning_System": {
+   "ro": "Bill Clinton deschide GPS-ul precis pentru toată lumea"
+  },
+  "2026-05-03/Zacarias_Moussaoui": {
+   "ro": "Condamnarea lui Zacarias Moussaoui"
+  },
+  "2026-05-06/Channel_Tunnel": {
+   "ro": "Se deschide tunelul de sub Canalul Mânecii"
+  },
+  "2026-05-08/Battle_of_the_Coral_Sea": {
+   "ro": "Bătălia din Marea Coralilor"
+  },
+  "2026-05-09/Combined_oral_contraceptive_pill": {
+   "ro": "Prima pilulă contraceptivă e aprobată"
+  },
+  "2026-05-09/Nelson_Mandela": {
+   "ro": "Nelson Mandela devine președinte"
+  },
+  "2026-05-11/Conjoined_twins": {
+   "ro": "Prima separare a unor gemeni siamezi"
+  },
+  "2026-05-11/Minnesota": {
+   "ro": "Minnesota devine stat american"
+  },
+  "2026-05-16/Laser": {
+   "ro": "Primul laser care funcționează"
+  },
+  "2026-05-17/Brown_v._Board_of_Education": {
+   "ro": "Brown contra Board of Education: școlile nu mai pot separa copiii după rasă"
+  },
+  "2026-05-18/Plessy_v._Ferguson": {
+   "ro": "Plessy contra Ferguson: segregarea devine legală"
+  },
+  "2026-05-19/Commonwealth_of_England": {
+   "ro": "Anglia devine republică"
+  },
+  "2026-05-20/Battle_of_Crete": {
+   "ro": "Bătălia pentru Creta"
+  },
+  "2026-05-20/Levi_Strauss": {
+   "ro": "Se inventează blugii"
+  },
+  "2026-05-25/Apollo_program": {
+   "ro": "Kennedy promite un om pe Lună"
+  },
+  "2026-05-26/Dow_Jones_Industrial_Average": {
+   "ro": "Indicele Dow Jones apare pentru prima dată"
+  },
+  "2026-05-27/Battle_of_Tsushima": {
+   "ro": "Flota japoneză învinge flota rusă la Tsushima"
+  },
+  "2026-06-01/Magna_Carta": {
+   "ro": "Se semnează Magna Carta"
+  },
+  "2026-06-05/Assassination_of_Robert_F._Kennedy": {
+   "ro": "Atentatul asupra lui Robert F. Kennedy"
+  },
+  "2026-06-05/Second_Boer_War": {
+   "ro": "Lagărele de concentrare din al Doilea Război al Burilor"
+  },
+  "2026-06-07/Siege_of_Jerusalem_(1099)": {
+   "de": "Erster Kreuzzug: Die Belagerung Jerusalems beginnt",
+   "es": "Primera cruzada: comienza el sitio de Jerusalén",
+   "fr": "Première croisade : le siège de Jérusalem commence"
+  },
+  "2026-06-10/Apple_II": {
+   "ro": "Apare calculatorul Apple II"
+  },
+  "2026-06-12/Boris_Yeltsin": {
+   "ro": "Boris Elțin câștigă alegerile prezidențiale"
+  },
+  "2026-06-13/Miranda_v._Arizona": {
+   "ro": "Miranda contra Arizona: dreptul de a tăcea"
+  },
+  "2026-06-13/Nineteenth_Amendment_to_the_United_States_Constitution": {
+   "ro": "Amendamentul 19: americancele primesc drept de vot"
+  },
+  "2026-06-15/Magna_Carta": {
+   "ro": "Magna Carta"
+  },
+  "2026-06-16/Ford_Motor_Company": {
+   "ro": "Se înființează Ford Motor Company"
+  },
+  "2026-06-17/Mumtaz_Mahal": {
+   "ro": "Moartea lui Mumtaz Mahal și Taj Mahalul"
+  },
+  "2026-06-17/National_Assembly_(French_Revolution)": {
+   "ro": "Declarația Adunării Naționale"
+  },
+  "2026-06-18/War_of_1812": {
+   "ro": "SUA declară război Marii Britanii (1812)"
+  },
+  "2026-06-19/Juneteenth": {
+   "ro": "Juneteenth: ultimii sclavi din Texas află că sunt liberi"
+  },
+  "2026-06-23/Title_IX": {
+   "ro": "Titlul IX: femeile, egale în școlile și sportul american"
+  },
+  "2026-06-26/Ich_bin_ein_Berliner": {
+   "ro": "Kennedy la Berlin: „Ich bin ein Berliner”"
+  },
+  "2026-06-26/Obergefell_v._Hodges": {
+   "ro": "SUA legalizează căsătoria între persoane de același sex"
+  },
+  "2026-06-28/Charles_V,_Holy_Roman_Emperor": {
+   "ro": "Carol Quintul e ales împărat"
+  },
+  "2026-07-03/Battle_of_Gettysburg": {
+   "de": "Die Schlacht von Gettysburg endet",
+   "es": "Termina la batalla de Gettysburg",
+   "fr": "La bataille de Gettysburg s’achève",
+   "ro": "Se încheie bătălia de la Gettysburg"
+  },
+  "2026-07-03/George_Eastman": {
+   "de": "George Eastman, der Erfinder des Rollfilms, wird geboren",
+   "es": "Nace George Eastman, inventor de la película en rollo",
+   "fr": "Naissance de George Eastman, inventeur du film en bobine",
+   "ro": "Se naște George Eastman, inventatorul filmului pe rolă"
+  },
+  "2026-07-04/Battle_of_Hattin": {
+   "ro": "Saladin îi zdrobește pe cruciați la Hattin"
+  },
+  "2026-07-04/Higgs_boson": {
+   "ro": "Bosonul Higgs e confirmat"
+  },
+  "2026-07-05/NHS": {
+   "ro": "Ia naștere Serviciul Național de Sănătate britanic"
+  },
+  "2026-07-05/National_Labor_Relations_Act": {
+   "ro": "Legea Wagner le dă drepturi muncitorilor americani"
+  },
+  "2026-07-06/Piper_Alpha": {
+   "ro": "Explozia platformei Piper Alpha ucide 167 de oameni"
+  },
+  "2026-07-06/Thomas_More": {
+   "ro": "Thomas Morus, executat pentru că l-a înfruntat pe rege"
+  },
+  "2026-07-07/7_July_2005_London_bombings": {
+   "ro": "Atentatele de la Londra ucid 52 de oameni"
+  },
+  "2026-07-07/Second_Sino-Japanese_War": {
+   "ro": "Japonia invadează China la Podul Marco Polo"
+  },
+  "2026-07-08/Battle_of_Ascalon": {
+   "ro": "Cruciații înving la Ascalon"
+  },
+  "2026-07-08/Roswell_incident": {
+   "de": "Das Rätsel um das Roswell-UFO beginnt",
+   "es": "Comienza el misterio del ovni de Roswell",
+   "fr": "Le mystère de l’ovni de Roswell commence",
+   "ro": "Începe misterul OZN-ului de la Roswell"
+  },
+  "2026-07-09/1877_Wimbledon_Championships": {
+   "es": "El primer torneo de tenis de Wimbledon",
+   "ro": "Primul turneu de tenis de la Wimbledon"
+  },
+  "2026-07-09/Juan_de_la_Cierva": {
+   "ro": "Juan de la Cierva își arată autogirul"
+  },
+  "2026-07-10/Battle_of_Britain": {
+   "ro": "Începe Bătălia Angliei"
+  },
+  "2026-07-10/Telstar": {
+   "ro": "Telstar transmite prima imagine TV peste Atlantic"
+  },
+  "2026-07-11/Srebrenica_massacre": {
+   "ro": "Cade Srebrenița: 8.000 de oameni sunt uciși"
+  },
+  "2026-07-11/Zheng_He": {
+   "de": "Zheng He bricht zu seiner ersten Fahrt auf",
+   "fr": "Zheng He part pour sa première expédition",
+   "ro": "Zheng He pornește în prima sa expediție"
+  },
+  "2026-07-12/1862_International_Exhibition": {
+   "ro": "Expoziția internațională de la Londra"
+  },
+  "2026-07-12/Battle_of_the_Boyne": {
+   "ro": "Bătălia de pe Boyne: William al III-lea îl învinge pe Iacob al II-lea"
+  },
+  "2026-07-13/Democratic_Republic_of_the_Congo_independence": {
+   "es": "El Congo se independiza y entra en crisis",
+   "fr": "Le Congo devient indépendant et entre en crise",
+   "ro": "Congo devine independent și intră în criză"
+  },
+  "2026-07-13/New_Haven_telephone_exchange": {
+   "es": "Abre la primera central telefónica comercial",
+   "fr": "Le premier central téléphonique commercial ouvre",
+   "ro": "Se deschide prima centrală telefonică comercială"
+  },
+  "2026-07-14/Mariner_4": {
+   "de": "Mariner 4 schickt die ersten Nahaufnahmen vom Mars",
+   "es": "Mariner 4 envía las primeras fotos de Marte de cerca",
+   "fr": "Mariner 4 envoie les premières photos rapprochées de Mars",
+   "ro": "Mariner 4 trimite primele fotografii de aproape cu Marte"
+  },
+  "2026-07-14/Operation_Dominique": {
+   "de": "Frankreichs erste Wasserstoffbombe",
+   "es": "La primera bomba de hidrógeno francesa",
+   "fr": "La première bombe à hydrogène française",
+   "ro": "Prima bombă cu hidrogen a Franței"
+  },
+  "2026-07-16/Srebrenica_massacre": {
+   "de": "Das Massaker von Srebrenica beginnt",
+   "ro": "Începe masacrul de la Srebrenița"
+  },
+  "2026-07-16/Trinity_(nuclear_test)": {
+   "de": "Trinity: die erste Atombombe",
+   "ro": "Trinity: prima bombă atomică"
+  },
+  "2026-07-17/Execution_of_the_Russian_imperial_family": {
+   "de": "Zar Nikolaus II. und seine Familie werden hingerichtet",
+   "es": "El zar Nicolás II y su familia son ejecutados",
+   "fr": "Le tsar Nicolas II et sa famille sont exécutés",
+   "ro": "Țarul Nicolae al II-lea și familia lui sunt executați"
+  },
+  "2026-07-17/Potsdam_Conference": {
+   "es": "La conferencia de Potsdam redibuja el mundo",
+   "fr": "La conférence de Potsdam redessine le monde",
+   "ro": "Conferința de la Potsdam redesenează lumea de după război"
+  },
+  "2026-07-19/Apollo-Soyuz_Test_Project": {
+   "es": "Apolo-Soyuz: el primer apretón de manos en el espacio",
+   "ro": "Apollo–Soiuz: prima strângere de mână în spațiu"
+  },
+  "2026-07-20/July_20_plot": {
+   "ro": "Operațiunea Valkyrie: atentatul asupra lui Hitler"
+  },
+  "2026-07-21/First_Battle_of_Bull_Run": {
+   "de": "Die erste Schlacht am Bull Run beginnt"
+  },
+  "2026-07-21/Sirimavo_Bandaranaike": {
+   "ro": "Prima femeie prim-ministru din lume depune jurământul"
+  },
+  "2026-07-22/Battle_of_Falkirk_(1298)": {
+   "ro": "Bătălia de la Falkirk: Wallace e înfrânt"
+  },
+  "2026-07-22/CBS_color_television": {
+   "es": "La primera emisión de televisión en color",
+   "fr": "La première émission de télévision en couleur",
+   "ro": "Prima transmisiune de televiziune color"
+  },
+  "2026-07-23/Egyptian_Revolution_of_1952": {
+   "ro": "Ofițerii Liberi îl înlătură pe regele Farouk al Egiptului"
+  },
+  "2026-07-23/July_Crisis": {
+   "de": "Österreich-Ungarns Ultimatum an Serbien",
+   "ro": "Ultimatumul Austro-Ungariei către Serbia"
+  },
+  "2026-07-24/Apollo_11": {
+   "ro": "Echipajul Apollo 11 se întoarce de pe Lună"
+  },
+  "2026-07-24/Jethro_Tull_(agriculturist)": {
+   "ro": "Jethro Tull brevetează semănătoarea"
+  },
+  "2026-07-25/Benito_Mussolini": {
+   "ro": "Mussolini e arestat: cade Italia fascistă"
+  },
+  "2026-07-25/Louise_Brown": {
+   "ro": "Louise Brown, primul copil conceput in vitro"
+  },
+  "2026-07-26/Apollo_11": {
+   "es": "El Apolo 11 en la Luna, el gran salto de la humanidad",
+   "ro": "Apollo 11 pe Lună, saltul uriaș al omenirii"
+  },
+  "2026-07-26/Suez_Crisis": {
+   "es": "Nasser nacionaliza el canal de Suez",
+   "fr": "Nasser nationalise le canal de Suez",
+   "ro": "Nasser naționalizează Canalul Suez"
+  },
+  "2026-07-27/Impeachment_of_Richard_Nixon": {
+   "es": "Nixon: el segundo artículo de acusación",
+   "fr": "Nixon : un deuxième article de mise en accusation",
+   "ro": "Nixon: al doilea articol de punere sub acuzare"
+  },
+  "2026-07-27/July_Crisis": {
+   "de": "Österreich-Ungarn erklärt Serbien den Krieg",
+   "es": "Austria-Hungría declara la guerra a Serbia",
+   "fr": "L’Autriche-Hongrie déclare la guerre à la Serbie",
+   "ro": "Austro-Ungaria declară război Serbiei"
+  },
+  "2026-07-28/Fourteenth_Amendment_to_the_United_States_Constitution": {
+   "ro": "Al paisprezecelea amendament e ratificat"
+  },
+  "2026-07-28/July_Crisis": {
+   "ro": "Austro-Ungaria declară război Serbiei"
+  },
+  "2026-07-29/NASA": {
+   "ro": "Se înființează NASA"
+  },
+  "2026-07-29/Spanish_Armada": {
+   "ro": "Bătălia cu Armada Spaniolă"
+  },
+  "2026-07-30/Resignation_of_Richard_Nixon": {
+   "ro": "Nixon își anunță demisia la televizor"
+  },
+  "2026-07-30/USS_Indianapolis_(CA-35)": {
+   "ro": "USS Indianapolis, torpilat în Marea Filipinelor"
+  },
+  "2026-08-02/Battle_of_the_Nile": {
+   "ro": "Nelson câștigă bătălia de la gurile Nilului"
+  },
+  "2026-08-02/Invasion_of_Kuwait": {
+   "ro": "Irakul invadează Kuweitul: începe Războiul din Golf"
+  },
+  "2026-08-03/USS_Nautilus_(SSN-571)": {
+   "es": "El USS Nautilus pasa bajo el Polo Norte",
+   "fr": "L’USS Nautilus passe sous le pôle Nord",
+   "ro": "USS Nautilus trece pe sub Polul Nord"
+  },
+  "2026-08-03/Voyage_of_Columbus": {
+   "ro": "Columb pornește spre America"
+  },
+  "2026-08-04/The_Diary_of_Anne_Frank": {
+   "ro": "Anne Frank scrie ultima pagină din jurnal"
+  },
+  "2026-08-04/World_War_I": {
+   "ro": "Marea Britanie intră în Primul Război Mondial"
+  },
+  "2026-08-05/1998_United_States_embassy_bombings": {
+   "ro": "Al-Qaeda atacă ambasadele SUA din Nairobi și Dar es Salaam"
+  },
+  "2026-08-05/Enola_Gay": {
+   "ro": "Enola Gay decolează spre Hiroshima"
+  },
+  "2026-08-06/Atomic_bombings_of_Hiroshima_and_Nagasaki": {
+   "es": "La bomba atómica destruye Hiroshima",
+   "fr": "La bombe atomique détruit Hiroshima",
+   "ro": "Bomba atomică distruge Hiroshima"
+  },
+  "2026-08-06/Curiosity_(rover)": {
+   "de": "Der Rover Curiosity landet auf dem Mars",
+   "es": "El rover Curiosity aterriza en Marte",
+   "fr": "Le rover Curiosity se pose sur Mars",
+   "ro": "Roverul Curiosity aterizează pe Marte"
+  },
+  "2026-08-07/1998_United_States_embassy_bombings": {
+   "ro": "Atentatele asupra ambasadelor SUA ucid peste 200 de oameni"
+  },
+  "2026-08-07/Solomon_Islands_campaign": {
+   "ro": "Pușcașii marini americani debarcă la Guadalcanal"
+  },
+  "2026-08-08/Soviet_invasion_of_Manchuria": {
+   "es": "La Unión Soviética declara la guerra a Japón",
+   "fr": "L’Union soviétique déclare la guerre au Japon",
+   "ro": "Uniunea Sovietică declară război Japoniei"
+  },
+  "2026-08-08/Warsaw_Pact_invasion_of_Czechoslovakia": {
+   "de": "Der Warschauer Pakt marschiert in die Tschechoslowakei ein",
+   "es": "El Pacto de Varsovia invade Checoslovaquia",
+   "fr": "Le pacte de Varsovie envahit la Tchécoslovaquie",
+   "ro": "Pactul de la Varșovia invadează Cehoslovacia"
+  },
+  "2026-08-10/Battle_of_Lechfeld": {
+   "ro": "Otto cel Mare îi oprește pe maghiari la Lechfeld"
+  },
+  "2026-08-10/Ferdinand_Magellan": {
+   "ro": "Flota lui Magellan pornește în jurul lumii"
+  },
+  "2026-08-11/Goths": {
+   "es": "Teodorico derrota a Odoacro en el río Adda",
+   "ro": "Teodoric îl învinge pe Odoacru pe râul Adda"
+  },
+  "2026-08-11/Great_Famine_of_1315–1317": {
+   "ro": "Marea Foamete cuprinde Europa"
+  },
+  "2026-08-12/Christopher_Columbus": {
+   "es": "Colón llega a las islas Canarias",
+   "ro": "Columb ajunge în Insulele Canare"
+  },
+  "2026-08-12/First_Crusade": {
+   "es": "Los cruzados ganan en Ascalón: termina la primera cruzada",
+   "ro": "Cruciații câștigă la Ascalon: se încheie Prima Cruciadă"
+  },
+  "2026-08-13/Louis_XIII": {
+   "es": "El cardenal Richelieu, primer ministro de Francia",
+   "ro": "Cardinalul Richelieu devine prim-ministru al Franței"
+  },
+  "2026-08-13/Louis_XVI": {
+   "ro": "Ludovic al XVI-lea e arestat"
+  },
+  "2026-08-14/Nine_Years'_War_(Ireland)": {
+   "ro": "Irlandezii câștigă bătălia de la Yellow Ford"
+  },
+  "2026-08-14/Taira_no_Munemori": {
+   "ro": "Clanul Taira fuge cu împăratul copil Antoku"
+  },
+  "2026-08-15/Arab–Byzantine_wars": {
+   "es": "Comienza la batalla de Yarmuk",
+   "fr": "La bataille du Yarmouk commence",
+   "ro": "Începe bătălia de la Yarmuk"
+  },
+  "2026-08-15/Umayyad_Caliphate": {
+   "es": "Los árabes levantan el asedio de Constantinopla",
+   "fr": "Les Arabes lèvent le siège de Constantinople",
+   "ro": "Arabii ridică asediul Constantinopolului"
+  },
+  "2026-08-16/Battle_of_the_Spurs": {
+   "es": "Enrique VIII gana la batalla de las Espuelas",
+   "fr": "Henri VIII remporte la bataille des Éperons",
+   "ro": "Henric al VIII-lea câștigă Bătălia Pintenilor"
+  },
+  "2026-08-16/Principality_of_Transylvania_(1570–1711)": {
+   "ro": "Ia naștere Principatul Transilvaniei"
+  },
+  "2026-08-17/Eighty_Years'_War": {
+   "es": "Los españoles toman Amberes",
+   "ro": "Spaniolii cuceresc Anversul"
+  },
+  "2026-08-17/Walter_Raleigh": {
+   "es": "El primer intento de colonia inglesa, en Roanoke",
+   "ro": "Prima încercare de colonie engleză, la Roanoke"
+  },
+  "2026-08-18/John_White_(colonist_and_artist)": {
+   "ro": "Colonia pierdută de la Roanoke e găsită pustie"
+  },
+  "2026-08-19/Julius_Caesar": {
+   "es": "Octaviano se hace con el consulado y entierra la República romana",
+   "fr": "Octave s’empare du consulat et enterre la République romaine",
+   "ro": "Octavian ia consulatul cu forța și îngroapă Republica Romană"
+  },
+  "2026-08-19/Mary,_Queen_of_Scots": {
+   "es": "María Estuardo regresa a una Escocia dividida",
+   "fr": "Marie Stuart revient dans une Écosse divisée",
+   "ro": "Maria Stuart se întoarce într-o Scoție dezbinată"
+  },
+  "2026-08-20/Battle_of_Lens": {
+   "ro": "Bătălia de la Lens, ultima mare luptă din Războiul de Treizeci de Ani"
+  },
+  "2026-08-20/Muslims": {
+   "ro": "Arabii cuceresc Levantul"
+  },
+  "2026-08-21/Prince_Henry_the_Navigator": {
+   "es": "Portugal toma Ceuta: comienza la era de los descubrimientos",
+   "fr": "Le Portugal prend Ceuta : l’âge des découvertes commence",
+   "ro": "Portugalia cucerește Ceuta: începe epoca descoperirilor"
+  },
+  "2026-08-21/Pueblo_peoples": {
+   "es": "La rebelión de los pueblo expulsa a los españoles de Santa Fe",
+   "fr": "La révolte des Pueblos chasse les Espagnols de Santa Fe",
+   "ro": "Răscoala indienilor pueblo îi alungă pe spanioli din Santa Fe"
+  },
+  "2026-08-22/Charles_I_of_England": {
+   "ro": "Carol I ridică stindardul: începe Războiul Civil Englez"
+  },
+  "2026-08-22/Chennai": {
+   "ro": "Compania Engleză a Indiilor de Est întemeiază Madrasul"
+  },
+  "2026-08-23/Odoacer": {
+   "es": "Odoacro, rey de Italia: cae el Imperio romano de Occidente",
+   "ro": "Odoacru devine rege al Italiei: cade Imperiul Roman de Apus"
+  },
+  "2026-08-24/Ottoman_Empire": {
+   "ro": "Otomanii îi înving pe mameluci la Marj Dabiq"
+  },
+  "2026-08-25/António_Mota": {
+   "ro": "Primii europeni ajung în Japonia"
+  },
+  "2026-08-25/Galileo_Galilei": {
+   "ro": "Galilei își arată primul telescop"
+  },
+  "2026-08-26/Hundred_Years'_War": {
+   "ro": "Arcașii englezi îi zdrobesc pe francezi la Crécy"
+  },
+  "2026-08-26/Seljuk_dynasty": {
+   "ro": "Selgiucizii îi zdrobesc pe bizantini la Manzikert"
+  },
+  "2026-08-27/Sack_of_Rome_(410)": {
+   "ro": "Vizigoții pleacă din Roma după trei zile de jaf"
+  },
+  "2026-08-27/Treaty_of_Nerchinsk": {
+   "ro": "Rusia și China semnează Tratatul de la Nercinsk"
+  },
+  "2026-08-28/Ferdinand_II,_Holy_Roman_Emperor": {
+   "es": "Fernando II es elegido emperador",
+   "fr": "Ferdinand II est élu empereur",
+   "ro": "Ferdinand al II-lea e ales împărat"
+  },
+  "2026-08-28/Ottoman_wars_in_Europe": {
+   "es": "Los otomanos toman Belgrado",
+   "fr": "Les Ottomans prennent Belgrade",
+   "ro": "Otomanii cuceresc Belgradul"
+  },
+  "2026-08-28/Pedro_Menéndez_de_Avilés": {
+   "es": "San Agustín, la ciudad europea más antigua de Estados Unidos",
+   "fr": "St. Augustine, la plus ancienne ville européenne des États-Unis",
+   "ro": "St. Augustine, cel mai vechi oraș european din Statele Unite"
+  },
+  "2026-08-28/Roman_Empire": {
+   "es": "El emperador Julio Nepote huye de Orestes",
+   "fr": "L’empereur Julius Nepos fuit devant Oreste",
+   "ro": "Împăratul Iulius Nepos fuge din calea lui Orestes"
+  },
+  "2026-08-28/Third_Crusade": {
+   "es": "Tercera cruzada: comienza el sitio de Acre",
+   "fr": "Troisième croisade : le siège d’Acre commence",
+   "ro": "A Treia Cruciadă: începe asediul orașului Acra"
+  },
+  "2026-08-29/Battle_of_Mohács": {
+   "es": "Los otomanos aplastan a Hungría en Mohács",
+   "ro": "Otomanii zdrobesc Ungaria la Mohács"
+  },
+  "2026-08-29/Battle_of_Winchelsea": {
+   "es": "La flota inglesa derrota a Castilla en Winchelsea",
+   "ro": "Flota engleză învinge Castilia la Winchelsea"
+  },
+  "2026-08-29/Hundred_Years'_War": {
+   "es": "El tratado de Picquigny pone fin a la guerra de los Cien Años",
+   "ro": "Tratatul de la Picquigny încheie Războiul de o Sută de Ani"
+  },
+  "2026-08-29/Timur": {
+   "ro": "Timur cucerește Bagdadul"
+  },
+  "2026-08-29/Vasco_da_Gama": {
+   "es": "Vasco da Gama parte de la India de vuelta a casa",
+   "ro": "Vasco da Gama pleacă din India spre casă"
+  },
+  "2026-08-30/AD_70": {
+   "es": "Los romanos destruyen el Templo de Jerusalén",
+   "fr": "Les Romains détruisent le Temple de Jérusalem",
+   "ro": "Romanii distrug Templul din Ierusalim"
+  },
+  "2026-08-30/Battle_of_Lake_Poyang": {
+   "es": "Comienza la batalla del lago Poyang",
+   "fr": "La bataille du lac Poyang commence",
+   "ro": "Începe bătălia de pe lacul Poyang"
+  },
+  "2026-08-30/Great_Northern_War": {
+   "es": "Termina la gran guerra del Norte",
+   "fr": "La grande guerre du Nord s’achève",
+   "ro": "Se încheie Marele Război al Nordului"
+  },
+  "2026-08-30/Papal_bull": {
+   "es": "El papa excomulga a Enrique VIII",
+   "fr": "Le pape excommunie Henri VIII",
+   "ro": "Papa îl excomunică pe Henric al VIII-lea"
+  },
+  "2026-08-30/Tokugawa_Ieyasu": {
+   "es": "Tokugawa Ieyasu entra en el castillo de Edo",
+   "fr": "Tokugawa Ieyasu entre au château d’Edo",
+   "ro": "Tokugawa Ieyasu intră în castelul Edo"
+  },
+  "2026-08-31/1420_Caldera_earthquake": {
+   "ro": "Cutremurul din Caldera trimite un tsunami peste Pacific"
+  },
+  "2026-08-31/Frederick_III_of_Sicily": {
+   "es": "La paz de Caltabellotta pone fin a las Vísperas sicilianas",
+   "fr": "La paix de Caltabellotta met fin aux Vêpres siciliennes",
+   "ro": "Pacea de la Caltabellotta încheie Războiul Vecerniilor Siciliene"
+  },
+  "2026-08-31/Guillaume_Amontons": {
+   "ro": "Se naște fizicianul Guillaume Amontons"
+  },
+  "2026-08-31/List_of_Roman_and_Byzantine_empresses": {
+   "ro": "Moare împărăteasa Teodora, ultima din dinastia macedoneană"
+  },
+  "2026-08-31/Symeon_I_of_Constantinople": {
+   "de": "Orthodoxe Synode verwirft die Union mit Rom",
+   "es": "El sínodo ortodoxo rechaza la unión con Roma",
+   "fr": "Le synode orthodoxe rejette l’union avec Rome",
+   "ro": "Sinodul ortodox respinge unirea cu Biserica Catolică"
+  },
+  "2026-09-01/Guru_Granth_Sahib": {
+   "ro": "Cartea sfântă a sikhilor e așezată în Templul de Aur"
+  },
+  "2026-09-01/Pope_Lucius_III": {
+   "ro": "Lucius al III-lea e ales papă"
+  },
+  "2026-09-01/Sancti_Spiritu_(Argentina)": {
+   "ro": "Primul fort european din Argentina e distrus"
+  },
+  "2026-09-01/Tumu_Crisis": {
+   "ro": "Împăratul Ming, capturat de mongoli la Tumu"
+  },
+  "2026-09-02/AD_911": {
+   "ro": "Bizanțul și Rusia Kieveană semnează un tratat de comerț"
+  },
+  "2026-09-02/Fourth_Spanish_Armada": {
+   "es": "Los españoles desembarcan en Kinsale, Irlanda",
+   "ro": "Spaniolii debarcă la Kinsale, în Irlanda"
+  },
+  "2026-09-02/Great_Fire_of_London": {
+   "fr": "Le grand incendie de Londres commence"
+  },
+  "2026-09-02/United_States_Department_of_the_Treasury": {
+   "ro": "Se înființează Trezoreria Statelor Unite"
+  },
+  "2026-09-03/Mamluk": {
+   "ro": "Mamelucii îi opresc pe mongoli la Ain Jalut"
+  },
+  "2026-09-03/Oliver_Cromwell": {
+   "ro": "Moare Oliver Cromwell"
+  },
+  "2026-09-03/Pope_Gregory_I": {
+   "ro": "Grigore cel Mare devine papă"
+  },
+  "2026-09-03/Roundhead": {
+   "es": "La batalla de Worcester pone fin a la guerra civil inglesa"
+  },
+  "2026-09-03/San_Marino": {
+   "ro": "Se întemeiază San Marino, cea mai veche republică"
+  },
+  "2026-09-04/Al-Biruni": {
+   "es": "Nace el sabio Al-Biruni",
+   "ro": "Se naște savantul Al-Biruni"
+  },
+  "2026-09-04/Battle_of_Lenzen": {
+   "ro": "Saxonii înving la Lenzen și îi opresc pe slavi"
+  },
+  "2026-09-04/Bermudo_III_of_León": {
+   "ro": "Bermudo al III-lea al Leónului cade în luptă"
+  },
+  "2026-09-04/Romulus_Augustulus": {
+   "es": "Odoacro destituye al último emperador romano de Occidente",
+   "ro": "Odoacru îl înlătură pe ultimul împărat roman din Apus"
+  },
+  "2026-09-05/Battle_of_the_Frigidus": {
+   "ro": "Teodosie învinge la Frigidus"
+  },
+  "2026-09-05/Emperor_Nijō": {
+   "ro": "Împăratul Nijō al Japoniei moare la 22 de ani"
+  },
+  "2026-09-05/Louis_VIII_of_France": {
+   "ro": "Se naște Ludovic al VIII-lea al Franței"
+  },
+  "2026-09-06/Abaoji": {
+   "ro": "Moare Abaoji, întemeietorul dinastiei Liao"
+  },
+  "2026-09-06/Battle_of_the_Frigidus": {
+   "es": "Teodosio I derrota a Eugenio en el río Frígido",
+   "ro": "Teodosie I îl învinge pe Eugenius la Frigidus"
+  },
+  "2026-09-06/Eugenius": {
+   "de": "Der Usurpator Eugenius unterliegt am Frigidus",
+   "en": "The Usurper Eugenius Is Beaten at the Frigidus",
+   "es": "El usurpador Eugenio, derrotado en el río Frígido",
+   "fr": "L’usurpateur Eugène est vaincu à la Rivière froide",
+   "ro": "Uzurpatorul Eugenius e înfrânt la Frigidus"
+  },
+  "2026-09-06/Liudolf,_Duke_of_Swabia": {
+   "ro": "Moare ducele Liudolf al Suabiei"
+  },
+  "2026-09-06/Pope_John_XIII": {
+   "ro": "Moare papa Ioan al XIII-lea"
+  },
+  "2026-09-07/Emperor_Suzaku": {
+   "ro": "Se naște Suzaku, viitor împărat al Japoniei"
+  },
+  "2026-09-07/Louis_the_Stammerer": {
+   "ro": "Ludovic cel Bâlbâit e încoronat de papă"
+  },
+  "2026-09-07/Meng_Zhixiang": {
+   "ro": "Moare Meng Zhixiang, întemeietorul statului Shu Târziu"
+  },
+  "2026-09-07/Silvanus_(magister_peditum)": {
+   "ro": "Generalul Silvanus e ucis, acuzat de trădare"
+  },
+  "2026-09-07/Sima_Yi": {
+   "ro": "Moare Sima Yi, omul forte al celor Trei Regate"
+  },
+  "2026-09-08/Ansgar": {
+   "ro": "Se naște Ansgar, „apostolul Nordului”"
+  },
+  "2026-09-08/Arbogast_(magister_militum)": {
+   "ro": "Moare Arbogast, generalul franc care a zguduit Roma"
+  },
+  "2026-09-08/Battle_of_Huoyi": {
+   "ro": "Li Yuan învinge la Huoyi și deschide calea dinastiei Tang"
+  },
+  "2026-09-08/Emperor_Xuanzong_of_Tang": {
+   "ro": "Se naște Xuanzong, împăratul epocii de aur Tang"
+  },
+  "2026-09-08/Pope_Sergius_I": {
+   "ro": "Moare papa Sergiu I"
+  },
+  "2026-09-09/John_Herschel": {
+   "ro": "John Herschel face prima fotografie pe sticlă"
+  },
+  "2026-09-09/Siege_of_Sevastopol_(1854–1855)": {
+   "ro": "Se încheie asediul Sevastopolului"
+  },
+  "2026-09-09/Stono_Rebellion": {
+   "ro": "Răscoala de la Stono, cea mai mare a sclavilor din America britanică"
+  },
+  "2026-09-09/Thomas_Cavendish": {
+   "ro": "Thomas Cavendish se întoarce din călătoria în jurul lumii"
+  },
+  "2026-09-09/Vasco_da_Gama": {
+   "ro": "Vasco da Gama se întoarce din India"
+  },
+  "2026-09-10/Assassination_of_John_the_Fearless": {
+   "de": "Johann Ohnefurcht, Herzog von Burgund, wird in Montereau ermordet",
+   "en": "John the Fearless, Duke of Burgundy, Is Assassinated at Montereau",
+   "es": "Juan sin Miedo, duque de Borgoña, es asesinado en Montereau",
+   "fr": "Jean sans Peur, duc de Bourgogne, est assassiné à Montereau",
+   "ro": "Ioan cel Neînfricat, ducele Burgundiei, e asasinat la Montereau"
+  },
+  "2026-09-10/Battle_of_Lake_Erie": {
+   "ro": "Marina SUA câștigă bătălia de pe lacul Erie"
+  },
+  "2026-09-10/Elias_Howe": {
+   "ro": "Elias Howe brevetează mașina de cusut"
+  },
+  "2026-09-10/Elsa_Schiaparelli": {
+   "ro": "Se naște Elsa Schiaparelli, pioniera modei suprarealiste"
+  },
+  "2026-09-10/John_Smith_(explorer)": {
+   "ro": "John Smith ajunge în fruntea coloniei Jamestown"
+  },
+  "2026-09-11/Battle_of_Stirling_Bridge": {
+   "ro": "William Wallace învinge la Podul Stirling"
+  },
+  "2026-09-11/Battle_of_the_Teutoburg_Forest": {
+   "ro": "Romanii sunt zdrobiți în Pădurea Teutoburgică"
+  },
+  "2026-09-11/Henry_Hudson": {
+   "ro": "Henry Hudson ajunge la Manhattan"
+  },
+  "2026-09-11/Hope_Diamond": {
+   "ro": "Diamantul Hope e furat din bijuteriile coroanei franceze"
+  },
+  "2026-09-11/Swami_Vivekananda": {
+   "ro": "Swami Vivekananda vorbește la Parlamentul Religiilor"
+  },
+  "2026-09-12/Battle_of_Vienna": {
+   "ro": "Bătălia de la Viena îi oprește pe otomani"
+  },
+  "2026-09-12/Henry_Hudson": {
+   "ro": "Hudson caută Pasajul de Nord-Vest"
+  },
+  "2026-09-12/Peter_II_of_Aragon": {
+   "ro": "Petru al II-lea al Aragonului cade la Muret"
+  },
+  "2026-09-12/SS_Central_America": {
+   "ro": "SS Central America se scufundă cu tot aurul"
+  },
+  "2026-09-13/Al-Adid": {
+   "de": "Al-Adid, der letzte Fatimiden-Kalif, stirbt",
+   "en": "Al-Adid, the Last Fatimid Caliph, Dies",
+   "es": "Muere Al-Adid, el último califa fatimí",
+   "fr": "Mort d’Al-Adid, le dernier calife fatimide",
+   "ro": "Moare Al-Adid, ultimul calif fatimid"
+  },
+  "2026-09-13/Battle_of_Ad_Decimum": {
+   "ro": "Belizarie îi învinge pe vandali la Ad Decimum"
+  },
+  "2026-09-13/Pedro_Álvares_Cabral": {
+   "ro": "Cabral ajunge la Calicut, în India"
+  },
+  "2026-09-13/Ögedei_Khan": {
+   "ro": "Ögedei devine mare han al mongolilor"
+  },
+  "2026-09-14/Calendar_(New_Style)_Act_1750": {
+   "ro": "Marea Britanie sare peste unsprezece zile din calendar"
+  },
+  "2026-09-14/Dante_Alighieri": {
+   "ro": "Moare Dante Alighieri, autorul „Divinei Comedii”"
+  },
+  "2026-09-14/French_invasion_of_Russia": {
+   "ro": "Napoleon intră în Moscova, iar orașul ia foc"
+  },
+  "2026-09-14/Harun_al-Rashid": {
+   "ro": "Harun al-Rașid devine calif"
+  },
+  "2026-09-14/John_Harvard": {
+   "ro": "Averea lui John Harvard întemeiază Colegiul Harvard"
+  },
+  "2026-09-15/Battle_of_Pyongyang_(1894)": {
+   "ro": "Japonezii înving la Phenian"
+  },
+  "2026-09-15/Declaration_of_the_Rights_of_Woman_and_of_the_Female_Citizen": {
+   "ro": "Olympe de Gouges publică „Declarația drepturilor femeii”"
+  },
+  "2026-09-15/Grande_Armée": {
+   "ro": "Marea Armată a lui Napoleon ocupă Kremlinul"
+  },
+  "2026-09-15/HMS_Beagle": {
+   "ro": "Darwin ajunge în Galápagos cu nava Beagle"
+  },
+  "2026-09-15/Liverpool_and_Manchester_Railway": {
+   "ro": "Liverpool–Manchester, prima cale ferată între două orașe"
+  },
+  "2026-09-16/General_Motors": {
+   "ro": "Se înființează General Motors"
+  },
+  "2026-09-16/Grito_de_Dolores": {
+   "ro": "Strigătul lui Hidalgo pornește lupta pentru independența Mexicului"
+  },
+  "2026-09-16/M._S._Subbulakshmi": {
+   "ro": "Se naște cântăreața M.S. Subbulakshmi"
+  },
+  "2026-09-16/Mayflower": {
+   "ro": "Mayflower pleacă spre Lumea Nouă"
+  },
+  "2026-09-16/Nathan_Mayer_Rothschild": {
+   "ro": "Se naște bancherul Nathan Rothschild"
+  },
+  "2026-09-17/Antonie_van_Leeuwenhoek": {
+   "ro": "Leeuwenhoek descrie lumea văzută la microscop"
+  },
+  "2026-09-17/Battle_of_Antietam": {
+   "ro": "Antietam, cea mai sângeroasă zi, îl oprește pe Lee"
+  },
+  "2026-09-17/Boston": {
+   "ro": "Puritanii întemeiază Bostonul"
+  },
+  "2026-09-17/Harriet_Tubman": {
+   "ro": "Harriet Tubman evadează prima dată din sclavie"
+  },
+  "2026-09-17/Presidio_of_San_Francisco": {
+   "ro": "Se întemeiază fortul Presidio din San Francisco"
+  },
+  "2026-09-18/Battle_of_Chrysopolis": {
+   "ro": "Constantin îl învinge pe Licinius și unește Imperiul Roman"
+  },
+  "2026-09-18/Domitian": {
+   "ro": "Împăratul Domițian e asasinat, iar Nerva urcă pe tron"
+  },
+  "2026-09-18/Harald_Hardrada": {
+   "ro": "Harald Hardrada, regele viking, debarcă în Anglia"
+  },
+  "2026-09-18/The_New_York_Times": {
+   "ro": "Apare primul număr din New York Times"
+  },
+  "2026-09-18/United_States_Capitol": {
+   "ro": "George Washington pune piatra de temelie a Capitoliului"
+  },
+  "2026-09-19/Battle_of_Megiddo_(1918)": {
+   "ro": "Britanicii îi zdrobesc pe otomani la Megiddo"
+  },
+  "2026-09-19/James_A._Garfield": {
+   "ro": "Moare președintele James A. Garfield, rănit într-un atentat"
+  },
+  "2026-09-19/Siege_of_Damascus_(634)": {
+   "ro": "Khalid ibn al-Walid cucerește Damascul"
+  },
+  "2026-09-19/Siege_of_Paris_(1870–1871)": {
+   "ro": "Începe asediul Parisului"
+  },
+  "2026-09-19/Women's_suffrage_in_New_Zealand": {
+   "ro": "Noua Zeelandă, prima țară unde votează femeile"
+  },
+  "2026-09-20/Arthur,_Prince_of_Wales": {
+   "de": "Arthur, der Erbe der Tudors, wird geboren",
+   "en": "Arthur, Heir of the Tudors, Is Born",
+   "es": "Nace Arturo, heredero de los Tudor",
+   "fr": "Naissance d’Arthur, héritier des Tudors",
+   "ro": "Se naște prințul Arthur, moștenitorul tronului Angliei"
+  },
+  "2026-09-20/Battle_of_Fulford": {
+   "ro": "Harald Hardrada învinge la Fulford"
+  },
+  "2026-09-20/Ibn_Taymiyyah": {
+   "ro": "Moare Ibn Taymiyyah"
+  },
+  "2026-09-20/Mikhail_of_Chernigov": {
+   "ro": "Prințul Mihail de Cernigov, ucis de mongoli"
+  },
+  "2026-09-21/Charles_V,_Holy_Roman_Emperor": {
+   "ro": "Moare Carol Quintul"
+  },
+  "2026-09-21/Flavius_Aetius": {
+   "ro": "Valentinian al III-lea îl ucide pe generalul Aetius"
+  },
+  "2026-09-21/Frederick_III,_Holy_Roman_Emperor": {
+   "ro": "Se naște Frederic al III-lea, primul împărat habsburg"
+  },
+  "2026-09-21/Girolamo_Savonarola": {
+   "de": "Savonarola wird geboren",
+   "ro": "Se naște Savonarola"
+  },
+  "2026-09-21/Hong_Taiji": {
+   "ro": "Moare Hong Taiji, întemeietorul dinastiei Qing"
+  },
+  "2026-09-22/He_Jin": {
+   "ro": "He Jin e asasinat, iar dinastia Han se prăbușește"
+  },
+  "2026-09-22/Michael_Faraday": {
+   "ro": "Se naște Michael Faraday"
+  },
+  "2026-09-22/Nathan_Hale": {
+   "ro": "Nathan Hale, spionul american, e spânzurat"
+  },
+  "2026-09-22/Queen_Victoria": {
+   "ro": "Regina Victoria depășește toate domniile britanice de până atunci"
+  },
+  "2026-09-23/Augustus": {
+   "ro": "Se naște Augustus, primul împărat al Romei"
+  },
+  "2026-09-23/Concordat_of_Worms": {
+   "ro": "Concordatul de la Worms încheie lupta pentru învestitură"
+  },
+  "2026-09-23/Kublai_Khan": {
+   "ro": "Se naște Kublai Han"
+  },
+  "2026-09-23/Neptune": {
+   "ro": "Planeta Neptun e găsită exact unde fusese calculată"
+  },
+  "2026-09-24/Gerolamo_Cardano": {
+   "ro": "Se naște matematicianul Gerolamo Cardano"
+  },
+  "2026-09-24/Isabeau_of_Bavaria": {
+   "ro": "Moare Isabela de Bavaria, regina Franței"
+  },
+  "2026-09-24/Michael_III": {
+   "ro": "Vasile I îl ucide pe împăratul bizantin Mihail al III-lea"
+  },
+  "2026-09-24/Pepin_the_Short": {
+   "ro": "Moare Pepin cel Scurt"
+  },
+  "2026-09-24/Second_Council_of_Nicaea": {
+   "ro": "Se deschide al Doilea Conciliu de la Niceea"
+  },
+  "2026-09-25/Battle_of_Nicopolis": {
+   "ro": "Bătălia de la Nicopole: Baiazid I îi zdrobește pe cruciați"
+  },
+  "2026-09-25/Battle_of_Stamford_Bridge": {
+   "ro": "Stamford Bridge: Harold îl învinge pe Harald Hardrada"
+  },
+  "2026-09-25/Peace_of_Augsburg": {
+   "ro": "Pacea de la Augsburg îi recunoaște pe luterani"
+  },
+  "2026-09-25/United_States_Bill_of_Rights": {
+   "ro": "Congresul SUA adoptă Declarația Drepturilor"
+  },
+  "2026-09-25/Vasco_Núñez_de_Balboa": {
+   "ro": "Balboa zărește Pacificul"
+  },
+  "2026-09-26/Battle_of_Maritsa": {
+   "ro": "Otomanii înving pe Marița"
+  },
+  "2026-09-26/Francis_Drake": {
+   "de": "Francis Drake kehrt von seiner Weltumsegelung zurück",
+   "en": "Francis Drake Returns from His Voyage Around the World",
+   "es": "Francis Drake regresa de dar la vuelta al mundo",
+   "fr": "Francis Drake revient de son tour du monde",
+   "ro": "Francis Drake se întoarce din jurul lumii"
+  },
+  "2026-09-26/Glorious_Revolution": {
+   "ro": "Amsterdamul îl susține pe William de Orania"
+  },
+  "2026-09-26/Ivan_Pavlov": {
+   "ro": "Se naște Ivan Pavlov"
+  },
+  "2026-09-26/Margaret,_Maid_of_Norway": {
+   "ro": "Moare Margareta, copila care mergea să fie regina Scoției"
+  },
+  "2026-09-27/Jean-François_Champollion": {
+   "ro": "Champollion descifrează hieroglifele"
+  },
+  "2026-09-27/Locomotion_No._1": {
+   "ro": "Locomotion nr. 1 trage primul tren cu călători"
+  },
+  "2026-09-27/Stockton_and_Darlington_Railway": {
+   "ro": "Se deschide în Anglia prima cale ferată publică cu aburi"
+  },
+  "2026-09-28/Confucius": {
+   "ro": "Se naște Confucius"
+  },
+  "2026-09-28/Juan_Rodríguez_Cabrillo": {
+   "ro": "Cabrillo ajunge la San Diego, primul european în California"
+  },
+  "2026-09-28/Pompey": {
+   "ro": "Pompei e asasinat în Egipt"
+  },
+  "2026-09-28/Rabbi_Akiva": {
+   "ro": "Rabinul Akiva, martir al răscoalei lui Bar Kohba"
+  },
+  "2026-09-29/Metropolitan_Police": {
+   "de": "London bekommt die erste moderne Polizei",
+   "en": "London Puts the First Modern Police on Its Streets",
+   "es": "Londres estrena la primera policía moderna",
+   "fr": "Londres met en place la première police moderne",
+   "ro": "Londra își scoate pe străzi prima poliție modernă"
+  },
+  "2026-09-30/1139_Ganja_earthquake": {
+   "ro": "Un cutremur devastează Caucazul (1139)"
+  },
+  "2026-09-30/Henry_IV_of_England": {
+   "ro": "Henric al IV-lea ia coroana lui Richard al II-lea"
+  },
+  "2026-09-30/Jerome": {
+   "ro": "Moare Sfântul Ieronim, traducătorul Bibliei"
+  },
+  "2026-09-30/Ostrogoths": {
+   "ro": "Ostrogoții lui Teodoric îl înving pe Odoacru"
+  },
+  "2026-09-30/Suleiman_the_Magnificent": {
+   "ro": "Soliman Magnificul urcă pe tronul otoman"
+  },
+  "2026-10-01/Congress_of_Vienna": {
+   "ro": "Congresul de la Viena reașază Europa după Napoleon"
+  },
+  "2026-10-01/Legislative_Assembly_(France)": {
+   "ro": "Se întrunește Adunarea Legislativă a Franței"
+  },
+  "2026-10-01/Stanford_University": {
+   "ro": "Se deschide Universitatea Stanford"
+  },
+  "2026-10-01/Third_Treaty_of_San_Ildefonso": {
+   "ro": "Spania îi dă înapoi Franței Louisiana"
+  },
+  "2026-10-01/Yosemite_National_Park": {
+   "ro": "Se înființează Parcul Național Yosemite"
+  },
+  "2026-10-02/John_André": {
+   "ro": "Spionul britanic John André e executat"
+  },
+  "2026-10-02/Julius_Caesar": {
+   "ro": "Cezar ajunge în Egipt și află că Pompei a murit"
+  },
+  "2026-10-02/Saladin": {
+   "ro": "Saladin cucerește Ierusalimul"
+  },
+  "2026-10-02/Siege_of_Kazan": {
+   "ro": "Rușii cuceresc Kazanul"
+  },
+  "2026-10-02/United_States_Bill_of_Rights": {
+   "ro": "Declarația Drepturilor e trimisă statelor spre ratificare"
+  },
+  "2026-10-03/Edgar_Allan_Poe": {
+   "ro": "Edgar Allan Poe e găsit delirând, cu patru zile înainte de moarte"
+  },
+  "2026-10-03/Gallic_Wars": {
+   "ro": "Vercingetorix i se predă lui Cezar"
+  },
+  "2026-10-03/Liberators'_civil_war": {
+   "ro": "Începe bătălia de la Filipi, împotriva asasinilor lui Cezar"
+  },
+  "2026-10-03/Siege_of_Leiden": {
+   "ro": "Olandezii scapă Leidenul de asediu"
+  },
+  "2026-10-03/Thanksgiving_(United_States)": {
+   "ro": "Lincoln face din Ziua Recunoștinței o sărbătoare națională"
+  },
+  "2026-10-04/13_Vendémiaire": {
+   "ro": "Tunurile lui Napoleon opresc răscoala din 13 vendémiaire"
+  },
+  "2026-10-04/Battle_of_Lake_Poyang": {
+   "ro": "Lacul Poyang, una dintre cele mai mari bătălii navale din istorie"
+  },
+  "2026-10-04/Crimean_War": {
+   "ro": "Începe Războiul Crimeei"
+  },
+  "2026-10-04/Red_Turban_Rebellions": {
+   "ro": "Zhu Yuanzhang învinge pe lacul Poyang"
+  },
+  "2026-10-04/Sputnik_1": {
+   "ro": "Sputnik 1, primul satelit al omenirii"
+  },
+  "2026-10-05/Denis_Diderot": {
+   "ro": "Se naște Denis Diderot, omul din spatele Enciclopediei"
+  },
+  "2026-10-05/Louis_Lumière": {
+   "ro": "Se naște Louis Lumière, pionierul cinematografului"
+  },
+  "2026-10-05/Robert_H._Goddard": {
+   "ro": "Se naște Robert Goddard, părintele rachetelor moderne"
+  },
+  "2026-10-05/Women's_March_on_Versailles": {
+   "ro": "Femeile Parisului iau cu asalt Versailles-ul"
+  },
+  "2026-10-05/Wright_Flyer_III": {
+   "ro": "Frații Wright zboară 39 de kilometri, un record"
+  },
+  "2026-10-06/Battle_of_Forts_Clinton_and_Montgomery": {
+   "es": "Los británicos toman los fuertes Clinton y Montgomery",
+   "ro": "Britanicii cuceresc forturile Clinton și Montgomery"
+  },
+  "2026-10-06/Bosnian_crisis": {
+   "es": "Austria-Hungría se anexiona Bosnia",
+   "ro": "Austro-Ungaria anexează Bosnia"
+  },
+  "2026-10-06/Charles_Stewart_Parnell": {
+   "es": "Muere Charles Stewart Parnell, líder del autogobierno irlandés",
+   "ro": "Moare Charles Stewart Parnell, liderul autonomiei irlandeze"
+  },
+  "2026-10-06/Euridice_(Peri)": {
+   "de": "„Euridice“, die älteste erhaltene Oper, erklingt in Florenz",
+   "en": "‘Euridice’, the Oldest Surviving Opera, Is Heard in Florence",
+   "es": "«Eurídice», la ópera más antigua que se conserva, suena en Florencia",
+   "fr": "« Euridice », le plus ancien opéra conservé, est joué à Florence",
+   "ro": "„Euridice”, cea mai veche operă păstrată, se cântă la Florența"
+  },
+  "2026-10-06/George_Westinghouse": {
+   "es": "Nace George Westinghouse, inventor del freno de aire",
+   "ro": "Se naște George Westinghouse, inventatorul frânei cu aer"
+  },
+  "2026-10-07/Elizabeth_of_Luxembourg": {
+   "ro": "Se naște Elisabeta de Luxemburg"
+  },
+  "2026-10-07/Ezzelino_III_da_Romano": {
+   "de": "Ezzelino da Romano, der Tyrann Oberitaliens, stirbt",
+   "en": "Ezzelino da Romano, Tyrant of Northern Italy, Dies",
+   "es": "Muere Ezzelino da Romano, tirano del norte de Italia",
+   "fr": "Mort d’Ezzelino da Romano, tyran de l’Italie du Nord",
+   "ro": "Moare Ezzelino da Romano, tiranul din nordul Italiei"
+  },
+  "2026-10-07/Hebrew_calendar": {
+   "ro": "Începutul calendarului ebraic"
+  },
+  "2026-10-07/List_of_Fatimid_caliphs": {
+   "ro": "Califul fatimid al-Amir e asasinat"
+  },
+  "2026-10-07/Uppsala_University": {
+   "de": "Die Universität Uppsala wird gegründet, Schwedens erste",
+   "es": "Nace la universidad de Upsala, la primera de Suecia",
+   "fr": "L’université d’Uppsala ouvre, la première de Suède",
+   "ro": "Se deschide Universitatea din Uppsala, prima din Suedia"
+  },
+  "2026-10-08/Council_of_Chalcedon": {
+   "ro": "Se deschide Conciliul de la Calcedon"
+  },
+  "2026-10-08/Great_Chicago_Fire": {
+   "ro": "Marele incendiu din Chicago"
+  },
+  "2026-10-08/Great_Stand_on_the_Ugra_River": {
+   "de": "Iwan III. hält die Große Horde auf, Moskau wird frei",
+   "en": "Ivan III Holds Back the Great Horde and Frees Moscow",
+   "es": "Iván III frena a la Gran Horda y libera Moscú",
+   "fr": "Ivan III arrête la Grande Horde et libère Moscou",
+   "ro": "Ivan al III-lea scapă Moscova de jugul tătar"
+  },
+  "2026-10-08/Second_Opium_War": {
+   "ro": "Incidentul Arrow declanșează al Doilea Război al Opiumului"
+  },
+  "2026-10-08/Stephenson's_Rocket": {
+   "ro": "„Racheta” lui Stephenson câștigă la Rainhill"
+  },
+  "2026-10-09/Antonie_van_Leeuwenhoek": {
+   "ro": "Leeuwenhoek descrie primele „animalcule” văzute la microscop"
+  },
+  "2026-10-09/Carloman_I": {
+   "ro": "Carol cel Mare devine rege al francilor"
+  },
+  "2026-10-09/Kepler's_Supernova": {
+   "ro": "Supernova lui Kepler luminează cerul (1604)"
+  },
+  "2026-10-09/Universal_Postal_Union": {
+   "ro": "Se înființează Uniunea Poștală Universală"
+  },
+  "2026-10-09/Wuchang_Uprising": {
+   "ro": "O bombă explodată din greșeală pornește revoluția chineză (1911)"
+  },
+  "2026-10-10/Abel_Tasman": {
+   "ro": "Moare exploratorul Abel Tasman"
+  },
+  "2026-10-10/Battle_of_Karbala": {
+   "ro": "Husayn moare la Karbala, iar islamul se desparte"
+  },
+  "2026-10-10/Battle_of_Tours": {
+   "ro": "Carol Martel îi oprește pe arabi la Poitiers"
+  },
+  "2026-10-10/Germanicus": {
+   "ro": "Moare generalul roman Germanicus, poate otrăvit"
+  },
+  "2026-10-10/Great_Hurricane_of_1780": {
+   "ro": "Marele uragan din 1780 lovește Caraibele"
+  },
+  "2026-10-11/Battle_of_Valcour_Island": {
+   "ro": "Insula Valcour: o flotă mică îi oprește pe britanici"
+  },
+  "2026-10-11/Morant_Bay_rebellion": {
+   "ro": "Răscoala de la Morant Bay, în Jamaica"
+  },
+  "2026-10-11/Sack_of_Wexford": {
+   "ro": "Armata lui Cromwell jefuiește Wexfordul"
+  },
+  "2026-10-11/Second_Boer_War": {
+   "fr": "La seconde guerre des Boers commence",
+   "ro": "Începe al Doilea Război al Burilor"
+  },
+  "2026-10-11/Thích_Nhất_Hạnh": {
+   "ro": "Se naște Thích Nhất Hạnh, călugărul păcii"
+  },
+  "2026-10-12/Christopher_Columbus": {
+   "de": "Kolumbus landet auf San Salvador, einer Insel der Bahamas",
+   "en": "Columbus Lands on San Salvador, in the Bahamas",
+   "es": "Colón llega a San Salvador, en las Bahamas",
+   "fr": "Colomb débarque à San Salvador, aux Bahamas",
+   "ro": "Columb ajunge în America, pe insula San Salvador"
+  },
+  "2026-10-12/Cyrus_the_Great": {
+   "ro": "Cirus cel Mare cucerește Babilonul"
+  },
+  "2026-10-12/Jeanne_Geneviève_Garnerin": {
+   "ro": "Jeanne Garnerin, prima femeie care sare cu parașuta"
+  },
+  "2026-10-12/Oktoberfest": {
+   "ro": "Primul Oktoberfest, la München"
+  },
+  "2026-10-12/Theodore_Roosevelt": {
+   "ro": "Theodore Roosevelt îi dă Casei Albe numele de azi"
+  },
+  "2026-10-13/Claudius": {
+   "ro": "Moare Claudiu, iar Nero ajunge împărat"
+  },
+  "2026-10-13/Continental_Navy": {
+   "ro": "Se înființează marina americană"
+  },
+  "2026-10-13/Miracle_of_the_Sun": {
+   "en": "The Miracle of the Sun at Fátima",
+   "ro": "Miracolul Soarelui de la Fátima"
+  },
+  "2026-10-13/Whirlpool_Galaxy": {
+   "ro": "Messier descoperă galaxia Vârtej"
+  },
+  "2026-10-13/White_House": {
+   "ro": "Se pune piatra de temelie a Casei Albe"
+  },
+  "2026-10-14/Battle_of_Hastings": {
+   "ro": "Normanzii înving la Hastings"
+  },
+  "2026-10-14/Battle_of_Jena–Auerstedt": {
+   "ro": "Napoleon zdrobește Prusia la Jena și Auerstedt"
+  },
+  "2026-10-14/Dwight_D._Eisenhower": {
+   "ro": "Se naște Dwight Eisenhower"
+  },
+  "2026-10-14/George_Eastman": {
+   "ro": "George Eastman brevetează filmul fotografic flexibil"
+  },
+  "2026-10-14/Roundhay_Garden_Scene": {
+   "ro": "Louis Le Prince filmează primele imagini în mișcare"
+  },
+  "2026-10-15/Adoption_of_the_Gregorian_calendar": {
+   "de": "Der gregorianische Kalender tritt in Kraft",
+   "en": "The Gregorian Calendar Begins",
+   "es": "Entra en vigor el calendario gregoriano",
+   "fr": "Le calendrier grégorien entre en vigueur",
+   "ro": "Intră în vigoare calendarul gregorian"
+  },
+  "2026-10-15/Andreas_Vesalius": {
+   "ro": "Moare Vesalius, părintele anatomiei moderne"
+  },
+  "2026-10-15/Montgolfier_brothers": {
+   "ro": "Primul om care se ridică în aer cu balonul"
+  },
+  "2026-10-15/Napoleon": {
+   "ro": "Napoleon ajunge în exil pe Sfânta Elena"
+  },
+  "2026-10-15/Siege_of_Vienna_(1529)": {
+   "ro": "Otomanii sunt respinși la Viena"
+  },
+  "2026-10-16/Abd_al-Rahman_III": {
+   "ro": "Abd al-Rahman al III-lea devine calif al Cordobei"
+  },
+  "2026-10-16/Battle_of_Leipzig": {
+   "es": "Leipzig: la «batalla de las Naciones» derrumba el imperio de Napoleón",
+   "fr": "Leipzig : la « bataille des Nations » brise l’empire de Napoléon",
+   "ro": "„Bătălia Națiunilor” de la Leipzig îl înfrânge pe Napoleon"
+  },
+  "2026-10-16/Battle_of_Ulm": {
+   "ro": "Napoleon încercuiește armata austriacă la Ulm"
+  },
+  "2026-10-16/William_Rowan_Hamilton": {
+   "ro": "Hamilton descoperă cuaternionii"
+  },
+  "2026-10-16/Wu_Zetian": {
+   "ro": "Wu Zetian, singura femeie împărat a Chinei, urcă pe tron"
+  },
+  "2026-10-17/Kepler's_Supernova": {
+   "ro": "Kepler observă supernova din 1604"
+  },
+  "2026-10-17/List_of_regicides_of_Charles_I_of_England": {
+   "ro": "Londra îi execută pe cei care l-au condamnat pe Carol I"
+  },
+  "2026-10-17/Siege_of_Yorktown": {
+   "es": "Cornwallis se rinde en Yorktown",
+   "ro": "Cornwallis capitulează la Yorktown"
+  },
+  "2026-10-17/Treaty_of_Campo_Formio": {
+   "ro": "Tratatul de la Campo Formio redesenează Europa"
+  },
+  "2026-10-17/Wu_Zetian": {
+   "ro": "Wu Zetian proclamă dinastia Zhou"
+  },
+  "2026-10-18/1356_Basel_earthquake": {
+   "ro": "Cutremurul din Basel (1356)"
+  },
+  "2026-10-18/Battle_of_Assandun": {
+   "ro": "Danezii înving la Assandun, iar Cnut ia Anglia"
+  },
+  "2026-10-18/Battle_of_Dyrrhachium_(1081)": {
+   "ro": "Normanzii înving Bizanțul la Dyrrhachium"
+  },
+  "2026-10-18/Church_of_the_Holy_Sepulchre": {
+   "ro": "Califul fatimid dărâmă Biserica Sfântului Mormânt"
+  },
+  "2026-10-18/Zhu_Xi": {
+   "ro": "Se naște filozoful chinez Zhu Xi"
+  },
+  "2026-10-19/Ferdinand_II_of_Aragon": {
+   "de": "Ferdinand von Aragón heiratet Isabella von Kastilien",
+   "en": "Ferdinand of Aragon Marries Isabella of Castile",
+   "es": "Fernando de Aragón se casa con Isabel de Castilla",
+   "fr": "Ferdinand d’Aragon épouse Isabelle de Castille",
+   "ro": "Ferdinand de Aragon se căsătorește cu Isabela a Castiliei"
+  },
+  "2026-10-19/French_invasion_of_Russia": {
+   "ro": "Napoleon începe retragerea din Moscova"
+  },
+  "2026-10-19/Max_Planck": {
+   "ro": "Planck deschide drumul fizicii cuantice"
+  },
+  "2026-10-19/Pennsylvania_Gazette": {
+   "ro": "Zmeul lui Franklin îmblânzește fulgerul"
+  },
+  "2026-10-20/Charles_VI,_Holy_Roman_Emperor": {
+   "ro": "Moare împăratul Carol al VI-lea"
+  },
+  "2026-10-20/Continental_Association": {
+   "ro": "Coloniile americane hotărăsc să boicoteze mărfurile britanice"
+  },
+  "2026-10-20/Fernando_Álvarez_de_Toledo,_3rd_Duke_of_Alba": {
+   "ro": "Ducele de Alba îi învinge pe răsculații olandezi (1568)"
+  },
+  "2026-10-20/Klaus_Störtebeker": {
+   "ro": "Piratul Klaus Störtebeker e executat la Hamburg"
+  },
+  "2026-10-20/Louisiana_Purchase": {
+   "ro": "Senatul SUA aprobă cumpărarea Louisianei"
+  },
+  "2026-10-21/Battle_of_Civetot": {
+   "ro": "Cruciada Săracilor, nimicită la Civetot"
+  },
+  "2026-10-21/Battle_of_Sekigahara": {
+   "ro": "Tokugawa Ieyasu câștigă la Sekigahara"
+  },
+  "2026-10-21/Florence_Nightingale": {
+   "ro": "Florence Nightingale pleacă în Războiul Crimeei"
+  },
+  "2026-10-21/Portland_cement": {
+   "ro": "Cimentul Portland e brevetat"
+  },
+  "2026-10-21/Warren_G._Harding": {
+   "ro": "Președintele Harding condamnă linșajele"
+  },
+  "2026-10-22/André-Jacques_Garnerin": {
+   "ro": "Garnerin sare cu parașuta deasupra Parisului"
+  },
+  "2026-10-22/Emperor_Kanmu": {
+   "ro": "Capitala Japoniei se mută la Kyoto"
+  },
+  "2026-10-22/Incandescent_light_bulb": {
+   "ro": "Edison testează primul bec practic"
+  },
+  "2026-10-22/International_Meridian_Conference": {
+   "ro": "Meridianul zero e stabilit la Greenwich"
+  },
+  "2026-10-22/Russian_Empire": {
+   "ro": "Petru cel Mare proclamă Imperiul Rus"
+  },
+  "2026-10-23/Alberto_Santos-Dumont": {
+   "ro": "Santos-Dumont zboară cu motor la Paris"
+  },
+  "2026-10-23/Battle_of_Edgehill": {
+   "ro": "Edgehill, prima mare bătălie a Războiului Civil Englez"
+  },
+  "2026-10-23/Liberators'_civil_war": {
+   "ro": "Antoniu și Octavian îl înving pe Brutus la Filipi"
+  },
+  "2026-10-23/Meiji_Restoration": {
+   "ro": "Începe era Meiji în Japonia"
+  },
+  "2026-10-23/Second_Opium_War": {
+   "ro": "Britanicii bombardează Cantonul"
+  },
+  "2026-10-24/Annie_Edson_Taylor": {
+   "ro": "Annie Edson Taylor coboară Niagara într-un butoi"
+  },
+  "2026-10-24/Battle_of_Caporetto": {
+   "ro": "Caporetto: marea înfrângere a Italiei"
+  },
+  "2026-10-24/Peace_of_Westphalia": {
+   "ro": "Pacea Westfalică încheie Războiul de Treizeci de Ani"
+  },
+  "2026-10-24/Third_Partition_of_Poland": {
+   "ro": "Polonia dispare de pe hartă"
+  },
+  "2026-10-24/Wright_brothers": {
+   "ro": "Orville Wright planează aproape zece minute"
+  },
+  "2026-10-25/Dirk_Hartog": {
+   "ro": "Dirk Hartog lasă o farfurie de cositor pe coasta Australiei"
+  },
+  "2026-10-26/Saint_Petersburg_Soviet": {
+   "ro": "Primul Soviet al muncitorilor se întrunește la Sankt Petersburg"
+  },
+  "2026-10-27/Amsterdam": {
+   "ro": "Întemeierea legendară a Amsterdamului"
+  },
+  "2026-10-27/Constantine_the_Great": {
+   "ro": "Constantin vede crucea înaintea bătăliei de la Podul Milvius"
+  },
+  "2026-10-27/Fall_of_Berlin_(1806)": {
+   "ro": "Marea Armată a lui Napoleon intră în Berlin"
+  },
+  "2026-10-27/Philadelphia": {
+   "ro": "William Penn trasează străzile Philadelphiei"
+  },
+  "2026-10-27/Theodore_Roosevelt": {
+   "ro": "Se naște Theodore Roosevelt, viitor președinte al SUA"
+  },
+  "2026-10-28/Battle_of_the_Milvian_Bridge": {
+   "es": "Constantino derrota a Majencio en el puente Milvio",
+   "ro": "Constantin îl învinge pe Maxențiu la Podul Milvius"
+  },
+  "2026-10-28/Beijing": {
+   "ro": "Beijingul devine capitala dinastiei Ming, odată cu Orașul Interzis"
+  },
+  "2026-10-28/Christopher_Columbus": {
+   "ro": "Columb ajunge în Cuba și crede că e Japonia"
+  },
+  "2026-10-28/Ferdinand_Magellan": {
+   "ro": "Magellan intră în strâmtoarea care îi va purta numele"
+  },
+  "2026-10-28/Statue_of_Liberty": {
+   "ro": "Președintele Cleveland inaugurează Statuia Libertății"
+  },
+  "2026-10-29/Battle_of_Mbwila": {
+   "ro": "Bătălia de la Mbwila: cade António I, regele Kongoului"
+  },
+  "2026-10-29/Conradin": {
+   "ro": "Conradin, ultimul Hohenstaufen, decapitat la Napoli"
+  },
+  "2026-10-29/Constantine_the_Great": {
+   "ro": "Constantin intră triumfător în Roma"
+  },
+  "2026-10-29/Walter_Raleigh": {
+   "ro": "Sir Walter Raleigh, executat pentru trădare la Londra"
+  },
+  "2026-10-30/Arthur_Scherbius": {
+   "ro": "Se naște Arthur Scherbius, inventatorul mașinii Enigma"
+  },
+  "2026-10-30/John_Adams": {
+   "ro": "Se naște John Adams, al doilea președinte al SUA"
+  },
+  "2026-10-30/Nat_Turner": {
+   "ro": "Nat Turner e prins, iar revolta lui ia sfârșit"
+  },
+  "2026-10-30/October_Manifesto": {
+   "ro": "Țarul Nicolae al II-lea semnează Manifestul din Octombrie"
+  },
+  "2026-10-30/Simón_Bolívar": {
+   "ro": "Simón Bolívar devine președintele celei de-a treia Republici a Venezuelei"
+  },
+  "2026-10-31/Agustín_de_Iturbide": {
+   "ro": "Iturbide încearcă să dizolve Congresul mexican (1822)"
+  },
+  "2026-10-31/Battle_of_Beersheba_(1917)": {
+   "ro": "Bătălia de la Beersheba: ultima mare șarjă de cavalerie"
+  },
+  "2026-10-31/Ninety-five_Theses": {
+   "ro": "Luther își afișează cele 95 de teze și pornește Reforma"
+  },
+  "2026-10-31/Romulus_Augustulus": {
+   "ro": "Romulus Augustulus, ultimul împărat roman din Apus, urcă pe tron"
+  },
+  "2026-10-31/Siege_of_Mecca_(683)": {
+   "ro": "Kaaba arde în timpul asediului de la Mecca (683)"
+  },
+  "2026-11-01/1755_Lisbon_earthquake": {
+   "ro": "Un cutremur și un tsunami distrug Lisabona"
+  },
+  "2026-11-01/Empress_Matilda": {
+   "ro": "Împărăteasa Matilda pierde tronul Angliei în fața lui Ștefan"
+  },
+  "2026-11-01/Pope_Julius_II": {
+   "ro": "Cardinalul Giuliano della Rovere devine papa Iuliu al II-lea"
+  },
+  "2026-11-01/Strait_of_Magellan": {
+   "ro": "Flota lui Magellan găsește strâmtoarea dintre Atlantic și Pacific"
+  },
+  "2026-11-01/War_of_the_Third_Coalition": {
+   "ro": "Napoleon invadează Austria: începe Războiul celei de-a Treia Coaliții"
+  },
+  "2026-11-02/Capture_of_Mannheim": {
+   "ro": "Trupele lui Tilly cuceresc Mannheimul în Războiul de Treizeci de Ani"
+  },
+  "2026-11-02/Henry_Stafford,_2nd_Duke_of_Buckingham": {
+   "ro": "Ducele de Buckingham e executat (1483)"
+  },
+  "2026-11-02/Mahmud_of_Ghazni": {
+   "ro": "Se naște Mahmud din Ghazni, viitor cuceritor al nordului Indiei"
+  },
+  "2026-11-02/Plymouth_Colony": {
+   "ro": "Miliția din Plymouth atacă tribul Narragansett (1675)"
+  },
+  "2026-11-02/Scilly_naval_disaster_of_1707": {
+   "ro": "Dezastrul din Scilly: patru nave de război se scufundă (1707)"
+  },
+  "2026-11-03/Acts_of_Supremacy": {
+   "ro": "Henric al VIII-lea se declară capul Bisericii Angliei"
+  },
+  "2026-11-03/Battle_of_Vyazma": {
+   "ro": "Marea Armată a lui Napoleon, zdrobită la Viazma"
+  },
+  "2026-11-03/Fashoda_Incident": {
+   "ro": "Se încheie criza de la Fașoda: Franța își retrage trupele"
+  },
+  "2026-11-03/German_Revolution_of_1918–1919": {
+   "ro": "Revolta marinarilor din Kiel declanșează Revoluția Germană"
+  },
+  "2026-11-03/Panama": {
+   "ro": "Panama se desprinde de Columbia, cu sprijinul SUA"
+  },
+  "2026-11-04/Christopher_Columbus": {
+   "ro": "Columb ajunge în Insulele Leeward, în a doua călătorie"
+  },
+  "2026-11-04/City_and_South_London_Railway": {
+   "ro": "Londra deschide primul metrou electric de adâncime"
+  },
+  "2026-11-04/Howard_Carter": {
+   "ro": "Howard Carter găsește intrarea în mormântul lui Tutankhamon"
+  },
+  "2026-11-04/James_Young_Simpson": {
+   "ro": "James Young Simpson folosește cloroformul ca anestezic"
+  },
+  "2026-11-04/Ruth_Handler": {
+   "ro": "Ruth Handler, cofondatoarea Mattel și mama păpușii Barbie"
+  },
+  "2026-11-05/George_B._Selden": {
+   "ro": "Selden obține primul brevet american pentru automobil"
+  },
+  "2026-11-05/Gunpowder_Plot": {
+   "es": "Fracasa la conspiración de la pólvora: detienen a Guy Fawkes",
+   "ro": "Complotul prafului de pușcă eșuează: Guy Fawkes e arestat"
+  },
+  "2026-11-05/Guy_Fawkes": {
+   "ro": "Guy Fawkes, prins și executat după eșecul complotului"
+  },
+  "2026-11-05/James_Clerk_Maxwell": {
+   "ro": "Moare fizicianul James Clerk Maxwell"
+  },
+  "2026-11-05/Second_Battle_of_Panipat": {
+   "ro": "Akbar câștigă a doua bătălie de la Panipat"
+  },
+  "2026-11-06/1900_United_States_presidential_election": {
+   "ro": "McKinley e reales, iar Roosevelt devine vicepreședinte"
+  },
+  "2026-11-06/Umar": {
+   "de": "Kalif Umar wird beim Gebet ermordet",
+   "en": "Caliph Umar Is Assassinated at Prayer",
+   "es": "El califa Úmar es asesinado mientras reza",
+   "fr": "Le calife Omar est assassiné pendant la prière",
+   "ro": "Califul Umar, asasinat în timpul rugăciunii"
+  },
+  "2026-11-07/Christopher_Columbus": {
+   "ro": "Columb se întoarce în Spania din a patra călătorie"
+  },
+  "2026-11-07/Elizabeth_Stuart,_Queen_of_Bohemia": {
+   "ro": "Elizabeth Stuart, „Regina de iarnă”, e încoronată în Boemia"
+  },
+  "2026-11-07/Ensisheim_meteorite": {
+   "ro": "La Ensisheim cade un meteorit, primul consemnat în scris"
+  },
+  "2026-11-07/Lam_Sơn_uprising": {
+   "ro": "Răsculații din Lam Sơn înving armata Ming"
+  },
+  "2026-11-07/Ögedei_Khan": {
+   "ro": "Se naște Ögedei, viitorul mare han al mongolilor"
+  },
+  "2026-11-08/Duns_Scotus": {
+   "ro": "Moare filozoful Duns Scotus"
+  },
+  "2026-11-08/Hernán_Cortés": {
+   "ro": "Cortés intră în Tenochtitlán, capitala aztecă"
+  },
+  "2026-11-08/Louis_VIII_of_France": {
+   "ro": "Moare Ludovic al VIII-lea al Franței"
+  },
+  "2026-11-08/Pacification_of_Ghent": {
+   "ro": "Pacificarea de la Gent unește provinciile olandeze împotriva Spaniei"
+  },
+  "2026-11-08/Republic_of_Venice": {
+   "ro": "Veneția își mută sticlarii pe insula Murano"
+  },
+  "2026-11-09/Battle_of_Fujigawa": {
+   "ro": "Atacul de noapte de la Fujigawa deschide calea primului shogunat"
+  },
+  "2026-11-09/Coup_of_18_Brumaire": {
+   "ro": "18 Brumar: Napoleon ia puterea în Franța"
+  },
+  "2026-11-09/Mary_Jane_Kelly": {
+   "ro": "Mary Jane Kelly, ultima victimă a lui Jack Spintecătorul"
+  },
+  "2026-11-09/Russian_invasion_of_Manchuria": {
+   "ro": "Rusia trimite 100.000 de soldați în Manciuria"
+  },
+  "2026-11-09/Stockholm_Bloodbath": {
+   "ro": "Baia de sânge de la Stockholm aprinde răscoala suedezilor"
+  },
+  "2026-11-10/Battle_of_Varna": {
+   "ro": "Otomanii înving la Varna, iar regele Poloniei cade în luptă"
+  },
+  "2026-11-10/Henry_Morton_Stanley": {
+   "ro": "Stanley îl găsește pe Livingstone în Africa"
+  },
+  "2026-11-10/Martin_Luther": {
+   "ro": "Se naște Martin Luther, viitorul reformator"
+  },
+  "2026-11-10/United_States_Marine_Corps": {
+   "ro": "Se înființează Corpul Pușcașilor Marini al SUA"
+  },
+  "2026-11-11/Armistice_of_11_November_1918": {
+   "ro": "Armistițiul e semnat: se termină Primul Război Mondial"
+  },
+  "2026-11-11/Gottfried_Wilhelm_Leibniz": {
+   "ro": "Leibniz prezintă calculul integral"
+  },
+  "2026-11-11/Haymarket_affair": {
+   "ro": "Bomba din Haymarket aprinde revolta muncitorilor"
+  },
+  "2026-11-11/Mayflower_Compact": {
+   "ro": "Pelerinii de pe Mayflower semnează primul lor pact de autoguvernare"
+  },
+  "2026-11-11/SN_1572": {
+   "ro": "Tycho Brahe observă o stea nouă pe cer: o supernovă"
+  },
+  "2026-11-12/Abdur_Rahman_Khan": {
+   "ro": "Linia Durand fixează granița dintre Afganistan și India britanică"
+  },
+  "2026-11-12/First_Balkan_War": {
+   "ro": "Regele George I intră în Salonicul eliberat după 482 de ani"
+  },
+  "2026-11-12/Leon_Trotsky": {
+   "ro": "Stalin preia puterea: Troțki e exclus din partid"
+  },
+  "2026-11-12/Pudge_Heffelfinger": {
+   "ro": "Pudge Heffelfinger, primul jucător de fotbal american plătit"
+  },
+  "2026-11-12/Robert_Falcon_Scott": {
+   "ro": "Trupurile expediției lui Scott, găsite în Antarctica"
+  },
+  "2026-11-13/Augustine_of_Hippo": {
+   "ro": "Se naște Augustin din Hipona"
+  },
+  "2026-11-13/Battle_of_Alnwick_(1093)": {
+   "ro": "Bătălia de la Alnwick: cade Malcolm al III-lea, regele Scoției"
+  },
+  "2026-11-13/Johann_Eck": {
+   "ro": "Se naște Johann Eck, teologul care îl va înfrunta pe Luther"
+  },
+  "2026-11-13/Malcolm_III_of_Scotland": {
+   "ro": "Moartea lui Malcolm al III-lea schimbă succesiunea la tronul Scoției"
+  },
+  "2026-11-13/Prince_Henry_the_Navigator": {
+   "ro": "Moare prințul Henric Navigatorul"
+  },
+  "2026-11-14/Alexander_the_Great": {
+   "ro": "Alexandru cel Mare e încoronat faraon al Egiptului"
+  },
+  "2026-11-14/Emperor_Taizu_of_Song": {
+   "ro": "Moare Taizu, întemeietorul dinastiei Song"
+  },
+  "2026-11-14/Great_Comet_of_1680": {
+   "ro": "Gottfried Kirch descoperă prima cometă văzută prin telescop"
+  },
+  "2026-11-14/Moby-Dick": {
+   "ro": "Apare „Moby-Dick”, viitor clasic american"
+  },
+  "2026-11-14/Nellie_Bly": {
+   "ro": "Nellie Bly pornește în jurul lumii, contra cronometru"
+  },
+  "2026-11-15/Albertus_Magnus": {
+   "ro": "Moare filozoful Albert cel Mare"
+  },
+  "2026-11-15/Growth_of_the_Old_Swiss_Confederacy": {
+   "ro": "Elvețienii îl înving pe Leopold I la Morgarten"
+  },
+  "2026-11-15/Johannes_Kepler": {
+   "ro": "Moare astronomul Johannes Kepler"
+  },
+  "2026-11-15/Spanish_conquest_of_the_Inca_Empire": {
+   "ro": "Pizarro îl capturează pe Atahualpa, împăratul incașilor"
+  },
+  "2026-11-15/William_III_of_England": {
+   "ro": "William de Orania debarcă la Brixham: începe Revoluția Glorioasă"
+  },
+  "2026-11-17/Charles_the_Fat": {
+   "ro": "Carol cel Gros e detronat, iar Arnulf ia tronul francilor de est"
+  },
+  "2026-11-17/Edmund_FitzAlan,_9th_Earl_of_Arundel": {
+   "ro": "Contele de Arundel e executat"
+  },
+  "2026-11-17/Emperor_Jomei": {
+   "de": "Jomei, Kaiser von Japan, stirbt",
+   "en": "Jomei, Emperor of Japan, Dies",
+   "es": "Muere Jomei, emperador de Japón",
+   "fr": "Mort de Jomei, empereur du Japon",
+   "ro": "Moare Jomei, împăratul Japoniei"
+  },
+  "2026-11-17/Sultanate_of_Sulu": {
+   "ro": "Sharif ul-Hāshim întemeiază Sultanatul Sulu"
+  },
+  "2026-11-18/Battle_of_Vertières": {
+   "ro": "Bătălia de la Vertières aduce independența Haitiului"
+  },
+  "2026-11-18/Christopher_Columbus": {
+   "ro": "Columb zărește Puerto Rico în a doua călătorie"
+  },
+  "2026-11-18/St._Peter's_Basilica": {
+   "es": "La nueva basílica de San Pedro es consagrada en Roma",
+   "ro": "Noua Bazilică Sfântul Petru e sfințită la Roma"
+  },
+  "2026-11-18/Standard_time": {
+   "ro": "America de Nord adoptă fusurile orare"
+  },
+  "2026-11-18/Visigoths": {
+   "ro": "Vizigoții lui Alaric invadează nordul Italiei"
+  },
+  "2026-11-19/Gettysburg_Address": {
+   "ro": "Lincoln rostește discursul de la Gettysburg"
+  },
+  "2026-11-19/Jay_Treaty": {
+   "ro": "Tratatul Jay liniștește relațiile dintre SUA și Marea Britanie"
+  },
+  "2026-11-19/Malik-Shah_I": {
+   "ro": "Moare sultanul selgiucid Malik-Șah I, iar imperiul se destramă"
+  },
+  "2026-11-19/St._Peter's_Basilica": {
+   "ro": "Bazilica Sfântul Petru, terminată și sfințită"
+  },
+  "2026-11-19/Tsarevich_Ivan_Ivanovich_of_Russia": {
+   "ro": "Ivan cel Groaznic își ucide moștenitorul"
+  },
+  "2026-11-20/American_Revolutionary_War": {
+   "ro": "Britanicii atacă Fort Lee, iar Washington se retrage"
+  },
+  "2026-11-20/Battle_of_Quiberon_Bay": {
+   "ro": "Hawke învinge la Quiberon și oprește invazia franceză"
+  },
+  "2026-11-20/Diocletian": {
+   "ro": "Dioclețian urcă pe tronul Romei"
+  },
+  "2026-11-20/Essex_(whaleship)": {
+   "ro": "Un cașalot scufundă nava Essex și inspiră „Moby-Dick”"
+  },
+  "2026-11-20/Zumbi": {
+   "ro": "Zumbi e executat: cade cea mai mare comunitate de sclavi fugari din Brazilia"
+  },
+  "2026-11-21/Albert_Einstein": {
+   "ro": "Einstein publică E=mc²"
+  },
+  "2026-11-21/Bloody_Sunday_(1920)": {
+   "ro": "Duminica Sângeroasă din Dublin: masacrul de la Croke Park"
+  },
+  "2026-11-21/Jean-François_Pilâtre_de_Rozier": {
+   "ro": "Primul zbor liber cu balonul, deasupra Parisului"
+  },
+  "2026-11-21/Mayflower_Compact": {
+   "ro": "Pelerinii semnează Pactul de pe Mayflower"
+  },
+  "2026-11-21/Thomas_Edison": {
+   "ro": "Edison anunță primul fonograf"
+  },
+  "2026-11-22/Ahmed_I": {
+   "ro": "Moare sultanul Ahmed I, ctitorul Moscheii Albastre"
+  },
+  "2026-11-22/Frederick_II,_Holy_Roman_Emperor": {
+   "es": "Federico II es coronado emperador por el papa Honorio III",
+   "ro": "Frederic al II-lea, încoronat împărat de papa Honoriu al III-lea"
+  },
+  "2026-11-22/Juan_Fernández_(explorer)": {
+   "ro": "Juan Fernández descoperă insulele care îi poartă numele"
+  },
+  "2026-11-22/Maurice_(emperor)": {
+   "ro": "Împăratul Mauriciu fuge din Constantinopol"
+  },
+  "2026-11-22/Pope_Clement_V": {
+   "ro": "Papa Clement al V-lea ordonă arestarea templierilor în toată Europa"
+  },
+  "2026-11-23/1733_slave_insurrection_on_St._John": {
+   "ro": "Sclavii de pe insula St. John se răscoală"
+  },
+  "2026-11-23/Battle_of_Chattanooga": {
+   "ro": "Începe bătălia de la Chattanooga"
+  },
+  "2026-11-23/James_VI_and_I": {
+   "ro": "Iacob al VI-lea al Scoției se însoară cu Ana a Danemarcei"
+  },
+  "2026-11-23/Siege_of_Seville": {
+   "ro": "Ferdinand al III-lea cucerește Sevilla"
+  },
+  "2026-11-23/Thespis": {
+   "ro": "Thespis urcă pe scenă: se naște teatrul occidental"
+  },
+  "2026-11-24/Abel_Tasman": {
+   "ro": "Abel Tasman zărește Țara lui Van Diemen, Tasmania de azi"
+  },
+  "2026-11-24/Battle_of_the_Indus": {
+   "ro": "Genghis Han câștigă bătălia de pe Indus"
+  },
+  "2026-11-24/Fourth_Crusade": {
+   "ro": "Cruciații jefuiesc orașul creștin Zara, în folosul Veneției"
+  },
+  "2026-11-24/On_the_Origin_of_Species": {
+   "ro": "Darwin publică „Despre originea speciilor”"
+  },
+  "2026-11-24/Scott_Joplin": {
+   "ro": "Se naște Scott Joplin, „regele ragtime-ului”"
+  },
+  "2026-11-25/Banff_National_Park": {
+   "ro": "Se înființează Parcul Național Banff, primul din Canada"
+  },
+  "2026-11-25/Battle_of_Montgisard": {
+   "ro": "Tânărul rege Balduin îl învinge pe Saladin la Montgisard"
+  },
+  "2026-11-25/Portuguese_conquest_of_Goa": {
+   "ro": "Portughezii cuceresc Goa, pentru 451 de ani"
+  },
+  "2026-11-25/Stanisław_August_Poniatowski": {
+   "ro": "Ultimul rege al Poloniei independente e silit să abdice"
+  },
+  "2026-11-25/White_Ship_disaster": {
+   "ro": "Naufragiul Corăbiei Albe: moare moștenitorul tronului Angliei"
+  },
+  "2026-11-26/Battle_of_Caishi": {
+   "ro": "Flota Song câștigă la Caishi și oprește armata Jin"
+  },
+  "2026-11-26/Charles_IV,_Holy_Roman_Emperor": {
+   "ro": "Carol al IV-lea e încoronat rege al Germaniei"
+  },
+  "2026-11-26/Isabella_I_of_Castile": {
+   "ro": "Moare Isabela I a Castiliei"
+  },
+  "2026-11-26/John_Harvard": {
+   "ro": "Averea lui John Harvard întemeiază primul colegiu din America"
+  },
+  "2026-11-26/Vlad_the_Impaler": {
+   "ro": "Vlad Țepeș îl învinge pe Basarab și își ia înapoi tronul"
+  },
+  "2026-11-27/Also_sprach_Zarathustra": {
+   "ro": "Premiera poemului „Așa grăit-a Zarathustra” de Richard Strauss"
+  },
+  "2026-11-27/Clovis_I": {
+   "ro": "Moare Clovis I, întemeietorul regatului franc"
+  },
+  "2026-11-27/Commodus": {
+   "ro": "Marcus Aurelius îl numește pe Commodus comandant al armatelor"
+  },
+  "2026-11-27/Jin–Song_wars": {
+   "ro": "Flota Song aruncă bombe incendiare cu catapulta"
+  },
+  "2026-11-27/Maurice_(emperor)": {
+   "ro": "Împăratul Mauriciu și fiii lui, executați de Phocas"
+  },
+  "2026-11-28/Ferdinand_Magellan": {
+   "ro": "Flota lui Magellan trece strâmtoarea și intră în Pacific"
+  },
+  "2026-11-28/Mongol_Empire": {
+   "ro": "Mongolii încep asediul Kievului"
+  },
+  "2026-11-28/Royal_Society": {
+   "ro": "Prima întâlnire a Societății Regale din Londra"
+  },
+  "2026-11-28/Skanderbeg": {
+   "ro": "Skanderbeg recucerește Kruja și ridică steagul împotriva otomanilor"
+  },
+  "2026-11-28/Women's_suffrage_in_New_Zealand": {
+   "ro": "Noua Zeelandă: primele alegeri din lume în care votează femeile"
+  },
+  "2026-11-29/Battle_of_Swally": {
+   "ro": "Flota engleză îi învinge pe portughezi la Swally"
+  },
+  "2026-11-29/FC_Barcelona": {
+   "ro": "Se înființează FC Barcelona"
+  },
+  "2026-11-29/San_Jose,_California": {
+   "ro": "Se întemeiază San José, satul care va deveni inima Silicon Valley"
+  },
+  "2026-11-29/Thomas_Edison": {
+   "ro": "Edison prezintă primul fonograf"
+  },
+  "2026-11-29/Zong_massacre": {
+   "ro": "Masacrul de pe Zong: 130 de africani înrobiți, aruncați în mare"
+  },
+  "2026-11-30/Balmis_Expedition": {
+   "ro": "Expediția Balmis pleacă să vaccineze Lumea Nouă"
+  },
+  "2026-11-30/Charles_XII_of_Sweden": {
+   "ro": "Carol al XII-lea al Suediei, ucis la Fredriksten"
+  },
+  "2026-11-30/Oscar_Wilde": {
+   "ro": "Oscar Wilde moare la Paris"
+  },
+  "2026-11-30/Treaty_of_Paris_(1783)": {
+   "ro": "La Paris se semnează pacea preliminară: SUA, aproape independente"
+  },
+  "2026-11-30/Winston_Churchill": {
+   "ro": "Se naște Winston Churchill, la Palatul Blenheim"
+  },
+  "2026-12-01/Henry_I_of_England": {
+   "ro": "Moartea lui Henric I aruncă Anglia în criză"
+  },
+  "2026-12-01/Iberian_Union": {
+   "ro": "Portugalia își recapătă independența"
+  },
+  "2026-12-01/Locarno_Treaties": {
+   "ro": "Se semnează Tratatele de la Locarno"
+  },
+  "2026-12-01/Pedro_I_of_Brazil": {
+   "ro": "Pedro I e încoronat împărat al Braziliei"
+  },
+  "2026-12-01/Pope_Leo_X": {
+   "ro": "Moare papa Leon al X-lea, în plină Reformă"
+  },
+  "2026-12-02/Battle_of_Tirad_Pass": {
+   "es": "Las «Termópilas» filipinas: la batalla del paso de Tirad",
+   "ro": "„Termopilele” filipineze: bătălia de la Tirad"
+  },
+  "2026-12-02/Coronation_of_Napoleon": {
+   "ro": "Napoleon se încoronează împărat la Notre-Dame"
+  },
+  "2026-12-02/First_Council_of_Lyon": {
+   "ro": "Papa Inocențiu al IV-lea convoacă primul conciliu de la Lyon"
+  },
+  "2026-12-02/Puyi": {
+   "ro": "Puyi, ultimul împărat Qing, urcă pe tron la doi ani"
+  },
+  "2026-12-02/St_Paul's_Cathedral": {
+   "ro": "Catedrala St Paul a lui Wren e sfințită"
+  },
+  "2026-12-03/Bayezid_II": {
+   "ro": "Se naște viitorul sultan Baiazid al II-lea"
+  },
+  "2026-12-03/Diocletian": {
+   "ro": "Moare împăratul Dioclețian"
+  },
+  "2026-12-03/First_Mongol_invasion_of_Burma": {
+   "ro": "Mongolii cuceresc Ngasaunggyan, prima lor cucerire din Birmania"
+  },
+  "2026-12-03/Francis_Xavier": {
+   "ro": "Iezuitul Francisc Xaveriu moare pe o insulă din China"
+  },
+  "2026-12-03/Ivan_the_Terrible": {
+   "ro": "Ivan, viitorul țar, devine mare cneaz la trei ani"
+  },
+  "2026-12-04/Carloman_I": {
+   "ro": "Carol cel Mare rămâne singurul rege al francilor"
+  },
+  "2026-12-04/Council_of_Trent": {
+   "ro": "Se încheie Conciliul de la Trento"
+  },
+  "2026-12-04/Fraunces_Tavern": {
+   "ro": "Washington își ia rămas-bun de la ofițerii săi"
+  },
+  "2026-12-04/Mary_Celeste": {
+   "ro": "Mary Celeste, nava-fantomă, e găsită goală"
+  },
+  "2026-12-04/Thirteenth_Amendment_to_the_United_States_Constitution": {
+   "ro": "Carolina de Nord ratifică Amendamentul 13, care abolește sclavia"
+  },
+  "2026-12-05/Battle_of_Leuthen": {
+   "ro": "Prusia învinge Austria la Leuthen (1757)"
+  },
+  "2026-12-05/Charles_IX_of_France": {
+   "ro": "Carol al IX-lea, rege copil; Franța e condusă de Caterina de Medici (1560)"
+  },
+  "2026-12-05/Cicero": {
+   "ro": "Ultimul discurs al lui Cicero împotriva lui Catilina (63 î.Hr.)"
+  },
+  "2026-12-05/Francis_Drake": {
+   "ro": "Francis Drake jefuiește Valparaíso (1578)"
+  },
+  "2026-12-05/Manuel_I_of_Portugal": {
+   "ro": "Manuel I îi alungă pe evreii din Portugalia (1496)"
+  },
+  "2026-12-06/Cuba": {
+   "ro": "Columb ia Cuba drept Japonia și ajunge în Hispaniola"
+  },
+  "2026-12-06/Mongol_invasion_of_Kievan_Rus'": {
+   "ro": "Mongolii cuceresc Kievul"
+  },
+  "2026-12-06/Pride's_Purge": {
+   "ro": "Epurarea lui Pride: Parlamentul e golit înaintea procesului lui Carol I"
+  },
+  "2026-12-06/Quito": {
+   "ro": "Conchistadorii spanioli întemeiază Quito"
+  },
+  "2026-12-06/Slavery_in_the_United_States": {
+   "ro": "SUA ratifică Amendamentul 13 și abolesc sclavia"
+  },
+  "2026-12-07/Cicero": {
+   "ro": "Cicero e ucis din ordinul lui Marcus Antonius"
+  },
+  "2026-12-07/Otto_II,_Holy_Roman_Emperor": {
+   "ro": "Împăratul Otto al II-lea moare la Roma"
+  },
+  "2026-12-08/Battle_of_the_Falkland_Islands": {
+   "ro": "Marina britanică zdrobește escadra germană la Insulele Falkland"
+  },
+  "2026-12-08/Belavezha_Accords": {
+   "ro": "Acordul de la Belaveja pune capăt Uniunii Sovietice"
+  },
+  "2026-12-08/Du_Fu": {
+   "ro": "Poetul Du Fu se întoarce la curtea împăratului"
+  },
+  "2026-12-08/Ineffabilis_Deus": {
+   "ro": "Papa proclamă dogma Imaculatei Concepții"
+  },
+  "2026-12-08/Margaret_Hughes": {
+   "ro": "Margaret Hughes, prima actriță din Anglia"
+  },
+  "2026-12-09/1905_French_law_on_the_Separation_of_the_Churches_and_the_State": {
+   "ro": "Franța separă Biserica de stat (1905)"
+  },
+  "2026-12-09/Battle_of_Ayacucho": {
+   "ro": "Sucre câștigă la Ayacucho: Peru devine independent"
+  },
+  "2026-12-09/Carl_Wilhelm_Scheele": {
+   "ro": "Carl Wilhelm Scheele descoperă oxigenul"
+  },
+  "2026-12-09/Our_Lady_of_Guadalupe": {
+   "ro": "Fecioara din Guadalupe i se arată lui Juan Diego"
+  },
+  "2026-12-09/Traffic_light": {
+   "ro": "Primul semafor din lume, lângă Parlamentul britanic"
+  },
+  "2026-12-10/League_of_Cambrai": {
+   "ro": "Se formează Liga de la Cambrai împotriva Veneției"
+  },
+  "2026-12-10/Martin_Luther": {
+   "ro": "Luther arde bula papală"
+  },
+  "2026-12-10/Nyköping_Banquet": {
+   "ro": "Ospățul de la Nyköping: regele Birger își lasă frații să moară de foame"
+  },
+  "2026-12-10/Paolo_Uccello": {
+   "ro": "Moare Paolo Uccello, maestrul perspectivei"
+  },
+  "2026-12-10/Siege_of_the_Hexamilion_Wall_(1446)": {
+   "ro": "Otomanii sparg zidul Hexamilion și intră în Peloponez"
+  },
+  "2026-12-11/French_Revolution": {
+   "ro": "Ludovic al XVI-lea, judecat pentru trădare"
+  },
+  "2026-12-11/Glorious_Revolution": {
+   "ro": "Iacob al II-lea fuge și aruncă Marele Sigiliu în Tamisa"
+  },
+  "2026-12-11/Guglielmo_Marconi": {
+   "ro": "Marconi trimite primul semnal radio peste Atlantic"
+  },
+  "2026-12-11/Isabella_I_of_Castile": {
+   "ro": "Isabela I revendică tronul Castiliei"
+  },
+  "2026-12-11/Ögedei_Khan": {
+   "ro": "Moare marele han Ögedei, iar Imperiul Mongol se destramă"
+  },
+  "2026-12-12/Battle_of_Nineveh_(627)": {
+   "ro": "Heraclius îi învinge pe perși la Ninive"
+  },
+  "2026-12-12/Lebensborn": {
+   "ro": "Himmler înființează Lebensborn"
+  },
+  "2026-12-12/People's_Republic_of_Korea": {
+   "de": "Die US-Militärregierung verbietet die Volksrepublik Korea",
+   "en": "The US Military Bans the People’s Republic of Korea",
+   "es": "El gobierno militar estadounidense prohíbe la República Popular de Corea",
+   "fr": "L’armée américaine interdit la République populaire de Corée",
+   "ro": "Armata SUA interzice Republica Populară Coreeană"
+  },
+  "2026-12-12/Xi'an_Incident": {
+   "ro": "Incidentul din Xi’an îl obligă pe Chiang Kai-shek să se alieze cu comuniștii"
+  },
+  "2026-12-12/Yuan_Shikai": {
+   "ro": "Yuan Shikai se proclamă împărat al Chinei"
+  },
+  "2026-12-13/Abel_Tasman": {
+   "ro": "Abel Tasman zărește Noua Zeelandă"
+  },
+  "2026-12-13/Council_of_Trent": {
+   "ro": "Se deschide Conciliul de la Trento"
+  },
+  "2026-12-13/Francis_Drake": {
+   "ro": "Francis Drake pleacă din Plymouth în jurul lumii"
+  },
+  "2026-12-13/Frederick_II,_Holy_Roman_Emperor": {
+   "de": "Kaiser Friedrich II. stirbt in Apulien",
+   "en": "Emperor Frederick II Dies in Apulia",
+   "es": "El emperador Federico II muere en Apulia",
+   "fr": "L’empereur Frédéric II meurt dans les Pouilles",
+   "ro": "Moare Frederic al II-lea, împărat al Sfântului Imperiu Roman"
+  },
+  "2026-12-13/Werner_von_Siemens": {
+   "ro": "Se naște Werner von Siemens"
+  },
+  "2026-12-14/Max_Planck": {
+   "ro": "Max Planck prezintă legea din care se naște fizica cuantică"
+  },
+  "2026-12-14/Montgolfier_brothers": {
+   "ro": "Frații Montgolfier lansează primul lor balon cu aer cald"
+  },
+  "2026-12-14/Roald_Amundsen": {
+   "ro": "Amundsen ajunge primul la Polul Sud"
+  },
+  "2026-12-14/Wright_brothers": {
+   "ro": "Frații Wright încearcă primul zbor cu motor"
+  },
+  "2026-12-15/Alp_Arslan": {
+   "ro": "Moare Alp Arslan, sultanul care a învins la Manzikert"
+  },
+  "2026-12-15/Basil_II": {
+   "es": "Muere Basilio II, el «matador de búlgaros»",
+   "ro": "Moare Vasile al II-lea, „ucigătorul de bulgari”"
+  },
+  "2026-12-15/Battle_of_Nashville": {
+   "es": "Comienza la batalla de Nashville",
+   "ro": "Începe bătălia de la Nashville"
+  },
+  "2026-12-15/Sitting_Bull": {
+   "es": "Muere Sitting Bull",
+   "fr": "Sitting Bull est tué",
+   "ro": "Sitting Bull e ucis"
+  },
+  "2026-12-15/United_States_Bill_of_Rights": {
+   "es": "Estados Unidos ratifica la Declaración de Derechos",
+   "fr": "La Déclaration des droits est ratifiée aux États-Unis",
+   "ro": "Declarația Drepturilor e ratificată în Statele Unite"
+  },
+  "2026-12-16/An_Lushan": {
+   "ro": "Răscoala lui An Lushan, cel mai sângeros război civil al Chinei"
+  },
+  "2026-12-16/Catherine_of_Aragon": {
+   "ro": "Se naște Caterina de Aragon, prima soție a lui Henric al VIII-lea"
+  },
+  "2026-12-16/Henry_VI_of_England": {
+   "ro": "Henric al VI-lea al Angliei e încoronat rege al Franței"
+  },
+  "2026-12-16/Vasco_da_Gama": {
+   "ro": "Vasco da Gama trece de capătul Africii, în drum spre India"
+  },
+  "2026-12-17/American_Revolution": {
+   "ro": "Franța recunoaște Statele Unite"
+  },
+  "2026-12-17/Blood_transfusion": {
+   "ro": "Richard Lower descrie prima transfuzie de sânge"
+  },
+  "2026-12-17/Rumi": {
+   "ro": "Poetul Rumi moare la Konya"
+  },
+  "2026-12-17/Sack_of_Rome_(546)": {
+   "ro": "Ostrogoții jefuiesc Roma"
+  },
+  "2026-12-17/Wright_brothers": {
+   "ro": "Primul zbor cu motor, la Kitty Hawk"
+  },
+  "2026-12-18/Battle_of_Verdun": {
+   "ro": "Se încheie bătălia de la Verdun"
+  },
+  "2026-12-18/Eighteenth_Amendment_to_the_United_States_Constitution": {
+   "ro": "Congresul SUA votează Prohibiția"
+  },
+  "2026-12-18/J._J._Thomson": {
+   "ro": "Se naște J.J. Thomson, descoperitorul electronului"
+  },
+  "2026-12-18/Joseph_Stalin": {
+   "ro": "Se naște Stalin, la Gori"
+  },
+  "2026-12-18/Thirteenth_Amendment_to_the_United_States_Constitution": {
+   "ro": "Amendamentul 13 intră în vigoare: SUA abolesc sclavia"
+  },
+  "2026-12-19/A_Christmas_Carol": {
+   "es": "Dickens publica «Cuento de Navidad»",
+   "ro": "Dickens publică „Colind de Crăciun”"
+  },
+  "2026-12-19/American_Revolutionary_War": {
+   "es": "El ejército de Washington pasa el invierno en Valley Forge",
+   "ro": "Armata lui Washington iernează la Valley Forge"
+  },
+  "2026-12-19/Susan_Constant": {
+   "ro": "Trei corăbii pornesc spre Jamestown"
+  },
+  "2026-12-19/War_of_the_First_Coalition": {
+   "ro": "Artileria lui Napoleon cucerește Toulonul"
+  },
+  "2026-12-20/1848_French_presidential_election": {
+   "ro": "Louis-Napoléon devine primul președinte al Franței"
+  },
+  "2026-12-20/Ambroise_Paré": {
+   "ro": "Moare Ambroise Paré, părintele chirurgiei moderne"
+  },
+  "2026-12-20/Franco-Mongol_alliance": {
+   "ro": "Ludovic al IX-lea primește solii mongolilor"
+  },
+  "2026-12-20/Louisiana_Purchase": {
+   "ro": "Louisiana trece oficial la Statele Unite"
+  },
+  "2026-12-20/Richard_I_of_England": {
+   "ro": "Richard Inimă de Leu, prins de ducele Austriei"
+  },
+  "2026-12-21/A_Doll's_House": {
+   "ro": "„O casă de păpuși” a lui Ibsen șochează Copenhaga"
+  },
+  "2026-12-21/Challenger_expedition": {
+   "ro": "Challenger pornește în prima expediție oceanografică din lume"
+  },
+  "2026-12-21/Medal_of_Honor": {
+   "es": "Lincoln crea la Medalla de Honor de la Marina",
+   "ro": "Lincoln creează Medalia de Onoare a marinei"
+  },
+  "2026-12-21/Ryazan": {
+   "ro": "Mongolii distrug Riazanul"
+  },
+  "2026-12-22/856_Damghan_earthquake": {
+   "ro": "Un cutremur ucide 200.000 de oameni la Damghan (856)"
+  },
+  "2026-12-22/Almería": {
+   "de": "Die Katholischen Könige nehmen Almería ein",
+   "en": "The Catholic Monarchs Take Almería",
+   "es": "Los Reyes Católicos toman Almería",
+   "fr": "Les Rois catholiques prennent Almería",
+   "ro": "Regii Catolici cuceresc Almería"
+  },
+  "2026-12-22/Battle_of_Wadi_al-Khaznadar": {
+   "ro": "Mongolii îi înving pe mameluci la Wadi al-Khaznadar"
+  },
+  "2026-12-22/Dominican_Order": {
+   "ro": "Papa Honoriu al III-lea confirmă Ordinul Dominican"
+  },
+  "2026-12-22/Roger_II_of_Sicily": {
+   "ro": "Se naște Roger al II-lea, viitorul rege al Siciliei"
+  },
+  "2026-12-23/A_Visit_from_St._Nicholas": {
+   "ro": "Apare poemul „O vizită de la Moș Crăciun” (1823)"
+  },
+  "2026-12-23/George_Washington": {
+   "ro": "George Washington renunță la comanda armatei (1783)"
+  },
+  "2026-12-23/Glorious_Revolution": {
+   "ro": "Iacob al II-lea fuge în Franța (1688)"
+  },
+  "2026-12-23/Tampere_conference_of_1905": {
+   "ro": "Lenin și Stalin se întâlnesc prima dată, la Tampere (1905)"
+  },
+  "2026-12-23/Vincent_van_Gogh": {
+   "ro": "Van Gogh își taie urechea, la Arles (1888)"
+  },
+  "2026-12-24/Kiritimati": {
+   "ro": "Căpitanul Cook botează Insula Crăciunului"
+  },
+  "2026-12-24/Plot_of_the_rue_Saint-Nicaise": {
+   "ro": "Bomba de pe Rue Saint-Nicaise îl ratează pe Napoleon"
+  },
+  "2026-12-24/Silent_Night": {
+   "fr": "« Douce nuit » est chantée pour la première fois, à Oberndorf",
+   "ro": "„Noapte de vis” se cântă prima dată, la Oberndorf"
+  },
+  "2026-12-24/Vasco_da_Gama": {
+   "ro": "Vasco da Gama moare la Cochin"
+  },
+  "2026-12-25/Charlemagne": {
+   "de": "Karl der Große wird zum Kaiser gekrönt",
+   "en": "Charlemagne Is Crowned Emperor",
+   "es": "Carlomagno es coronado emperador",
+   "fr": "Charlemagne est couronné empereur",
+   "ro": "Carol cel Mare e încoronat împărat"
+  },
+  "2026-12-25/Christmas": {
+   "ro": "Primul Crăciun consemnat, la Roma"
+  },
+  "2026-12-25/Clovis_I": {
+   "ro": "Regele Clovis e botezat, iar francii devin creștini"
+  },
+  "2026-12-25/Halley's_Comet": {
+   "ro": "Palitzsch vede cometa Halley, exact cum fusese prezisă"
+  },
+  "2026-12-25/William_the_Conqueror": {
+   "ro": "Wilhelm Cuceritorul e încoronat rege al Angliei"
+  },
+  "2026-12-27/HMS_Beagle": {
+   "de": "Darwin sticht mit der HMS Beagle in See"
+  },
+  "2026-12-27/Hagia_Sophia": {
+   "de": "Die Hagia Sophia wird geweiht",
+   "en": "Hagia Sophia Is Consecrated",
+   "es": "Se consagra Santa Sofía",
+   "fr": "Sainte-Sophie est consacrée",
+   "ro": "Se sfințește Hagia Sofia, a treia pe același loc"
+  },
+  "2026-12-27/Manifest_Destiny": {
+   "de": "O’Sullivan beansprucht Oregon für Amerika",
+   "en": "O’Sullivan Claims Oregon as America’s Manifest Destiny",
+   "es": "O’Sullivan reclama Oregón: el destino manifiesto",
+   "fr": "O’Sullivan réclame l’Oregon : la Destinée manifeste",
+   "ro": "„Destinul Manifest”: O’Sullivan cere Oregonul pentru America"
+  },
+  "2026-12-27/Marlene_Dietrich": {
+   "de": "Marlene Dietrich wird geboren",
+   "es": "Nace Marlene Dietrich",
+   "fr": "Naissance de Marlene Dietrich",
+   "ro": "Se naște Marlene Dietrich"
+  },
+  "2026-12-28/Indian_National_Congress": {
+   "de": "In Bombay entsteht der Indische Nationalkongress",
+   "en": "The Indian National Congress Is Founded",
+   "es": "Se funda en Bombay el Congreso Nacional Indio",
+   "fr": "Le Congrès national indien naît à Bombay",
+   "ro": "La Bombay se înființează Congresul Național Indian"
+  },
+  "2026-12-28/Lumière_brothers": {
+   "de": "Die Lumières verkaufen die ersten Kinokarten",
+   "en": "The Lumière Brothers Sell the First Film Tickets",
+   "es": "Los Lumière venden las primeras entradas de cine",
+   "fr": "Les frères Lumière vendent les premiers billets de cinéma",
+   "ro": "Frații Lumière arată primul film cu bilet"
+  },
+  "2026-12-28/Tay_Bridge_disaster": {
+   "de": "Die Tay-Brücke stürzt mit einem Zug ein",
+   "en": "The Tay Bridge Falls with a Train on It",
+   "es": "El puente del Tay cae con un tren encima",
+   "fr": "Le pont du Tay s’effondre avec un train",
+   "ro": "Podul de pe Tay se prăbușește cu un tren pe el"
+  },
+  "2026-12-28/Wilhelm_Röntgen": {
+   "de": "Röntgen meldet die Entdeckung der X-Strahlen",
+   "en": "Röntgen Announces the Discovery of X-Rays",
+   "es": "Röntgen anuncia el descubrimiento de los rayos X",
+   "fr": "Röntgen annonce la découverte des rayons X",
+   "ro": "Röntgen anunță descoperirea razelor X"
+  },
+  "2026-12-28/William_III_of_England": {
+   "de": "Wilhelm von Oranien zieht in London ein",
+   "en": "William of Orange Enters London",
+   "es": "Guillermo de Orange entra en Londres",
+   "fr": "Guillaume d’Orange entre à Londres",
+   "ro": "Wilhelm al III-lea ajunge la Londra"
+  },
+  "2026-12-29/HMS_Warrior_(1860)": {
+   "de": "HMS Warrior läuft vom Stapel, in Eisen gepanzert",
+   "en": "HMS Warrior Is Launched, Armoured in Iron",
+   "es": "Se bota el HMS Warrior, blindado en hierro",
+   "fr": "Lancement du HMS Warrior, cuirassé de fer",
+   "ro": "Se lansează HMS Warrior, nava în armură de fier"
+  },
+  "2026-12-29/John_Smith_(explorer)": {
+   "de": "Pocahontas und John Smith: die Geschichte einer Rettung",
+   "en": "Pocahontas and John Smith: the Story of a Rescue",
+   "es": "Pocahontas y John Smith: la historia de un rescate",
+   "fr": "Pocahontas et John Smith : l’histoire d’un sauvetage",
+   "ro": "Pocahontas și John Smith: povestea salvării"
+  },
+  "2026-12-29/Mongolia": {
+   "de": "Die Mongolei erklärt ihre Unabhängigkeit",
+   "en": "Mongolia Declares Independence",
+   "es": "Mongolia declara su independencia",
+   "fr": "La Mongolie déclare son indépendance",
+   "ro": "Mongolia își declară independența"
+  },
+  "2026-12-29/Thomas_Becket": {
+   "de": "Thomas Becket wird in seiner Kathedrale ermordet",
+   "es": "Thomas Becket, asesinado en su catedral",
+   "fr": "Thomas Becket, assassiné dans sa cathédrale",
+   "ro": "Thomas Becket, ucis în catedrala sa"
+  },
+  "2026-12-29/Wounded_Knee_Massacre": {
+   "de": "Das Massaker von Wounded Knee",
+   "es": "La masacre de Wounded Knee",
+   "fr": "Le massacre de Wounded Knee",
+   "ro": "Masacrul de la Wounded Knee"
+  },
+  "2026-12-30/All-India_Muslim_League": {
+   "de": "Die All-India Muslim League wird gegründet",
+   "en": "The All-India Muslim League Is Founded",
+   "es": "Se funda la Liga Musulmana de la India",
+   "fr": "Fondation de la Ligue musulmane de l’Inde",
+   "ro": "Se înființează Liga Musulmană din India"
+  },
+  "2026-12-30/Code_of_Justinian": {
+   "de": "Justinians Gesetzbuch in seiner letzten Fassung",
+   "en": "Justinian’s Code in Its Final Form",
+   "es": "El Código de Justiniano, en su forma final",
+   "fr": "Le Code de Justinien, dans sa forme finale",
+   "ro": "Codul lui Iustinian, în forma lui finală"
+  },
+  "2026-12-30/Discovery_Expedition": {
+   "de": "Scott kommt weiter nach Süden als je ein Mensch",
+   "en": "Scott Goes Farther South Than Anyone Before",
+   "es": "Scott llega más al sur que nadie",
+   "fr": "Scott va plus au sud que quiconque",
+   "ro": "Scott ajunge mai la sud decât oricine înainte"
+  },
+  "2026-12-30/Gadsden_Purchase": {
+   "de": "Die USA kaufen Mexiko den Gadsden-Streifen ab",
+   "en": "The Gadsden Purchase",
+   "es": "Estados Unidos compra La Mesilla a México",
+   "fr": "Les États-Unis achètent La Mesilla au Mexique",
+   "ro": "SUA cumpără de la Mexic fâșia Gadsden"
+  },
+  "2026-12-30/Iroquois_Theatre_fire": {
+   "de": "Der Brand im Iroquois-Theater von Chicago",
+   "en": "The Iroquois Theatre Fire in Chicago",
+   "es": "El incendio del teatro Iroquois de Chicago",
+   "fr": "L’incendie du théâtre Iroquois à Chicago",
+   "ro": "Incendiul de la teatrul Iroquois din Chicago"
+  },
+  "2026-12-31/Andreas_Vesalius": {
+   "de": "Vesalius wird geboren, Vater der modernen Anatomie",
+   "es": "Nace Vesalio, padre de la anatomía moderna",
+   "fr": "Naissance de Vésale, père de l’anatomie moderne",
+   "ro": "Se naște Vesalius, părintele anatomiei moderne"
+  },
+  "2026-12-31/East_India_Company": {
+   "ro": "Se naște Compania Indiilor de Est"
+  },
+  "2026-12-31/Ottawa": {
+   "ro": "Regina Victoria alege Ottawa drept capitală"
+  },
+  "2026-12-31/Thomas_Edison": {
+   "de": "Edison bringt Menlo Park zum Leuchten",
+   "ro": "Edison luminează Menlo Park"
+  },
+  "2026-12-31/West_Virginia": {
+   "de": "Lincoln stimmt dem Staat West Virginia zu",
+   "es": "Lincoln aprueba el estado de Virginia Occidental",
+   "fr": "Lincoln approuve l’État de Virginie-Occidentale",
+   "ro": "Lincoln semnează pentru statul West Virginia"
+  },
+  "2027-01-01/Francis_I_of_France": {
+   "de": "Franz I. besteigt den französischen Thron",
+   "es": "Francisco I sube al trono de Francia",
+   "ro": "Francisc I devine regele Franței"
+  },
+  "2027-01-01/Julian_calendar": {
+   "de": "Caesars Kalender: Das Jahr beginnt am 1. Januar",
+   "en": "Caesar’s Calendar Starts the Year on 1 January",
+   "ro": "Anul începe pe 1 ianuarie: calendarul lui Cezar"
+  },
+  "2027-01-01/Michael_VIII_Palaiologos": {
+   "de": "Michael VIII. wird Mitkaiser von Nikaia",
+   "es": "Miguel VIII, coemperador de Nicea",
+   "fr": "Michel VIII, coempereur de Nicée",
+   "ro": "Mihail al VIII-lea, coîmpărat la Niceea"
+  },
+  "2027-01-01/Rio_de_Janeiro": {
+   "de": "Die Portugiesen erreichen die Bucht von Rio de Janeiro",
+   "en": "The Portuguese Reach the Bay of Rio de Janeiro",
+   "es": "Los portugueses llegan a la bahía de Río de Janeiro",
+   "fr": "Les Portugais atteignent la baie de Rio de Janeiro",
+   "ro": "Portughezii ajung în golful Rio de Janeiro"
+  },
+  "2027-01-01/Stephen_I_of_Hungary": {
+   "de": "Stephan I., der erste König von Ungarn",
+   "es": "Esteban I, primer rey de Hungría",
+   "ro": "Ștefan I, primul rege al Ungariei"
+  },
+  "2027-01-02/Battle_of_Stones_River": {
+   "de": "Die Schlacht am Stones River",
+   "en": "The Battle of Stones River",
+   "es": "La batalla de Stones River",
+   "fr": "La bataille de Stones River",
+   "ro": "Bătălia de la Stones River"
+  },
+  "2027-01-02/Chicago_Sanitary_and_Ship_Canal": {
+   "de": "Chicago dreht seinen Fluss um",
+   "en": "Chicago Turns Its River Around",
+   "es": "Chicago le da la vuelta a su río",
+   "fr": "Chicago fait couler sa rivière à l’envers",
+   "ro": "Chicago întoarce râul din drum"
+  },
+  "2027-01-02/Institution_of_Civil_Engineers": {
+   "de": "In London gründen Ingenieure ihren Verband",
+   "en": "The Institution of Civil Engineers Is Founded",
+   "es": "Nace el Instituto de Ingenieros Civiles",
+   "fr": "Naissance de l’Institution of Civil Engineers",
+   "ro": "Londra, 1818: inginerii își fac breaslă"
+  },
+  "2027-01-02/R.U.R.": {
+   "de": "R.U.R., das Stück, das den Roboter erfand",
+   "en": "R.U.R., the Play That Gave Us the Robot",
+   "es": "R.U.R., la obra que inventó el robot",
+   "fr": "R.U.R., la pièce qui a inventé le robot",
+   "ro": "Premiera R.U.R., piesa care a inventat robotul"
+  },
+  "2027-01-02/Vulcan_(hypothetical_planet)": {
+   "de": "Vulkan, der Planet, den es nie gab",
+   "en": "Vulcan, the Planet That Never Was",
+   "es": "Vulcano, el planeta que nunca existió",
+   "fr": "Vulcain, la planète qui n’a jamais existé",
+   "ro": "Vulcan, planeta care n-a existat niciodată"
+  }
+ },
+ "years": {
+  "2026-08-19/Julius_Caesar": -43,
+  "2026-09-12/Battle_of_Marathon": -490,
+  "2026-09-28/Pompey": -48,
+  "2026-10-03/Liberators'_civil_war": -42,
+  "2026-10-23/Liberators'_civil_war": -42
+ }
+}
