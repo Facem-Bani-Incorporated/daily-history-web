@@ -4800,6 +4800,24 @@
     "height": 1467,
     "credit": null
   },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Stones_River_Dec30.png/3840px-Stones_River_Dec30.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Stones_River_Dec30.png/3840px-Stones_River_Dec30.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sources": [
+      {
+        "width": 525,
+        "height": 656,
+        "src": "/assets/img/2027-01-02/4545-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1375,
+        "src": "/assets/img/2027-01-02/4545-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1375,
+    "credit": null
+  },
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Boston_-_panoramio_%2823%29.jpg/3840px-Boston_-_panoramio_%2823%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail": {
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Boston_-_panoramio_%2823%29.jpg/3840px-Boston_-_panoramio_%2823%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "sources": [
@@ -16235,6 +16253,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABenjamin_Franklin_Birthplace.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/4/46/Edmond_Modeste_Lescarbault%27s_observatory.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/46/Edmond_Modeste_Lescarbault%27s_observatory.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 380,
+        "height": 259,
+        "src": "/assets/img/2027-01-02/4541-1-380.webp"
+      }
+    ],
+    "width": 380,
+    "height": 259,
+    "credit": {
+      "artist": "L. Martin",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AEdmond_Modeste_Lescarbault's_observatory.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/4/46/Partition_of_the_Roman_Empire_in_395_AD.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/4/46/Partition_of_the_Roman_Empire_in_395_AD.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -17044,6 +17080,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMiracle_of_the_Sun.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4b/Peter_Hines_50_years_Institute_Civil_Engineers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Peter_Hines_50_years_Institute_Civil_Engineers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 890,
+        "src": "/assets/img/2027-01-02/4544-1-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1531,
+        "src": "/assets/img/2027-01-02/4544-1-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1531,
+    "credit": {
+      "artist": null,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APeter_Hines_50_years_Institute_Civil_Engineers.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/4/4b/Robert_Guiscard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -24549,6 +24608,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMoby_Dick_p510_illustration.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/7/7c/6-pounder_Wiard_cannon_at_Stones_River_National_Battlefield.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/7/7c/6-pounder_Wiard_cannon_at_Stones_River_National_Battlefield.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2027-01-02/4545-1-640.webp"
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "src": "/assets/img/2027-01-02/4545-1-1024.webp"
+      }
+    ],
+    "width": 1024,
+    "height": 768,
+    "credit": {
+      "artist": "Hal Jespersen (User:Hlj) at en.wikipedia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3A6-pounder_Wiard_cannon_at_Stones_River_National_Battlefield.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/7/7c/Coin_olympias_mus_theski.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Coin_olympias_mus_theski.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -25390,6 +25472,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFran%C3%A7ois_hubert_drouais_-_duque_berry_conde_proven%C3%A7a.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/8/81/Instituion_of_Civil_Engineers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/Instituion_of_Civil_Engineers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 480,
+        "src": "/assets/img/2027-01-02/4544-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 825,
+        "src": "/assets/img/2027-01-02/4544-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 825,
+    "credit": {
+      "artist": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AInstituion_of_Civil_Engineers.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/8/81/Letter_from_George_Washington_to_Lafayette_28_Apr_1788_photo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/Letter_from_George_Washington_to_Lafayette_28_Apr_1788_photo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -25649,6 +25754,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APueblo01.png"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/84/Chicago_Drainage_Canal_construction%2C_1900s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Chicago_Drainage_Canal_construction%2C_1900s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 577,
+        "height": 668,
+        "src": "/assets/img/2027-01-02/4542-2-577.webp"
+      }
+    ],
+    "width": 577,
+    "height": 668,
+    "credit": {
+      "artist": "Gillette, Halbert Powers",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AChicago_Drainage_Canal_construction%2C_1900s.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/84/Dufu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -26035,6 +26158,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APitcairn_Autogiro_NASA_GPN-2000-001990.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/87/Capek_play.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/Capek_play.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 566,
+        "height": 316,
+        "src": "/assets/img/2027-01-02/4543-2-566.webp"
+      }
+    ],
+    "width": 566,
+    "height": 316,
+    "credit": {
+      "artist": "Unknown, uploaded to ar.wiki by ar:المستخدم:Classic 971 on 13 July 2006, to en.wiki by en:User:Rocketmagnet on 4 Decembe",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACapek_play.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/87/Fran%C3%A7ois_Ier_Louvre.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -27275,6 +27416,29 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANativityChristmasLights2.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8f/Planet-Vulcan_1846_003790.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Planet-Vulcan_1846_003790.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 640,
+        "src": "/assets/img/2027-01-02/4541-0-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1100,
+        "src": "/assets/img/2027-01-02/4541-0-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 1100,
+    "credit": {
+      "artist": "Lith. of E. Jones &amp; G.W. Newman",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APlanet-Vulcan_1846_003790.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/8/8f/Vicente_salvador_gomez-san_alberto.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -31636,6 +31800,29 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3APhilip_II's_realms_in_1598.png"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 953,
+        "src": "/assets/img/2027-01-02/4543-0-640.webp"
+      },
+      {
+        "width": 760,
+        "height": 1132,
+        "src": "/assets/img/2027-01-02/4543-0-760.webp"
+      }
+    ],
+    "width": 760,
+    "height": 1132,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/a/ae/Bundesarchiv_Bild_183-J0908-0600-002%2C_Novemberrevolution%2C_Matrosenaufstand.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Bundesarchiv_Bild_183-J0908-0600-002%2C_Novemberrevolution%2C_Matrosenaufstand.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -35425,6 +35612,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGribeauval_guns_of_Bonaparte_in_the_Paris_insurrection_5_october_1795.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/c/c5/Illinois-michigan-canal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Illinois-michigan-canal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 626,
+        "height": 531,
+        "src": "/assets/img/2027-01-02/4542-1-626.webp"
+      }
+    ],
+    "width": 626,
+    "height": 531,
+    "credit": {
+      "artist": null,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AIllinois-michigan-canal.png"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/c/c5/Moraine_Lake_17092005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Moraine_Lake_17092005.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "sources": [
@@ -38060,6 +38265,24 @@
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AReddragonship.jpg"
     }
   },
+  "https://upload.wikimedia.org/wikipedia/commons/d/d9/Capek_RUR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Capek_RUR.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 566,
+        "height": 442,
+        "src": "/assets/img/2027-01-02/4543-1-566.webp"
+      }
+    ],
+    "width": 566,
+    "height": 442,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ACapek_RUR.jpg"
+    }
+  },
   "https://upload.wikimedia.org/wikipedia/commons/d/d9/Helicopter_evacuation_of_Saigon_atop_22_Gia_Long_Street.webp": {
     "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Helicopter_evacuation_of_Saigon_atop_22_Gia_Long_Street.webp",
     "sources": [
@@ -38557,6 +38780,24 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AFrancis_williams.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/d/dc/Lockport1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Lockport1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 288,
+        "height": 271,
+        "src": "/assets/img/2027-01-02/4542-0-288.webp"
+      }
+    ],
+    "width": 288,
+    "height": 271,
+    "credit": {
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALockport1.jpg"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/d/dc/Malcolm3Canmore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -41190,6 +41431,29 @@
       "license": "Public domain",
       "licenseUrl": null,
       "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHaymarketnewspaper.jpg"
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/e/eb/ICE_editathon_-_One_Great_George_Street_-_19_July_2013_68.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/eb/ICE_editathon_-_One_Great_George_Street_-_19_July_2013_68.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sources": [
+      {
+        "width": 640,
+        "height": 426,
+        "src": "/assets/img/2027-01-02/4544-2-640.webp"
+      },
+      {
+        "width": 1100,
+        "height": 731,
+        "src": "/assets/img/2027-01-02/4544-2-1100.webp"
+      }
+    ],
+    "width": 1100,
+    "height": 731,
+    "credit": {
+      "artist": "Andy Mabbett",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "descriptionUrl": "https://commons.wikimedia.org/wiki/File%3AICE_editathon_-_One_Great_George_Street_-_19_July_2013_68.JPG"
     }
   },
   "https://upload.wikimedia.org/wikipedia/commons/e/eb/Jana_Gana_Mana_sheet_music.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
